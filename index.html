@@ -5703,7 +5703,7 @@ const TUT = {
     { sec: 'gas-ubp', t: 'Os gastos, um por um', x: 'No fim da lista estão os gastos que o estudo não traz: taxa de lixo, taxa de incêndio, controle de pragas, combustível dos veículos e coleta dos resíduos em veículo separado. Começam em zero: toquem em Trocar.' },
     { sec: 'ano-ubp', t: 'O ano inteiro, com o defeso', x: 'A tela abre como o grupo descreveu: no defeso do camarão — no mar do RJ, de 28 de janeiro a 30 de abril —, a fábrica a 20% da capacidade. Quem quiser, muda para o defeso de cada espécie.' },
     { sec: 'ger', t: 'Gerador e energia entre as unidades', x: 'O gerador só compensa quando o kWh da Enel custa mais que o kWh do gerador. No fim da seção está a regra para mandar a sobra de energia solar de uma unidade para outra.' },
-    { sec: 'div', t: 'Como as sobras são divididas', x: 'A regra proposta: 40% para quem beneficia, 40% para quem entrega peixe e camarão, 10% para quem entrega tilápia e 10% para os alevinos — cada um em cima do que entregou. As porcentagens aparecem ao tocar em «Mudar as porcentagens». Os dois lotes seguem a sobra de cada linha do mix: mudou o mix, muda a divisão. Há também as alternativas «mesmo padrão do pescador» e «sobre o total», e o caixa da cooperativa.' },
+    { sec: 'div', t: 'Como as sobras são divididas', x: 'As porcentagens de cada grupo aparecem ao tocar em «Mudar as porcentagens». Os dois lotes seguem a sobra de cada linha do mix: mudou o mix, muda a divisão. Há também as alternativas «mesmo padrão do pescador» e «sobre o total», e o caixa da cooperativa.' },
     { alvo: '.guia', t: 'Para levar para a comunidade', x: 'O botão Cartilha desta aba abre o material para imprimir, com os números da tela, exercícios e as respostas.' } ],
   upm: [
     { alvo: '.cab', t: 'Para que serve esta aba', x: 'Aqui vocês descobrem quanto custa produzir 1 dúzia de vieiras, 1 dúzia de ostras e 1 kg de mexilhão, e se o preço de venda paga esse custo.' },
@@ -8855,8 +8855,7 @@ function divisaoHTML(c){
   divGarante(); const S = sobrasCalc(c); if(!S) return '';
   const s = c.dest ? c.dest.s : 1, G = id => S.grupos.find(g => g.id === id) || { qtd:0, valor:0, frac:0, pct:0 }, modo = S.modo, L = S.lotes;
   const pctT = g => fN(S.base > 0 ? 100 * g.valor / S.base : 0, 1) + '%';
-  let h = '<p style="margin:0 0 6px">Regra proposta para a UBP-M: <b>40%</b> para quem beneficia, <b>40%</b> para quem entrega peixe e camarão, <b>10%</b> para quem entrega tilápia e <b>10%</b> para os alevinos que viraram as tilápias beneficiadas'
-    + (modo === 'total' ? ' — aqui, sobre o total das sobras.' : ' — <b>cada grupo em cima do que entregou</b>.') + ' Escolham o modo:</p>';
+  let h = '<p style="margin:0 0 6px">Escolham o modo:</p>';
   h += '<div class="botoes" style="margin:6px 0 6px">' + DIV_MODOS.map(([k, e, t]) =>
       '<button type="button" class="op" aria-pressed="' + (modo === k) + '" onclick="ubpModo(\'' + k + '\')"><span class="e" aria-hidden="true">' + e + '</span>' + t + '</button>').join('') + '</div>';
   if(modo !== 'total') h += '<div class="botoes" style="margin:0 0 6px"><span class="rot-b">A parte de quem não entregou num lote:</span>'
