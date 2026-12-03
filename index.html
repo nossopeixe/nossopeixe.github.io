@@ -3,10 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Quanto custa o nosso peixe? — Rev. 49 Comunidade</title>
+<title>Quanto custa o nosso peixe? — Rev. 50 Comunidade</title>
 <style>
 /* ================================================================
-   REV. 49 COMUNIDADE — versão para pescadores e aquicultores
+   REV. 50 COMUNIDADE — versão para pescadores e aquicultores
    Mesmo motor de cálculo da Rev. 14 técnica. Muda a apresentação:
    letras grandes, ícones, frases simples, botão de ouvir.
    ================================================================ */
@@ -260,6 +260,12 @@ input[type=range].trilho{width:100%;height:44px;accent-color:var(--boia);margin:
 .barra-viva .soma-chip.falta{background:#FFE58A;color:#5C4200}
 .barra-viva .soma-chip.passou{background:#FFD3CC;color:var(--vermelho)}
 @media print{.ouvir-bloco{display:none!important}}
+/* Rev. 50 — o mix manda em tudo */
+.mix-resumo .aten{background:var(--amarelo-bg);color:var(--amarelo)}
+.tab-formas td{vertical-align:middle}
+.tab-formas .passo{transform:scale(.92);transform-origin:right center}
+.ubm-esp{border-top:1px dashed var(--linha);padding-top:10px;margin-top:10px}
+.ubm-esp>b{display:block;margin-bottom:6px}
 
 /* alavancas */
 .alavancas{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:10px}
@@ -845,14 +851,14 @@ details.sob-hist{margin-top:8px}
       <span class="logo" aria-hidden="true">🐟</span>
       <div>
         <h1>Quanto custa o nosso peixe?</h1>
-        <p>Custo de 1 kg, preço de venda e sobras — ferramenta da comunidade · PEA Pescarte · Rev. 49</p>
+        <p>Custo de 1 kg, preço de venda e sobras — ferramenta da comunidade · PEA Pescarte · Rev. 50</p>
       </div>
     </div>
     <div class="util">
       <button type="button" onclick="mudarLetra(-1)" aria-label="Diminuir as letras">A−</button>
       <button type="button" onclick="mudarLetra(1)" aria-label="Aumentar as letras">A+</button>
       <button type="button" onclick="imprimir()">🖨️ Imprimir</button>
-      <a id="bt-baixar-tudo" href="index.html" download="Quanto_custa_o_nosso_peixe_Rev49_completo.html" hidden title="Baixar a ferramenta completa num arquivo só, para usar sem internet">⬇️ Baixar tudo (HTML)</a>
+      <a id="bt-baixar-tudo" href="index.html" download="Quanto_custa_o_nosso_peixe_Rev50_completo.html" hidden title="Baixar a ferramenta completa num arquivo só, para usar sem internet">⬇️ Baixar tudo (HTML)</a>
     </div>
   </div>
   <nav class="abas" role="tablist" aria-label="Telas da ferramenta">
@@ -901,6 +907,7 @@ details.sob-hist{margin-top:8px}
       <li>UPM Arraial do Cabo (Rev. 16): Projeção Econômica UPM Rev. 18 (Anexos 1, 3, 4, 6 e 7) e EVTEAS UPM Rev. 2 (dez/2024). Mês-tipo = 1/12 do ano cheio de colheita (meses 7 a 18 da DRE): com a OCB fora, 12 meses-tipo reproduzem a coluna «acumulado últimos 12 meses» (sobras de R$ 2.869.963,34) com diferença menor que R$ 1 no ano. Vieira e ostra por dúzia, mexilhão por kg.</li>
       <li>UPM — escolhas da ferramenta: embalagem (R$ 67.070,40 no ano) repartida na proporção das vendas; estrutura (pessoal, combustível, manutenção, depreciação, OCB) rateada pelas longlines de cada marisco (36 · 20 · 16), não por unidade vendida; combustível, manutenção, EPI, refeições e laboratório como gastos fixos (o manejo é diário com qualquer colheita); sementes, embalagem, mexilhoneiras, limpeza e energia como gastos que crescem com a colheita. PIS de 1% sobre a folha total e encargo de 9% só sobre a cooperada, como no Anexo 4. ICMS de 20% na vieira e na ostra e de 7% no mexilhão, mais 0,65% de PIS. OCB com cooperativista e taxa de manutenção, sobre o investimento fixo (R$ 6.553.799,53). Fundos separados sobre o resultado do ano (a planilha separa mês a mês).</li>
       <li>UPM — «Quando entra o dinheiro?»: as quantidades do ano repartidas mês a mês no ritmo da DRE (vieira em 5 meses, ostra em 6, mexilhão em todos, com meses de meia colheita; sementes compradas no 7º mês da lista). A soma dos 12 meses é igual a 12 meses-tipo.</li>
+      <li>Rev. 50 — <b>o mix manda em tudo</b> (prompt mestre da Rev. 50). Beneficiamento: cada linha do mix paga a <b>embalagem dos kg de produto que saem dela</b>; a <b>CMS sai só das linhas de filé</b>; cada forma pode ter o <b>seu imposto</b> (começa igual à alíquota efetiva do estudo); o <b>preço mínimo de cada linha</b> usa os próprios gastos; o resumo do mix mostra o <b>trabalho da equipe</b> (pesos de partida por forma, a conferir com o grupo), a <b>parte congelada</b> e as linhas com <b>preço equivalente</b>; no ano, «cada espécie com o seu defeso» segue o mix: o camarão de cativeiro continua, os do mar param (Portaria SAP/MAPA nº 656/2022), e os peixes com regra na tabela da FIPERJ são apontados para conferir. UBM: novo passo 8, <b>o que fazer com o marisco</b> — a parte de cada espécie que vira in natura, pacote ou conserva, com as três cores da soma. Fábrica de farinha: a parte do resíduo comprada de cooperados mostra na hora o FATES e o que fica para a assembleia. Com o mix do estudo, as sobras, as vendas, os gastos e o resultado de cada unidade ficam iguais aos da Rev. 49; mudam só os números de cada linha do mix, que agora carregam os próprios gastos.</li>
       <li>Rev. 49 — <b>refatoração pedida no documento «Refatoração do nossopeixe»</b>, em todas as abas parecidas: (1) <b>🔊 Ouvir em todos os blocos</b> — cada seção e cada painel ganha o botão, que lê o que está escrito nele, com os valores digitados; (2) <b>sai o bloco do investimento</b> («E o investimento?» da UPALE e da UPS, o tempo de retorno da UPP e da UBM, o orçamento da fábrica de farinha — que fica com «Os portões de decisão» — e o «não volta» do selo verde); (3) <b>as sobras ficam para o fim</b>: sai o cartão «Sobras para cada família», e cada seção das famílias termina com o caminho para a aba «Divisão das sobras»; (4) sai a frase «Os números são os do estudo…» do alto das abas e dos tutoriais; (5) <b>porcentagens em três cores</b> — verde em 100%, amarelo quando falta, vermelho quando passa, com o pedido de ajuste — no mix da UBP-M, nos tamanhos da tilápia, nas partes da UPP e na divisão das sobras da UBP-M; (6) o passo 6 da UBP-M («De quem a fábrica compra?») mostra na hora quanto vai para o FATES e para o imposto, e por quê; (7) sai o exemplo da traineira. Nenhum número muda.</li>
       <li>Rev. 48 — <b>a apresentação da oficina em 5 slides</b>, para ir logo à ferramenta: os dois slides das marés (o ponto fora da curva e a curva normal), em homenagem ao pescador José Antonio, e três slides com o que mudou depois dos Encontros Microrregionais Norte e Sul (novembro de 2026) — a conta mais perto da vida real, mais fácil de usar e a cooperativa, o barco e as sobras —, com o grupo que pediu cada mudança. O último slide leva direto à ferramenta. A apresentação de 31 slides (Rev. 45) continua para baixar na aba Aprender. Nenhum número muda.</li>
       <li>Rev. 47 — <b>a fábrica de farinha abre na Rev. 10-B</b>, o desenho viável para a cooperativa: farinha no preço de importação e taxa de destinação de R$ 2.150 por tonelada, por contrato. O selo verde mostra o que fecha (VPL da cooperativa de R$ 1,80 milhão) e o que não volta (o investimento doado pelo PEA). O caso-base continua a um toque, para comparar. E <b>a voz ficou mais natural e mais rápida</b> em toda a ferramenta: o 🔊 Ouvir, o tutorial e o glossário escolhem a melhor voz brasileira do aparelho, falam frase por frase, leem reais, toneladas e quilos por extenso e andam 25% mais depressa.</li>
@@ -3317,6 +3324,7 @@ function aplicarEdicao(k, v){
   if(tipo === 'var'){ const kg = c.kgs[a]; if(!(kg > 0)) return; const taxa = v / kg;
     if(un === 'upa' && a === 'tilapia' && +b === 1){ COM.alevPeixe = taxa * COM.peso; aplicarPeso(); }
     else if(un === 'upa' && a === 'tilapia' && +b === 0){ COM.precoRacao = taxa / mixMedias().ca; aplicarPeso(); }
+    else if(un === 'ubp' && (+b === 1 || +b === 2) && COM.embUBP && COM.embUBP[a]){ const f = embFator(a === 'camarao' ? 'cam' : 'pei') || 1; COM.embUBP[a][+b - 1] = taxa / f; aplicarMix(); }   /* Rev. 50 */
     else { D.produtos.find(p => p.id === a).variaveis[+b][1] = taxa; recalcVar(un); } }
   else if(tipo === 'oper'){ const it = c.OP.itens.find(i => i.id === a); if(!it || !(it.fator > 0)) return; setOper(a, 'valor', v / it.fator);
     const oi = (st.oper[un] || []).find(i => i.id === a); if(oi && oi.comb && COM.comb[oi.comb] > 0) oi.litros = oi.valor / COM.comb[oi.comb];
@@ -3332,11 +3340,11 @@ function voltarEstudo(un){
   const O = DATA_ORIG[un], D = DATA[un];
   D.produtos.forEach((p, i) => p.variaveis.forEach((x, j) => x[1] = O.produtos[i].variaveis[j][1]));
   D.estrutura.modelo.forEach((x, i) => x[2] = O.estrutura.modelo[i][2]); recalcVar(un);
-  if(un === 'ubp' && typeof aplicarMix === 'function') aplicarMix();
+  if(un === 'ubp' && typeof aplicarMix === 'function'){ COM.embUBP = embUBP0(); COM.formaUBP = FORMA0(); aplicarMix(); }
   if(COM.energia && COM.energia[un]){ COM.energia[un] = { placa: true, band: 'vermelha' }; if(un === 'ubp') COM.ger.ativo = false; }
   if(un === 'upm'){ COM.comb = { diesel: 5.95, gasolina: 5.98 }; COM.perdas.upm = PERDAS0(); }
   if(un === 'upp'){ COM.upp.mp = { peixe: 100, camarao: 100 }; COM.upp.emb = { prod: 100, cx: 100 }; COM.perdas.upp = PERDAS0(); aplicarUPP(); }
-  if(un === 'ubm'){ COM.ubm.mp = Object.assign({}, UBM_MP0); COM.ubm.ingr = 100; COM.ubm.emb = 100; COM.perdas.ubm = PERDAS0(); aplicarUBM(); }
+  if(un === 'ubm'){ COM.ubm.mp = Object.assign({}, UBM_MP0); COM.ubm.ingr = 100; COM.ubm.emb = 100; COM.ubm.partes = ubmPartes0(); COM.perdas.ubm = PERDAS0(); aplicarUBM(); }
   if(un === 'uprfc'){ COM.uprfc.res = U10.prem.p_residuo; COM.uprfc.lenha = U10.prem.p_lenha; COM.uprfc.energia = 'enel'; COM.perdas.uprfc = PERDAS0(); aplicarUPRFC(); }
   if(un === 'ups'){ COM.ups.ins = 0; COM.perdas.ups = PERDAS0(); COM.energia.ups = { placa: true, band: 'verde' }; aplicarUPS(); }
   if(un === 'upale'){ COM.upale.racao = 100; COM.perdas.upale = PERDAS0(); COM.energia.upale = { placa: false, band: 'verde' }; aplicarUPALE(); }
@@ -3909,16 +3917,87 @@ function mixGrupos(){
   COM.mix.itens.forEach(it => { const x = mixVal(it); if(!x) return; const w = Math.max(0, +it.w || 0), G = g[x.mp.grupo];
     G.w += w; G.rec += w * x.rend * x.venda * fatorCanal(); G.comp += w * x.compra; G.n++; });
   return g; }
+/* ================================================================
+   Rev. 50 — O MIX MANDA EM TUDO (UBP-M)
+   Cada forma de produto paga a embalagem dos kg que saem dela; a CMS
+   sai só das linhas de filé; cada forma pode ter o seu imposto; o
+   trabalho da equipe e a parte congelada seguem o mix. Tudo calibrado
+   no mix do estudo: com ele, os totais ficam iguais aos da Rev. 49.
+   ================================================================ */
+const FORMAS_CAM = MIX_D.formas.map(f => f.forma), FORMAS_PEI = ['file', 'inteiro', 'inteiro0', 'posta', 'corpinho'];
+const NOME_FPEI = { file: 'Filé de peixe', inteiro: 'Peixe inteiro limpo', inteiro0: 'Peixe inteiro, sem limpar', posta: 'Posta de peixe', corpinho: 'Corpinho de peixe' };
+const nomeForma = f => FORMA_NOME[f] || NOME_FPEI[f] || (f === 'cms' ? 'Carne de peixe (CMS)' : f);
+/* trabalho de cada forma, comparado com filetar peixe (= 1): PESOS DE PARTIDA, não medidos — confiram com o grupo */
+const ESF0 = { 'Camarão inteiro fresco': 0.3, 'Camarão sem cabeça fresco': 0.6, 'Filé de camarão com cauda fresco': 1.0, 'Filé de camarão fresco': 1.2, 'Filé de camarão congelado': 1.4,
+               file: 1.0, inteiro: 0.4, inteiro0: 0.1, posta: 0.6, corpinho: 0.4 };
+const FORMA0 = () => ({ esf: Object.assign({}, ESF0), aliq: {} });
+COM.formaUBP = FORMA0();
+const embUBP0 = () => { const P = DATA_ORIG.ubp.produtos; return { camarao: [P[0].variaveis[1][1], P[0].variaveis[2][1]], pescado: [P[1].variaveis[1][1], P[1].variaveis[2][1]] }; };
+COM.embUBP = embUBP0();
+const ehCongelado = f => /congelad/i.test(f);
+function formasDaLinha(x){ return (x.mp.grupo === 'cam' && x.pr.id === 'mist') ? MIX_D.formas.map(f => [f.forma, f.part]) : [[x.pr.id, 1]]; }
+function esfLinha(x){ return formasDaLinha(x).reduce((s, [f, p]) => s + p * (COM.formaUBP.esf[f] ?? 1), 0); }
+function congLinha(x){   /* kg de produto congelado por kg que entra */
+  if(x.mp.grupo === 'cam' && x.pr.id === 'mist') return MIX_D.formas.reduce((s, f) => s + (ehCongelado(f.forma) ? f.part * f.rend : 0), 0) * (REND_MIST > 0 ? x.rend / REND_MIST : 0);
+  return ehCongelado(x.pr.id) ? x.rend : 0; }
+/* a CMS é feita com o resto da filetagem: só as linhas de filé geram CMS */
+function residuoFile(itens){ let w = 0, r = 0;
+  itens.forEach(it => { const x = mixVal(it); if(!x || x.mp.grupo !== 'pei') return; const ww = Math.max(0, +it.w || 0); w += ww; if(x.pr.id === 'file') r += ww * Math.max(0, 1 - x.rend); });
+  return w > 0 ? r / w : 0; }
+let RESID_EST = null;
+const residEstudo = () => RESID_EST != null ? RESID_EST : (RESID_EST = residuoFile(mixEstudo().itens));
+function cmsPorKgResto(){ const re = residEstudo(); return re > 0 ? cmsVal().rend / re : 0; }
+function cmsKgPeixe(){ return COM.mix.cms.on ? cmsPorKgResto() * residuoFile(COM.mix.itens) : 0; }   /* kg de CMS por kg de peixe que entra */
+function cmsKgLinha(x){ return COM.mix.cms.on && x.mp.grupo === 'pei' && x.pr.id === 'file' ? cmsPorKgResto() * Math.max(0, 1 - x.rend) : 0; }
+/* kg de produto (com a CMS) por kg que entra, num grupo */
+function prodKgPorKg(itens, g, ck){ let w = 0, p = 0;
+  itens.forEach(it => { const x = mixVal(it); if(!x || x.mp.grupo !== g) return; const ww = Math.max(0, +it.w || 0); w += ww; p += ww * (x.rend + ck(x)); });
+  return w > 0 ? p / w : 0; }
+let PROD_EST = null;
+function prodEstudo(g){ if(!PROD_EST){ const its = mixEstudo().itens, re = residEstudo(), ck = x => (x.mp.grupo === 'pei' && x.pr.id === 'file' && re > 0) ? CMS_SUG.rend / re * Math.max(0, 1 - x.rend) : 0;
+    PROD_EST = { cam: prodKgPorKg(its, 'cam', ck), pei: prodKgPorKg(its, 'pei', ck) }; } return PROD_EST[g]; }
+function embFator(g){ const e = prodEstudo(g); return e > 0 ? prodKgPorKg(COM.mix.itens, g, cmsKgLinha) / e : 1; }
+/* o imposto de cada forma (começa igual à alíquota efetiva do estudo para todas) */
+const aliqEf = () => DATA.ubp.tribDRE.impostos;
+function aliqForma(f){ const v = COM.formaUBP.aliq[f]; return v == null ? aliqEf() : v; }
+function aliqLinha(x){ const F = formasDaLinha(x); if(F.length === 1) return aliqForma(F[0][0]);
+  let w = 0, t = 0; F.forEach(([f, p]) => { const r = MIX_D.formas.find(y => y.forma === f), pv = (x.mp.formas && x.mp.formas[f]) ? x.mp.formas[f].venda : 1, q = p * (r ? r.rend : 1) * pv; w += q; t += q * aliqForma(f); });
+  return w > 0 ? t / w : aliqEf(); }
+function aliqGrupo(g){ if(!Object.keys(COM.formaUBP.aliq).length) return null;
+  let w = 0, t = 0; const F = fatorCanal();
+  COM.mix.itens.forEach(it => { const x = mixVal(it); if(!x || x.mp.grupo !== g) return; const q = Math.max(0, +it.w || 0) * x.rend * x.venda * F; w += q; t += q * aliqLinha(x); });
+  if(g === 'pei' && COM.mix.cms.on){ const tw = COM.mix.itens.reduce((a, it) => { const x = mixVal(it); return x && x.mp.grupo === 'pei' ? a + Math.max(0, +it.w || 0) : a; }, 0), q = tw * cmsKgPeixe() * cmsVal().preco; w += q; t += q * aliqForma('cms'); }
+  return w > 0 ? t / w : aliqEf(); }
+/* o trabalho da equipe: o estudo dimensionou a equipe para o mix dele a 100% */
+function cargaEstudo(){ const kgP = DATA_ORIG.ubp.kgPleno; return mixEstudo().itens.reduce((s, it) => { const x = mixVal(it); return x ? s + kgP * Math.max(0, +it.w || 0) / 100 * esfLinha(x) : s; }, 0); }
 function aplicarMix(){
   const D = DATA.ubp, O = DATA_ORIG.ubp, kgP = D.kgPleno, g = mixGrupos(), tot = g.cam.w + g.pei.w;
-  const cms = COM.mix.cms.on ? cmsVal() : { rend:0, preco:0 };
+  const cms = COM.mix.cms.on ? cmsVal() : { rend:0, preco:0 }, cmsKg = cmsKgPeixe();
+  if(!COM.embUBP) COM.embUBP = embUBP0();
   [['cam', 0, 'camarao'], ['pei', 1, 'pescado']].forEach(([k, i, pid]) => {
-    const G = g[k], p = D.produtos[i];
+    const G = g[k], p = D.produtos[i], E = COM.embUBP[pid], f = G.w > 0 ? embFator(k) : 1;
     p.kgMes = tot > 0 ? kgP * G.w / tot : 0;
-    if(G.w > 0){ p.variaveis[0][1] = G.comp / G.w; st.precos.ubp[pid] = G.rec / G.w + (k === 'pei' ? cms.rend * cms.preco : 0); }
+    p.variaveis[1][1] = E[0] * f; p.variaveis[2][1] = E[1] * f;       /* Rev. 50 — a embalagem segue os kg de produto que saem */
+    if(G.w > 0){ p.variaveis[0][1] = G.comp / G.w; st.precos.ubp[pid] = G.rec / G.w + (k === 'pei' ? cmsKg * cms.preco : 0); }
     else { p.variaveis[0][1] = O.produtos[i].variaveis[0][1]; st.precos.ubp[pid] = O.produtos[i].precoDRE; }   /* grupo fora do mix */
+    const aq = aliqGrupo(k); if(aq == null) delete p.aliq; else p.aliq = aq;   /* Rev. 50 — o imposto de cada forma */
   });
   recalcVar('ubp'); }
+function formaUBPEstudo(){ COM.formaUBP = FORMA0(); aplicarMix(); desenharTela(); }
+/* trabalho e imposto de cada forma: a tabela para mudar */
+function editoresFormaUBP(){ const ef = aliqEf(), lin = [];
+  FORMAS_CAM.forEach((f, i) => lin.push(['C' + i, f])); lin.push(['M', 'cms']); FORMAS_PEI.forEach((f, i) => lin.push(['P' + i, f]));
+  const mexido = JSON.stringify(COM.formaUBP) !== JSON.stringify(FORMA0());
+  return '<details class="mini" id="ubp-formas"' + (COM.aberto['ubp-formas'] ? ' open' : '') + ' ontoggle="COM.aberto[\'ubp-formas\']=this.open"><summary>🧑‍🏭 Trabalho e imposto de cada forma de produto</summary><div class="corpo-mini">'
+    + '<h5 class="upp-sub">🧑‍🏭 Trabalho de cada forma (filé de peixe = 1)</h5><div class="precos">'
+    + lin.filter(([k, f]) => f !== 'cms').map(([k, f]) => '<div class="item"><span>' + nomeForma(f) + '</span>' + passo('esf' + k, { nome: 'Trabalho — ' + nomeForma(f), get: () => COM.formaUBP.esf[f] ?? 1, set: v => { COM.formaUBP.esf[f] = v; }, step: 0.1, min: 0, max: 10, dec: 1, curto: true }) + '</div>').join('') + '</div>'
+    + '<h5 class="upp-sub">🧾 Imposto sobre a venda de cada forma</h5><div class="precos">'
+    + lin.map(([k, f]) => '<div class="item"><span>' + nomeForma(f) + '</span>' + passo('aq' + k, { nome: 'Imposto sobre a venda — ' + nomeForma(f), get: () => aliqForma(f), set: v => { COM.formaUBP.aliq[f] = v; aplicarMix(); }, step: 0.5, min: 0, max: 60, dec: 2, un: '%', curto: true }) + '</div>').join('') + '</div>'
+    + '<p class="dica">O <b>trabalho</b> compara cada forma com filetar peixe (= 1): limpar e filetar pedem mais mãos que vender inteiro. São <b>pesos de partida, não medidos</b> — confiram com o grupo de beneficiamento quantos kg cada pessoa faz por hora em cada forma. '
+    + 'A ferramenta considera que a equipe do estudo dá conta do mix do estudo a 100%; o resumo do mix mostra quanto do trabalho o mix de vocês pede. '
+    + 'O <b>imposto</b> começa igual para todas as formas: a alíquota efetiva do estudo, ' + fN(ef, 2) + '%. O ICMS do pescado no RJ depende do produto e da operação (fresco, congelado, processado): confirmem com a contabilidade antes de trocar.</p>'
+    + (mexido ? '<div class="botoes"><button type="button" class="lapis" onclick="formaUBPEstudo()">↺ Voltar aos pesos e ao imposto do estudo</button></div>' : '')
+    + '</div></details>'; }
 
 /* ---------- redesenho sem perder o lugar de quem está digitando ---------- */
 function mixBlocoAtualiza(){ if(!HAS_DOM) return; const b = document.getElementById('mixBloco'); if(b) b.innerHTML = mixBlocoHTML(); }
@@ -3969,20 +4048,26 @@ function mixContas(c){
   const L = { cam:c.linhas.find(l => l.p.id === 'camarao'), pei:c.linhas.find(l => l.p.id === 'pescado') };
   const cms = COM.mix.cms.on ? cmsVal() : { rend:0, preco:0 }, g = mixGrupos(), tot = g.cam.w + g.pei.w;
   const pvcr = c.T.iva ? ivaTaxas('ubp').pv * c.T.cr : 0;          /* crédito do IVA sobre a compra, se houver */
+  const PK = { cam: prodKgPorKg(COM.mix.itens, 'cam', cmsKgLinha), pei: prodKgPorKg(COM.mix.itens, 'pei', cmsKgLinha) };
   const linhas = COM.mix.itens.map((it, i) => {
     const x = mixVal(it); if(!x) return { i, it, x:null };
-    const l = L[x.mp.grupo], deb = l.deb, compraG = l.p.variaveis[0][1];
-    const outros = l.cu - compraG;                                  /* embalagem + parte de cada kg nos gastos do mês */
+    const l = L[x.mp.grupo], compraG = l.p.variaveis[0][1], embG = l.p.variaveis[1][1] + l.p.variaveis[2][1], pk = PK[x.mp.grupo];
+    const deb = (!c.T.iva && Object.keys(COM.formaUBP.aliq).length) ? aliqLinha(x) / 100 : l.deb;   /* Rev. 50 — o imposto da forma */
+    const embL = pk > 0 ? embG / pk * (x.rend + cmsKgLinha(x)) : embG;
+    const outros = l.cu - compraG - embG + embL;                    /* Rev. 50 — a embalagem da própria forma + a parte de cada kg nos gastos do mês */
     const cred = l.cred + (x.compra - compraG) * pvcr;
-    const extra = x.mp.grupo === 'pei' ? cms.rend * cms.preco : 0;  /* CMS feita com o resto do peixe */
+    const extra = cmsKgLinha(x) * cms.preco;                        /* Rev. 50 — a CMS sai só das linhas de filé */
     const kgEntra = tot > 0 ? c.kgTot * Math.max(0, +it.w || 0) / tot : 0;
     const minimo = x.rend > 0 ? (x.compra + outros - cred - extra * (1 - deb)) / ((1 - deb) * x.rend) : null;
     const F = fatorCanal(), sobraKg = (x.venda * F * x.rend + extra) * (1 - deb) + cred - x.compra - outros;
     return { i, it, x, kgEntra, kgSai:kgEntra * x.rend, minimo, sobraKg,
              abaixo: minimo == null || x.venda * F < minimo - 0.004 }; });
-  const validas = linhas.filter(r => r.x), kgCms = (c.kgs.pescado || 0) * cms.rend;
+  const validas = linhas.filter(r => r.x), kgCms = (c.kgs.pescado || 0) * cmsKgPeixe();
+  const cE = cargaEstudo(), cA = validas.reduce((s, r) => s + r.kgEntra * esfLinha(r.x), 0);   /* Rev. 50 — trabalho, congelado e preço equivalente */
   return { linhas, g, tot, cms, nAbaixo:validas.filter(r => r.abaixo).length, nValidas:validas.length,
-           kgSai: validas.reduce((s, r) => s + r.kgSai, 0) + kgCms, kgCms }; }
+           kgSai: validas.reduce((s, r) => s + r.kgSai, 0) + kgCms, kgCms,
+           trab: cE > 0 ? 100 * cA / cE : 0, kgCong: validas.reduce((s, r) => s + r.kgEntra * congLinha(r.x), 0),
+           nEquiv: validas.filter(r => r.x.pr.equiv && r.it.venda.modo !== 'meu').length }; }
 
 /* ---------- a tela do mix ---------- */
 const pct1 = v => fN(v, Math.abs(v - Math.round(v)) < 0.05 ? 0 : 1) + '%';
@@ -4032,12 +4117,17 @@ function mixResumoHTML(c, M){
     + '<span>Para cada kg que entra: <b>venda de ' + R2(vendaMed) + '</b> · <b>pago ao pescador ' + R2(compraMed) + '</b></span>'
     + '<span>Entram ' + KG(c.kgTot) + ' e saem cerca de <b>' + KG(M.kgSai) + '</b> de produto por mês</span>'
     + (M.nAbaixo ? '<span class="neg">🔴 ' + M.nAbaixo + (M.nAbaixo > 1 ? ' produtos estão' : ' produto está') + ' abaixo do preço mínimo</span>' : '<span class="pos">🟢 Todos os produtos acima do preço mínimo</span>')
+    + '<span class="' + (M.trab > 110.05 ? 'neg' : M.trab > 100.05 ? 'aten' : 'pos') + '">🧑‍🏭 Trabalho da equipe: <b>' + fN(M.trab, 0) + '%</b> do que o estudo dimensionou'
+      + (M.trab > 110.05 ? ' — a equipe não dá conta: menos filetagem, mais gente ou mais turnos' : M.trab > 100.05 ? ' — hora extra ou mais gente' : '') + '</span>'
+    + (M.kgSai > 0 ? '<span>🧊 ' + fN(100 * M.kgCong / M.kgSai, 0) + '% do produto sai congelado</span>' : '')
+    + (M.nEquiv ? '<span class="aten">⚠️ ' + M.nEquiv + (M.nEquiv > 1 ? ' linhas com preço equivalente' : ' linha com preço equivalente') + ': troquem pelo preço de mercado, senão trocar a forma não muda a venda</span>' : '')
     + '</div>'; }
 function barraVivaHTML(c, M){
   const sob = c.sobras;
   return '<div class="barra-viva" role="status"><span>' + (sob >= 0 ? '🟢 Sobram ' : '🔴 Faltam ') + '<b>' + R0(Math.abs(sob)) + '</b> no mês</span>'
     + '<span>Venda por kg que entra: <b>' + R2(c.kgTot > 0 ? c.recProd / c.kgTot : 0) + '</b></span>'
     + (M.nAbaixo ? '<span>🔴 ' + M.nAbaixo + ' abaixo do mínimo</span>' : '<span>🟢 todos acima do mínimo</span>')
+    + (M.trab > 100.05 ? '<span>🧑‍🏭 equipe a ' + fN(M.trab, 0) + '%</span>' : '') + (M.nEquiv ? '<span>⚠️ ' + M.nEquiv + ' com preço equivalente</span>' : '')
     + somaChip(COM.mix.itens.filter(it => MP_BY[it.mp]).reduce((a, it) => a + Math.max(0, +it.w || 0), 0)) + '</div>'; }
 function mixBlocoHTML(){
   const c = calc(), M = mixContas(c);
@@ -4053,7 +4143,7 @@ function mixBlocoHTML(){
   M.linhas.forEach(r => h += mixLinhaHTML(r));
   const C = COM.mix.cms, cv = cmsVal();
   h += '<div class="mix-item mix-cms"><div class="mix-campo mix-a"><span class="rot-m">Resto do peixe</span><label class="mix-esp" style="font-weight:600"><input type="checkbox" id="mix-cms-on"' + (C.on ? ' checked' : '') + ' onchange="mixCms(\'on\')"><span class="e" aria-hidden="true">♻️</span> Fazer CMS</label>'
-    + '<small>carne de peixe feita com o que sobra do filé · ' + T('cms', 'o que é?') + '</small></div>';
+    + '<small>carne de peixe feita com o que sobra do filé — só as linhas de filé geram CMS · ' + T('cms', 'o que é?') + '</small></div>';
   if(C.on){
     h += '<div class="mix-campo"><span class="rot-m">Como sai</span>Carne de peixe (CMS)</div>'
       + '<div class="mix-campo"><span class="rot-m">Quanto sai</span><small>' + KG(M.kgCms) + ' por mês</small></div>'
@@ -4068,12 +4158,16 @@ function mixBlocoHTML(){
     + '</div>' + soma100(soma, { de: 'do pescado que entra', ajuste: 'Diminuam o «% do total» de alguma linha ou toquem em «Ajustar para fechar 100%».',
         falta: 'Aumentem o «% do total» de alguma linha, acrescentem peixe ou camarão ou toquem em «Ajustar para fechar 100%».', extra: soma > 0 ? 'Enquanto não fecha, a ferramenta reparte na proporção do que foi digitado.' : '' })
     + (!fecha && soma > 0 ? '<div class="botoes" style="margin-top:8px"><button type="button" class="lapis" onclick="mixDistribuir()">Ajustar para fechar 100%</button></div>' : '');
+  h += editoresFormaUBP();
   h += nota('', '💡', '<b>Como ler:</b> ' + T('rendimento', 'Rendimento') + ' é quanto sai de produto de cada kg que entra (filé de peixe: perto de 43%; peixe inteiro limpo: 84%). '
     + 'O <b>preço mínimo de venda</b> é o menor preço do kg do produto que paga o peixe, a embalagem, os impostos e a parte de cada kg nos gastos do mês. '
     + 'Os valores sugeridos são os do estudo; na setinha, escolha «Do pescador» ou «Nosso valor» para digitar outro. '
+    + 'Cada linha paga a <b>embalagem dos kg de produto que saem dela</b> (filé gasta menos embalagem que peixe inteiro), a <b>CMS sai só das linhas de filé</b> e cada forma pode ter o <b>seu imposto</b> (tabela «Trabalho e imposto de cada forma»). '
     + '<b>Mistura do estudo</b> = 60% do camarão limpo congelado e 10% em cada uma das outras formas. <b>Inteiro limpo</b> = peixe sem vísceras. '
     + 'Camarão VM e peixe-sapo (tamboril) estão em «Outro», já com o nome: o estudo não tem preço para eles, digitem. Peixe de rio ou de lagoa também entra em «Outro», com o nome que vocês escreverem.'
     + (M.linhas.some(r => r.x && r.x.pr.equiv && r.it.venda.modo !== 'meu') ? ' <b>*</b> Preço equivalente: o estudo não tem preço para esta forma; a ferramenta calculou o preço que dá a mesma venda por kg que entra. Confiram no mercado.' : ''));
+  h += nota('', '🧊', 'A energia da UBP-M já sobe e desce com os kg que entram, como no estudo (energia de processo, mais uma parte fixa de 5%). O estudo <b>não separa a energia do túnel de congelamento</b>: '
+    + 'por isso a parte congelada (' + fN(M.kgSai > 0 ? 100 * M.kgCong / M.kgSai : 0, 0) + '% do produto agora) ainda não muda a conta de luz. Quando houver a lista de máquinas da UBP-M, a energia passa a seguir também o congelado (pendência).');
   h += nota('bom', '⚖️', '<b>A perda com os resíduos já está na conta:</b> é o ' + T('rendimento', 'rendimento') + '. No estudo, o camarão limpo rende 45% (de 10 kg saem 4,5 kg) e o filé de peixe, 43%. '
     + 'O grupo falou em <b>1 para 3 no camarão e 1 para 2 no peixe</b>. A ferramenta entende assim: de 3 kg de camarão sai 1 kg limpo (33%) e de 2 kg de peixe sai 1 kg de filé (50%). '
     + '<button type="button" class="lapis" id="mix-rend-grupo" onclick="mixRendGrupo()">⚖️ Usar o rendimento falado pelo grupo</button> '
@@ -4431,6 +4525,7 @@ function controleCanal(n){ const C = COM.canal, F = fatorCanal();
     + '</div><div class="precos" style="margin-top:10px">'
     + '<div class="item"><span>🛍️ Parte vendida no varejo</span>' + passo('canalPv', { nome: 'Parte vendida no varejo, em porcentagem', get: () => COM.canal.pv, set: v => { COM.canal.pv = v; aplicarMix(); }, step: 5, min: 0, max: 100, dec: 0, un: '%', curto: true }) + '</div>'
     + '<div class="item"><span>💲 No varejo, o kg sai mais caro em</span>' + passo('canalMais', { nome: 'Quanto o varejo paga a mais que o atacado, em porcentagem', get: () => COM.canal.mais, set: v => { COM.canal.mais = v; aplicarMix(); }, step: 5, min: 0, max: 300, dec: 0, un: '%', curto: true }) + '</div></div>'
+    + (C.pv > 0 ? '' : '<p class="dica">⚪ Com tudo no atacado, «no varejo, o kg sai mais caro em» não muda a conta: só vale quando alguma parte vai para o varejo.</p>')
     + '<p class="dica"><b>Atacado</b>: venda em quantidade, para mercado, peixaria ou restaurante — é o preço do estudo, na lista do passo 2. <b>Varejo</b>: venda aos poucos, direto a quem vai comer. '
     + (C.pv > 0 ? 'Com ' + C.pv + '% no varejo, o preço médio de venda fica <b>' + fN((F - 1) * 100, 1) + '% maior</b>. ' : '')
     + 'Os 25% a mais do varejo são só um exemplo: perguntem no mercado. O varejo tem gastos que o estudo não traz — balcão, balança, vendedor, produto que estraga na vitrine.</p></div>'; }
@@ -4468,16 +4563,34 @@ function mesUBP(fc, fp){
   return simular(() => { const D = DATA.ubp, f = { camarao: fc / 100, pescado: fp / 100 };
     const tot = D.produtos.reduce((s, p) => s + p.kgMes, 0), phi = tot > 0 ? D.produtos.reduce((s, p) => s + p.kgMes * f[p.id], 0) / tot : 0;
     if(phi > 0){ D.produtos.forEach(p => { p.kgMes *= f[p.id] / phi; }); st.ocup = st.ocup * phi; } else st.ocup = 0; }).c; }
-function setAnoUbp(grupo, campo, v){ if(grupo) COM.anoUbp[grupo][campo] = v; else COM.anoUbp[campo] = v; desenharTela(); }
+function setAnoUbp(grupo, campo, v){ if(grupo) COM.anoUbp[grupo][campo] = v; else COM.anoUbp[campo] = v; if(grupo === 'cam' && campo === 'pct') COM.anoUbp.cam.auto = false; desenharTela(); }
+function anoCamAuto(){ COM.anoUbp.cam.auto = true; desenharTela(); }
+/* Rev. 50 — o defeso de cada espécie, com a norma. Só entra defeso com norma conferida. */
+const DEF_CAM = 'Portaria SAP/MAPA nº 656/2022, art. 2º: 28 de janeiro a 30 de abril no RJ, para camarão-rosa, sete-barbas, branco, santana e barba-ruça';
+const DEFESO_ESP = { 'cam:Barba Russa': {}, 'cam:7 barbas': {}, 'cam:Rosa': {}, 'cam:VG': { conf: 'VG é classificação de tamanho: confiram a espécie' } };
+const DEFESO_CONF = { 'pei:Tainha': 'tainha', 'pei:Badejo': 'badejo', 'pei:Sardinha Maromba': 'sardinha-maromba (o defeso da sardinha-verdadeira vale para o cerco de traineira)' };
+function defesoMix(){ let wc = 0, wl = 0; const no = [], fora = [], conf = [];
+  COM.mix.itens.forEach(it => { const x = mixVal(it); if(!x) return; const w = Math.max(0, +it.w || 0);
+    if(x.mp.grupo === 'cam'){ wc += w; const nome = x.mp.outro ? (it.nome || 'outro camarão') : x.mp.nome, d = DEFESO_ESP[x.mp.id];
+      if(!x.mp.outro && origemDe(x.mp) === 'cativeiro'){ wl += w; fora.push(nome); }
+      else if(d){ no.push(nome + (d.conf ? ' (' + d.conf + ')' : '')); }
+      else { no.push(nome + ' (sem a espécie conferida: a ferramenta põe no defeso — confiram)'); } }
+    else if(DEFESO_CONF[x.mp.id] && !conf.includes(DEFESO_CONF[x.mp.id])) conf.push(DEFESO_CONF[x.mp.id]); });
+  return { pct: wc > 0 ? 100 * wl / wc : 0, no, fora, conf }; }
 function anoUBP(c){
   const A = COM.anoUbp, n1 = A.cam.meses, n2 = A.pes.meses, nN = 12 - n1 - n2;
+  const DM = defesoMix(), pcAuto = Math.round(DM.pct * 10) / 10, pcCam = A.cam.auto === false ? A.cam.pct : pcAuto;   /* Rev. 50 — pelo mix */
   const botoes = (ops, atual, grupo, campo, suf) => '<div class="botoes">' + ops.map(o => '<button type="button" class="op" aria-pressed="' + (atual === o) + '" onclick="setAnoUbp(' + (grupo ? '\'' + grupo + '\'' : 'null') + ',\'' + campo + '\',' + o + ')">' + o + '%' + (suf || '') + '</button>').join('') + '</div>';
   let h = nota('', '🚫', 'O ' + T('defeso', 'defeso') + ' é de cada espécie, não da fábrica inteira. No mar do RJ, o defeso dos camarões vai de <b>28 de janeiro a 30 de abril</b> (Portaria SAP/MAPA nº 656/2022) — fevereiro, março e abril na tela; o estudo usou março a maio, a regra antiga. Nesses meses a fábrica continua trabalhando com o peixe — e com camarão de cativeiro ou congelado, se houver. '
     + 'As datas e as regras de cada espécie mudam por portaria: confiram a tabela de defesos da FIPERJ.');
   h += '<div class="ctl" style="border-top:0"><div class="rot">🦐 Defeso do camarão: quantos meses?</div>'
     + passo('anoCam', { nome: 'Meses de defeso do camarão', get: () => COM.anoUbp.cam.meses, set: v => { COM.anoUbp.cam.meses = Math.round(v); }, step: 1, min: 0, max: 12, dec: 0, un: 'meses', curto: true }) + '</div>';
-  h += '<div class="ctl"><div class="rot">🦐 Nesses meses, quanto camarão ainda entra na fábrica?</div>' + botoes([0, 10, 20, 50], A.cam.pct, 'cam', 'pct', ' do normal')
-    + '<p class="dica">0% = sem camarão nenhum. Camarão de cativeiro não tem defeso: se a fábrica comprar de criação, escolham quanto.</p></div>';
+  h += '<div class="ctl"><div class="rot">🦐 Nesses meses, quanto camarão ainda entra na fábrica?</div><div class="botoes">'
+    + '<button type="button" class="op" aria-pressed="' + (A.cam.auto !== false) + '" onclick="anoCamAuto()">🔁 Pelo mix: ' + pctTxt(pcAuto) + ' do normal</button>'
+    + [0, 10, 20, 50].map(o => '<button type="button" class="op" aria-pressed="' + (A.cam.auto === false && A.cam.pct === o) + '" onclick="setAnoUbp(\'cam\',\'pct\',' + o + ')">' + o + '% do normal</button>').join('') + '</div>'
+    + '<p class="dica"><b>Pelo mix</b>: continua entrando só o camarão do mix que não tem defeso. '
+    + (DM.no.length ? 'No defeso (' + DEF_CAM + '): ' + lista(DM.no) + '. ' : '') + (DM.fora.length ? 'Continua: ' + lista(DM.fora) + ', fora da portaria. ' : 'Nenhum camarão do mix é de cativeiro. ') + '0% = sem camarão nenhum.</p></div>'
+    + (DM.conf.length ? nota('atencao', '🔎', 'Peixes do mix com regra na tabela de defesos da FIPERJ, a conferir antes de usar: ' + lista(DM.conf) + '. A ferramenta não põe defeso de peixe sem a norma conferida: se houver, usem o passo abaixo.') : '');
   h += '<div class="ctl"><div class="rot">🐟 E o peixe, nesses mesmos meses?</div>' + botoes([50, 75, 100, 125], A.pesNoCam, null, 'pesNoCam', ' do normal')
     + '<p class="dica">100% = o peixe continua igual. Acima de 100%, a fábrica aproveita a linha parada do camarão para beneficiar mais peixe.</p></div>';
   h += '<div class="ctl"><div class="rot">🐟 Algum peixe importante tem defeso? Quantos meses?</div>'
@@ -4489,7 +4602,7 @@ function anoUBP(c){
   for(let i = 0; i < n2; i++) marca[(1 + n1 + i) % 12] = 'f';
   h += '<div class="calendario" aria-hidden="true">' + MESES.map((m, i) => '<span class="' + marca[i] + '">' + m + '</span>').join('') + '</div>'
     + '<p class="dica" style="margin-top:0">🔴 defeso do camarão' + (n2 > 0 ? ' · 🟡 defeso de peixe (a posição no calendário é só um exemplo)' : '') + '</p>';
-  const normal = c.sobras, m1 = n1 > 0 ? mesUBP(A.cam.pct, A.pesNoCam) : null, m2 = n2 > 0 ? mesUBP(100, A.pes.pct) : null;
+  const normal = c.sobras, m1 = n1 > 0 ? mesUBP(pcCam, A.pesNoCam) : null, m2 = n2 > 0 ? mesUBP(100, A.pes.pct) : null;
   const s1 = m1 ? m1.sobras : 0, s2 = m2 ? m2.sobras : 0, anoS = nN * normal + n1 * s1 + n2 * s2, d = destino(anoS, 'ubp', 12);
   h += '<div class="ano">';
   h += '<div class="mes"><span class="ic" aria-hidden="true">🟢</span><span class="r">Mês normal (' + pOc(st.ocup) + ')</span><b class="' + corSaldo(normal) + '">' + R0(normal) + '</b><span class="r">× ' + nN + ' meses = ' + R0(nN * normal) + '</span></div>';
@@ -4822,7 +4935,7 @@ function whatsComunidade(){
     + '\nQuilos vendáveis: ' + pescKgApp(R.vendavel) + '\nPreço mínimo: ' + fB2(R.minimo) + '/kg' + '\nPreço sugerido: ' + fB2(R.sugerido) + '/kg'
     + (R.benefKg > 0 ? '\n\n*Se for beneficiado* (+' + fB2(R.benefKg) + '/kg de mão de obra, energia, água, ingredientes, higienização e embalagem)'
         + '\nPreço mínimo integrado: ' + fB2(R.minimoInt) + '/kg' + '\nPreço sugerido integrado: ' + fB2(R.sugeridoInt) + '/kg' : '')
-    + '\n\nCalculado com as contas do app Preço Justo — Pescador (Pescarte).' + '\nConferido na ferramenta da comunidade — Rev. 49.';
+    + '\n\nCalculado com as contas do app Preço Justo — Pescador (Pescarte).' + '\nConferido na ferramenta da comunidade — Rev. 50.';
   COM.msgPesc = ''; window.open('https://wa.me/?text=' + encodeURIComponent(msg), '_blank', 'noopener'); }
 
 function resultadoPescador(){
@@ -5687,7 +5800,7 @@ if(HAS_DOM) document.addEventListener('keydown', e => { if(!COM.tut) return; if(
    a tela nunca mostram valores diferentes.
    ================================================================ */
 COM.cart = null;
-const CART_REV = 'Rev. 49';
+const CART_REV = 'Rev. 50';
 /* PDFs prontos, com os valores do estudo, publicados na pasta cartilhas/ do site (só aparecem quando a ferramenta é aberta pela internet) */
 const CART_ARQ = { upa: 'Cartilha_aba_Criacao_de_tilapia', ubp: 'Cartilha_aba_Beneficiamento', upm: 'Cartilha_aba_Criacao_de_mariscos', pescador: 'Cartilha_aba_Minha_pescaria', barco: 'Cartilha_aba_Barco_de_pesca' }, CART_PDF_DATA = '11/11/2026';
 const cartNoSite = () => HAS_DOM && /^https?:$/.test(location.protocol);
@@ -6537,7 +6650,29 @@ DATA.ubm.produtos.forEach(p => { PROD[p.id] = [UBM_FORMA[p.forma][0], p.nome]; }
 DATA.ubm.rateioEst = { pesos: {} };
 DATA.ubm.produtos.forEach(p => Object.defineProperty(DATA.ubm.rateioEst.pesos, p.id, { get: () => Math.max(0, p.kgMes) * p.cru, enumerable: true }));
 function UBM0(){ const O = DATA_ORIG.ubm.produtos;
-  return { atac: Object.fromEntries(O.map(p => [p.id, p.precoDRE])), pv: 0, mp: Object.assign({}, UBM_MP0), ingr: 100, emb: 100, icms: 'planilha' }; }
+  return { atac: Object.fromEntries(O.map(p => [p.id, p.precoDRE])), pv: 0, mp: Object.assign({}, UBM_MP0), ingr: 100, emb: 100, icms: 'planilha', partes: ubmPartes0() }; }
+/* Rev. 50 — a parte de cada espécie que vira in natura, pacote ou conserva (o estudo dá a de partida) */
+const UBM_LISTA = [['mexilhao', '🦪', 'Mexilhão', 'do'], ['ostra', '🦪', 'Ostra', 'da'], ['vieira', '🐚', 'Vieira', 'da']];
+function ubmPartes0(){ const O = DATA_ORIG.ubm.produtos, r = {};
+  UBM_LISTA.forEach(([e]) => { const P = O.filter(p => p.esp === e), t = P.reduce((s, p) => s + p.kgMes * p.cru, 0); r[e] = Object.fromEntries(P.map(p => [p.id, t > 0 ? 100 * p.kgMes * p.cru / t : 0])); });
+  return r; }
+function ubmPartesIguais(P){ const P0 = ubmPartes0(); P = P || COM.ubm.partes; return UBM_LISTA.every(([e]) => Object.keys(P0[e]).every(id => Math.abs((+P[e][id] || 0) - P0[e][id]) < 1e-6)); }
+function ubmPartesPreset(k){ const O = DATA_ORIG.ubm.produtos;
+  if(k === 'estudo') COM.ubm.partes = ubmPartes0();
+  else UBM_LISTA.forEach(([e]) => O.filter(p => p.esp === e).forEach(p => { COM.ubm.partes[e][p.id] = (k === 'nat' && /Nat$/.test(p.id)) || (k === 'ben' && /Ben$/.test(p.id)) || (k === 'con' && /Con$/.test(p.id)) ? 100 : 0; }));
+  aplicarUBM(); desenharTela(); }
+function controleMixUBM(n){ const U = COM.ubm, D = DATA.ubm, P0 = ubmPartes0(), oc = st.ocup / 100;
+  const pre = (k, ic, t, on) => '<button type="button" class="op" aria-pressed="' + on + '" onclick="ubmPartesPreset(\'' + k + '\')"><span class="e" aria-hidden="true">' + ic + '</span>' + t + '</button>';
+  const todos = suf => UBM_LISTA.every(([e]) => D.produtos.filter(p => p.esp === e).every(p => Math.abs((+U.partes[e][p.id] || 0) - (new RegExp(suf + '$').test(p.id) ? 100 : 0)) < 1e-6));
+  let h = '<div class="ctl"><div class="rot"><span class="n">' + n + '</span>🥫 O que fazer com o marisco que chega?</div><div class="botoes">'
+    + pre('estudo', '📋', 'Como no estudo', ubmPartesIguais()) + pre('nat', '🌊', 'Tudo in natura', todos('Nat')) + pre('ben', '📦', 'Tudo em pacote', todos('Ben')) + pre('con', '🫙', 'Tudo em conserva', todos('Con')) + '</div>';
+  UBM_LISTA.forEach(([e, ic, nome, art]) => { const P = D.produtos.filter(p => p.esp === e), soma = P.reduce((s, p) => s + Math.max(0, +U.partes[e][p.id] || 0), 0);
+    h += '<div class="ubm-esp"><b>' + ic + ' ' + nome + '</b><div class="precos">' + P.map(p => '<div class="item"><span>' + PROD[p.id][0] + ' ' + p.nome + '</span>'
+      + passo('ubmParte-' + p.id, { nome: 'Parte ' + art + ' ' + nome.toLowerCase() + ' — ' + p.nome, get: () => COM.ubm.partes[e][p.id], set: v => { COM.ubm.partes[e][p.id] = v; aplicarUBM(); }, step: 5, min: 0, max: 100, dec: 1, un: '%', curto: true })
+      + '<span class="dica" style="margin:0">' + ubmQtd(p, p.kgMes * oc) + ' no mês · estudo: ' + pctTxt(P0[e][p.id]) + '</span></div>').join('') + '</div>'
+      + soma100(soma, { de: art + ' ' + nome.toLowerCase(), ajuste: 'Diminuam a parte de algum produto.', falta: 'Aumentem a parte de algum produto.', extra: soma > 0 ? 'Enquanto não fecha, a ferramenta reparte na proporção.' : '' }) + '</div>'; });
+  return h + '<p class="dica">É a parte do marisco de cada espécie que vira cada produto. O marisco que chega das UPMs não muda (passo 1): muda o que se faz com ele — '
+    + 'a quantidade de cada produto, as vendas, os ingredientes, a embalagem e as sobras. Pacote e conserva gastam mais marisco por unidade e pedem potes, ingredientes e embalagem; o preço de cada um está no passo 2.</p></div>'; }
 COM.ubm = UBM0();
 COM.ocup.ubm = 100;
 COM.energia.ubm = { placa: true, band: 'vermelha' };
@@ -6552,6 +6687,14 @@ function aplicarUBM(){
     p.variaveis[2][1] = o.variaveis[2][1] * Math.max(0, U.emb) / 100;
     p.aliq = U.icms === 'estudo' && p.esp !== 'mexilhao' ? 22.5 : o.aliq;
     st.precos.ubm[p.id] = Math.max(0, U.atac[p.id]) * (1 + clamp(U.pv, 0, 100) / 100 * (p.fV - 1)); });
+  /* Rev. 50 — o mix dos produtos: o marisco de cada espécie repartido pelas partes escolhidas */
+  const O = DATA_ORIG.ubm.produtos, igual = !U.partes || ubmPartesIguais(U.partes);
+  D.produtos.forEach((p, i) => { const o = O[i];
+    if(igual){ p.kgMes = o.kgMes; p.perfil = o.perfil.slice(); return; }
+    const irmas = O.filter(q => q.esp === p.esp), soma = irmas.reduce((s, q) => s + Math.max(0, +U.partes[p.esp][q.id] || 0), 0), parte = soma > 0 ? Math.max(0, +U.partes[p.esp][p.id] || 0) / soma : 0;
+    p.kgMes = irmas.reduce((s, q) => s + q.kgMes * q.cru, 0) * parte / p.cru;
+    p.perfil = o.perfil.map((x, m) => irmas.reduce((s, q) => s + q.perfil[m] * q.cru, 0) * parte / p.cru); });
+  D.kgPleno = D.produtos.reduce((s, p) => s + p.kgMes, 0);
   recalcVar('ubm'); }
 aplicarUBM();
 
@@ -6658,6 +6801,7 @@ function escolhasUBM(){
     + '<b>A diferença é de ' + R0(Math.abs(dI)) + ' por ano nas sobras.</b> Antes de decidir qualquer coisa, a contabilidade precisa dizer qual é o certo. Nos dois casos entram ainda 2,5% sobre todas as vendas e 0,65% de PIS.</p></div>';
   h += controlePerdas(un, 6);
   h += controleEnergia(un, 7);
+  h += controleMixUBM(8);   /* Rev. 50 */
   return h; }
 /* quanto as sobras do ano mudam com a outra regra de ICMS (positivo = a regra da tela é melhor) */
 function ubmIcmsEfeito(){ const s0 = isolar(() => { st.un = 'ubm'; st.ocup = COM.ocup.ubm; return calc().sobras; });
@@ -8111,9 +8255,17 @@ function escolhasUPRFC(){
   h += '<div class="ctl"><div class="rot"><span class="n">9</span>🧾 De quem a fábrica compra o resíduo?</div><div class="precos">'
     + '<div class="item"><span>🤝 Compras de cooperados</span>' + passo('uprfcCoop', { nome: 'Parte do resíduo comprada de cooperados', get: () => COM.uprfc.coop, set: v => { COM.uprfc.coop = v; }, step: 10, min: 0, max: 100, dec: 0, un: '%' })
     + '<span class="dica" style="margin:0">estudo: 30% (70% de peixarias e de quem não é cooperado)</span></div></div>'
-    + '<p class="dica">Comprar de cooperado é ' + T('atoCoop', 'ato cooperado') + '. O resultado do que vem de quem não é cooperado <b>não se divide</b>: vai para o FATES (Lei 5.764/71, art. 87).</p></div>';
+    + '<p class="dica">Comprar de cooperado é ' + T('atoCoop', 'ato cooperado') + '. O resultado do que vem de quem não é cooperado <b>não se divide</b>: vai para o FATES (Lei 5.764/71, art. 87).</p>' + efeitoAtoUPRFC() + '</div>';
   return h; }
 
+/* Rev. 50 — o efeito na hora: de quem se compra o resíduo muda para onde vai a sobra, não o tamanho dela */
+function efeitoAtoUPRFC(){ const c = calc(), d = c.dest, S = c.sobras, pc = COM.uprfc.coop;
+  if(!(S > 0.5) || !d) return nota('alerta', '🔴', 'Neste cenário a fábrica não deixa sobra no mês: não há o que dividir nem o que mandar para o FATES.');
+  if(!(d.nc > 0.5)) return nota('bom', '🟢', '<b>Todo o resíduo vem de cooperados:</b> a sobra do mês (' + R0(S) + ') é do ato cooperado. Depois dos fundos, ficam <b>' + R0(d.liq) + '</b> para a assembleia.');
+  return nota('atencao', '🧾', 'Com <b>' + pctTxt(pc) + ' do resíduo comprado de cooperados</b>, da sobra do mês (' + R0(S) + '): <b>' + R0(d.coop) + '</b> vêm do ato cooperado e <b>' + R0(d.nc) + '</b> do resíduo de quem não é cooperado. '
+    + (d.irpj + d.csll > 0.5 ? 'Essa parte não se divide: paga <b>' + R0(d.irpj + d.csll) + '</b> de IRPJ e CSLL (estimativa) e o resto, <b>' + R0(d.fatesNC) + '</b>, vai para o FATES. '
+                             : 'Essa parte não se divide e vai inteira para o FATES: <b>' + R0(d.fatesNC) + '</b>. Não paga IRPJ nem CSLL porque, com a depreciação das máquinas, o resultado contábil não é positivo. ')
+    + 'Ficam <b>' + R0(d.liq) + '</b> para a assembleia.'); }
 /* ---------- o resultado ---------- */
 function resultadoUPRFC(c){
   const un = 'uprfc', sob = c.sobras, O = eqUn(c), fv = c.fv == null ? 1 : c.fv, M = uprfcMedia(c), q = c.kgTot, U = COM.uprfc, E = uprfcInd();
