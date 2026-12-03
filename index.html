@@ -3059,6 +3059,7 @@ function notaVoz(v){ const n = (v.name || '') + ' ' + (v.voiceURI || ''); let p;
 function escolherVoz(){ if(!VOZ.ok) return; const vs = (speechSynthesis.getVoices() || []).map(v => [notaVoz(v), v]).filter(x => x[0] >= 0).sort((a, b) => b[0] - a[0]);
   VOZ.voz = vs.length ? vs[0][1] : null; }
 /* o texto como se fala: sem emoji, com R$, toneladas, quilos e siglas por extenso, e pausas no lugar dos parênteses */
+const MESES_F = { jan:'janeiro', fev:'fevereiro', mar:'março', abr:'abril', mai:'maio', jun:'junho', jul:'julho', ago:'agosto', set:'setembro', out:'outubro', nov:'novembro', dez:'dezembro' };
 function paraFala(t){ const mi = (n, neg) => (neg ? 'menos ' : '') + n + (/^1(,0+)?$/.test(n) ? ' milhão de reais' : ' milhões de reais');
   return String(t).replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ')
     .replace(/[\u{1F000}-\u{1FAFF}\u{2600}-\u{27BF}\u{2B00}-\u{2BFF}\u{FE0F}\u{200D}\u{20E3}]/gu, ' ')
@@ -3067,14 +3068,20 @@ function paraFala(t){ const mi = (n, neg) => (neg ? 'menos ' : '') + n + (/^1(,0
     .replace(/(−|-)\s?R\$\s?([\d.]+),(\d{2})\b/g, (m, s, r, c) => 'menos ' + r + ' reais' + (c !== '00' ? ' e ' + c + ' centavos' : ''))
     .replace(/R\$\s?([\d.]+),(\d{2})\b/g, (m, r, c) => (r === '0' ? '' : r + (r === '1' ? ' real' : ' reais')) + (c !== '00' ? (r === '0' ? '' : ' e ') + c + ' centavos' : ''))
     .replace(/(−|-)\s?R\$\s?([\d.]+)/g, 'menos $2 reais').replace(/R\$\s?([\d.]+)/g, (m, r) => r + (r === '1' ? ' real' : ' reais'))
+    .replace(/\b(\d{1,2})\/(jan|fev|mar|abr|mai|jun|jul|ago|set|out|nov|dez)\b/g, (m, d, ms) => d + ' de ' + MESES_F[ms])
+    .replace(/\b(jan|fev|mar|abr|mai|jun|jul|ago|set|out|nov|dez)\/(\d{2})\b/g, (m, ms, a) => MESES_F[ms] + ' de 20' + a)
+    .replace(/\b(jan|fev|mar|abr|mai|jun|jul|ago|set|out|nov|dez)\s?[–-]\s?(jan|fev|mar|abr|mai|jun|jul|ago|set|out|nov|dez)\b/g, (m, a, b) => MESES_F[a] + ' a ' + MESES_F[b])
+    .replace(/([0-9A-Za-zÀ-ú])–(?=[0-9A-Za-zÀ-ú])/g, '$1 a ')
     .replace(/−\s?(?=\d)/g, 'menos ').replace(/[−–—·•|]/g, ', ').replace(/×/g, ' vezes ').replace(/≥/g, ' maior ou igual a ').replace(/≤/g, ' menor ou igual a ')
     .replace(/CO₂e/g, 'gás carbônico equivalente').replace(/(\d)\s?kWh\b/g, '$1 quilowatts-hora').replace(/(\d)\s?kW\b/g, '$1 quilowatts')
     .replace(/(\d)\s?(t|kg|km|m³|st|g)\s?\/\s?(mês|ano|dia|h|t|kg)\b/g, (m, d, u, q) => d + ' ' + u + ' por ' + (q === 'h' ? 'hora' : q === 't' ? 'tonelada' : q === 'kg' ? 'quilo' : q))
+    .replace(/\s?\/\s?(mês|ano|dia|h|t|kg)(?![\wÀ-ú])/g, (m, q) => ' por ' + (q === 'h' ? 'hora' : q === 't' ? 'tonelada' : q === 'kg' ? 'quilo' : q))
+    .replace(/\b(a|por|cada|uma)\s+t(?![\wÀ-ú])/g, '$1 tonelada')
     .replace(/(\d)\s?h\b(?![a-zA-ZÀ-ú])/g, '$1 horas')
-    .replace(/(^|[^\d.,])(\d[\d.,]*)\s?(t|kg|km)\b(?![a-zA-ZÀ-ú])/g, (m, a, n, u) => a + n + ' ' + ({ t: 'tonelada', kg: 'quilo', km: 'quilômetro' })[u] + (n === '1' ? '' : 's'))
+    .replace(/(^|[^\d.,])(\d[\d.,]*)\s?(t|kg|km)\b(?![a-zA-ZÀ-ú])/g, (m, a, n, u) => a + n + ' ' + ({ t: 'tonelada', kg: 'quilo', km: 'quilômetro' })[u] + (/^(1|[01],\d+)$/.test(n) ? '' : 's'))
     .replace(/\bkg\b/g, 'quilo')
     .replace(/(\d)\s?m³/g, '$1 metros cúbicos').replace(/m³/g, 'metro cúbico').replace(/(\d)\s?m²/g, '$1 metros quadrados').replace(/(\d)\s?st\b/g, '$1 estéreos').replace(/(\d)\s?ha\b/g, '$1 hectares')
-    .replace(/\ba\.a\./g, 'ao ano').replace(/\ba\.m\./g, 'ao mês').replace(/\bnº\s?/g, 'número ').replace(/\bRev\.\s?/g, 'revisão ').replace(/\b10-B\b/g, '10 B')
+    .replace(/\ba\.a\./g, 'ao ano').replace(/\ba\.m\./g, 'ao mês').replace(/\bnº\s?/g, 'número ').replace(/\bRev\.\s?/g, 'revisão ').replace(/\b10-B\b/g, '10 B').replace(/\b([A-Z]{1,3})-(\d)/g, '$1 $2')
     .replace(/\bEBITDA\b/g, 'ebítida').replace(/\bPEA\b/g, 'pê é a').replace(/CO₂/g, 'gás carbônico')
     .replace(/\s*\(([^()]*)\)/g, ', $1,').replace(/«|»|"/g, '').replace(/\s+,/g, ',').replace(/,\s*(,\s*)+/g, ', ').replace(/,\s*([.!?:;])/g, '$1').replace(/\s{2,}/g, ' ').trim(); }
 /* frase por frase: pausas naturais, e o Chrome não corta a fala longa no meio (sem lookbehind: funciona em iPhone antigo) */
