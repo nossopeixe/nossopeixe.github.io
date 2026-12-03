@@ -3,10 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Quanto custa o nosso peixe? — Rev. 50 Comunidade</title>
+<title>Quanto custa o nosso peixe? — Rev. 51 Comunidade</title>
 <style>
 /* ================================================================
-   REV. 50 COMUNIDADE — versão para pescadores e aquicultores
+   REV. 51 COMUNIDADE — versão para pescadores e aquicultores
    Mesmo motor de cálculo da Rev. 14 técnica. Muda a apresentação:
    letras grandes, ícones, frases simples, botão de ouvir.
    ================================================================ */
@@ -622,8 +622,23 @@ a.btn{display:inline-flex;align-items:center;text-decoration:none}
 .tutbox{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(min(100vw - 24px, 496px) * .1211 + 26px + env(safe-area-inset-bottom, 0px));z-index:60;width:min(680px, calc(100vw - 16px));
   background:#fff;border:3px solid var(--boia);border-radius:18px;padding:12px 14px 12px;box-shadow:0 10px 34px rgba(10,61,98,.35)}
 .tutbox[hidden]{display:none}
-.tut-topo{display:flex;gap:10px;align-items:center;font-size:.88rem;color:var(--tinta2);font-weight:700}
+.tut-topo{display:flex;gap:10px;align-items:center;font-size:.88rem;color:var(--tinta2);font-weight:700;cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none}
+/* Rev. 51 — caixa do tutorial que se arrasta e muda de tamanho */
+.tut-pega{font-size:1.1rem;line-height:1;color:var(--boia)}
+.tut-tit{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.tut-formas{display:flex;gap:4px}
+.tut-formas button{border:1px solid var(--linha);background:#fff;border-radius:8px;min-width:32px;height:32px;font-size:1rem;line-height:1;color:var(--mar);cursor:pointer;padding:0 6px}
+.tut-formas button[aria-pressed=true]{background:var(--mar);border-color:var(--mar);color:#fff}
+.tutbox.solta{transform:none;bottom:auto;max-width:calc(100vw - 8px)}
+.tutbox.alto{display:flex;flex-direction:column;overflow:hidden}
+.tutbox.alto p{flex:1 1 auto;max-height:none;min-height:2.6em}
+.tutbox.arrastando{box-shadow:0 16px 44px rgba(10,61,98,.45);opacity:.97}.tutbox.arrastando .tut-topo{cursor:grabbing}
+.tut-ajuste{position:absolute;right:3px;bottom:1px;width:24px;height:24px;display:flex;align-items:flex-end;justify-content:flex-end;font-size:.95rem;line-height:1;color:var(--boia);cursor:nwse-resize;touch-action:none;user-select:none}
+.tut-n{font-variant-numeric:tabular-nums}.tut-n .ct{display:none}
+.tutbox{container:tutcx / inline-size}
+@container tutcx (max-width:470px){ .tut-n .lg{display:none} .tut-n .ct{display:inline} }
 .tut-topo .tut-n{margin-left:auto;white-space:nowrap}
+@media (max-width:420px){ .tut-topo{gap:6px} .tut-formas button{min-width:28px;height:28px;padding:0 4px} .tut-topo .tut-n{font-size:.8rem} }
 .tut-x{border:0;background:var(--espuma);border-radius:10px;width:38px;height:38px;font-size:1rem;color:var(--tinta)}
 .tut-barra{height:6px;background:var(--linha2);border-radius:99px;margin:8px 0 8px;overflow:hidden}
 .tut-barra i{display:block;height:100%;background:var(--boia);border-radius:99px}
@@ -811,6 +826,13 @@ h5.upp-sub{margin:14px 0 0;font-size:1.05rem;color:var(--mar)}
 .op.sob-op small{display:block;font-weight:400;font-size:.86rem;line-height:1.35;color:var(--tinta2);margin-top:2px}
 .op.sob-op[aria-pressed="true"] small{color:#DCEBF3}
 .sob-tab td{padding:6px}
+/* Rev. 51 — as sobras do ano em cada aba */
+.sa-valor{font-size:1.08rem;margin:0 0 6px}
+.sa-tab th.sa-esc,.sa-tab td.sa-esc{background:var(--boia-bg)}
+.sa-tab td.sa-esc{font-weight:700}
+.sa-tab th small{font-weight:400}
+.veredito.sa-ver{margin:10px 0}
+@media (max-width:600px){.sa-tab td.sa-esc{padding:2px 6px;border-radius:8px}}
 .inp.sob-txt{width:8.5rem;text-align:left}
 .inp.sob-larga{width:15rem}
 .inp.sob-num{width:5.2rem}
@@ -851,14 +873,14 @@ details.sob-hist{margin-top:8px}
       <span class="logo" aria-hidden="true">🐟</span>
       <div>
         <h1>Quanto custa o nosso peixe?</h1>
-        <p>Custo de 1 kg, preço de venda e sobras — ferramenta da comunidade · PEA Pescarte · Rev. 50</p>
+        <p>Custo de 1 kg, preço de venda e sobras — ferramenta da comunidade · PEA Pescarte · Rev. 51</p>
       </div>
     </div>
     <div class="util">
       <button type="button" onclick="mudarLetra(-1)" aria-label="Diminuir as letras">A−</button>
       <button type="button" onclick="mudarLetra(1)" aria-label="Aumentar as letras">A+</button>
       <button type="button" onclick="imprimir()">🖨️ Imprimir</button>
-      <a id="bt-baixar-tudo" href="index.html" download="Quanto_custa_o_nosso_peixe_Rev50_completo.html" hidden title="Baixar a ferramenta completa num arquivo só, para usar sem internet">⬇️ Baixar tudo (HTML)</a>
+      <a id="bt-baixar-tudo" href="index.html" download="Quanto_custa_o_nosso_peixe_Rev51_completo.html" hidden title="Baixar a ferramenta completa num arquivo só, para usar sem internet">⬇️ Baixar tudo (HTML)</a>
     </div>
   </div>
   <nav class="abas" role="tablist" aria-label="Telas da ferramenta">
@@ -907,6 +929,7 @@ details.sob-hist{margin-top:8px}
       <li>UPM Arraial do Cabo (Rev. 16): Projeção Econômica UPM Rev. 18 (Anexos 1, 3, 4, 6 e 7) e EVTEAS UPM Rev. 2 (dez/2024). Mês-tipo = 1/12 do ano cheio de colheita (meses 7 a 18 da DRE): com a OCB fora, 12 meses-tipo reproduzem a coluna «acumulado últimos 12 meses» (sobras de R$ 2.869.963,34) com diferença menor que R$ 1 no ano. Vieira e ostra por dúzia, mexilhão por kg.</li>
       <li>UPM — escolhas da ferramenta: embalagem (R$ 67.070,40 no ano) repartida na proporção das vendas; estrutura (pessoal, combustível, manutenção, depreciação, OCB) rateada pelas longlines de cada marisco (36 · 20 · 16), não por unidade vendida; combustível, manutenção, EPI, refeições e laboratório como gastos fixos (o manejo é diário com qualquer colheita); sementes, embalagem, mexilhoneiras, limpeza e energia como gastos que crescem com a colheita. PIS de 1% sobre a folha total e encargo de 9% só sobre a cooperada, como no Anexo 4. ICMS de 20% na vieira e na ostra e de 7% no mexilhão, mais 0,65% de PIS. OCB com cooperativista e taxa de manutenção, sobre o investimento fixo (R$ 6.553.799,53). Fundos separados sobre o resultado do ano (a planilha separa mês a mês).</li>
       <li>UPM — «Quando entra o dinheiro?»: as quantidades do ano repartidas mês a mês no ritmo da DRE (vieira em 5 meses, ostra em 6, mexilhão em todos, com meses de meia colheita; sementes compradas no 7º mês da lista). A soma dos 12 meses é igual a 12 meses-tipo.</li>
+      <li>Rev. 51 — <b>as sobras voltam para todas as abas</b> (prompt mestre da Rev. 51). Criação de tilápia, alevinos, sementes, produtos prontos, mariscos, beneficiamento de mariscos, fábrica de farinha e barco ganham, no fim da aba, a seção «As sobras do ano: três formas de dividir»: as sobras do ano da unidade (já sem os 10% do Fundo de Reserva e os 5% do FATES) divididas <b>igual para todos</b>, <b>pelas horas trabalhadas</b> e <b>pelas horas e pelos pontos</b> de cada atividade, lado a lado, e quem usa escolhe a forma. Pessoas, dias, horas e pontos de cada atividade podem ser mudados; a conta em centavos é a mesma da aba «Divisão das sobras», para onde um botão leva o valor e a forma escolhida. Desfaz a parte da Rev. 49 que levava as sobras só para a aba «Divisão das sobras». O beneficiamento (UBP-M) continua com a sua divisão própria, sem mudança; as contas de todas as unidades ficam iguais às da Rev. 50.</li>
       <li>Rev. 50 — <b>o mix manda em tudo</b> (prompt mestre da Rev. 50). Beneficiamento: cada linha do mix paga a <b>embalagem dos kg de produto que saem dela</b>; a <b>CMS sai só das linhas de filé</b>; cada forma pode ter o <b>seu imposto</b> (começa igual à alíquota efetiva do estudo); o <b>preço mínimo de cada linha</b> usa os próprios gastos; o resumo do mix mostra o <b>trabalho da equipe</b> (pesos de partida por forma, a conferir com o grupo), a <b>parte congelada</b> e as linhas com <b>preço equivalente</b>; no ano, «cada espécie com o seu defeso» segue o mix: o camarão de cativeiro continua, os do mar param (Portaria SAP/MAPA nº 656/2022), e os peixes com regra na tabela da FIPERJ são apontados para conferir. UBM: novo passo 8, <b>o que fazer com o marisco</b> — a parte de cada espécie que vira in natura, pacote ou conserva, com as três cores da soma. Fábrica de farinha: a parte do resíduo comprada de cooperados mostra na hora o FATES e o que fica para a assembleia. Com o mix do estudo, as sobras, as vendas, os gastos e o resultado de cada unidade ficam iguais aos da Rev. 49; mudam só os números de cada linha do mix, que agora carregam os próprios gastos.</li>
       <li>Rev. 49 — <b>refatoração pedida no documento «Refatoração do nossopeixe»</b>, em todas as abas parecidas: (1) <b>🔊 Ouvir em todos os blocos</b> — cada seção e cada painel ganha o botão, que lê o que está escrito nele, com os valores digitados; (2) <b>sai o bloco do investimento</b> («E o investimento?» da UPALE e da UPS, o tempo de retorno da UPP e da UBM, o orçamento da fábrica de farinha — que fica com «Os portões de decisão» — e o «não volta» do selo verde); (3) <b>as sobras ficam para o fim</b>: sai o cartão «Sobras para cada família», e cada seção das famílias termina com o caminho para a aba «Divisão das sobras»; (4) sai a frase «Os números são os do estudo…» do alto das abas e dos tutoriais; (5) <b>porcentagens em três cores</b> — verde em 100%, amarelo quando falta, vermelho quando passa, com o pedido de ajuste — no mix da UBP-M, nos tamanhos da tilápia, nas partes da UPP e na divisão das sobras da UBP-M; (6) o passo 6 da UBP-M («De quem a fábrica compra?») mostra na hora quanto vai para o FATES e para o imposto, e por quê; (7) sai o exemplo da traineira. Nenhum número muda.</li>
       <li>Rev. 48 — <b>a apresentação da oficina em 5 slides</b>, para ir logo à ferramenta: os dois slides das marés (o ponto fora da curva e a curva normal), em homenagem ao pescador José Antonio, e três slides com o que mudou depois dos Encontros Microrregionais Norte e Sul (novembro de 2026) — a conta mais perto da vida real, mais fácil de usar e a cooperativa, o barco e as sobras —, com o grupo que pediu cada mudança. O último slide leva direto à ferramenta. A apresentação de 31 slides (Rev. 45) continua para baixar na aba Aprender. Nenhum número muda.</li>
@@ -3144,7 +3167,8 @@ function textoBloco(b){
 function ouvirBloco(btn){ const b = btn.closest('details.secao, section'); if(!b || !VOZ.ok) return;
   const marca = on => document.querySelectorAll('.ouvir-bloco .ouvir').forEach(x => x.setAttribute('aria-pressed', on && x === btn ? 'true' : 'false'));
   if(VOZ.bloco === b && speechSynthesis.speaking){ speechSynthesis.cancel(); VOZ.bloco = null; marca(false); return; }
-  VOZ.bloco = b; marca(true); falar(textoBloco(b));
+  const df = b.querySelector('[data-fala-bloco]');   /* Rev. 51 */
+  VOZ.bloco = b; marca(true); falar(df ? df.getAttribute('data-fala-bloco') : textoBloco(b));
   const fim = () => { if(!speechSynthesis.speaking){ if(VOZ.bloco === b) VOZ.bloco = null; marca(false); } else setTimeout(fim, 500); }; setTimeout(fim, 800); }
 const FALAS = {};
 function ouvir(chave, txt, pequeno){ FALAS[chave] = txt;
@@ -3252,10 +3276,7 @@ function soma100(soma, o){ o = o || {}; const d = soma - 100, ok = Math.abs(d) <
   return '<p class="soma100 ' + (ok ? 'ok' : d > 0 ? 'passou' : 'falta') + '" role="status">' + t + (!ok && o.extra ? '<small>' + o.extra + '</small>' : '') + '</p>'; }
 function somaChip(soma){ const d = soma - 100, ok = Math.abs(d) < 0.05;
   return '<span class="soma-chip ' + (ok ? 'ok' : d > 0 ? 'passou' : 'falta') + '">' + (ok ? '🟢 % do total: 100%' : d > 0 ? '🔴 % do total: ' + pctTxt(soma) + ' — passou, ajustem' : '🟡 % do total: ' + pctTxt(soma) + ' — falta ' + pctTxt(-d)) + '</span>'; }
-/* Rev. 49 — as sobras ficam para o fim: apuradas no balanço do ano e divididas na aba «Divisão das sobras» */
-function sobrasNoFim(un){ return nota('', '🤝', '<b>As sobras ficam para o fim do ano.</b> Elas são apuradas no balanço do exercício, e é a Assembleia Geral que decide se divide, quanto e como (Lei 5.764/71, art. 44, II). '
-    + 'A conta da divisão — igual para todos, pelas horas ou pelas horas e pontos de cada atividade — fica na aba «Divisão das sobras».')
-  + '<div class="botoes" style="margin-top:8px"><button type="button" class="btn claro" onclick="irSobras(\'' + un + '\')">🤝 Levar as sobras do ano para a «Divisão das sobras»</button></div>'; }
+/* Rev. 49 — o botão que leva as sobras de uma aba para a «Divisão das sobras» (Rev. 51: usado pela seção das sobras de cada aba) */
 function irSobras(un){ irPara('sobras'); if(SB.fonte !== un) sbFonte(un); if(HAS_DOM) window.scrollTo(0, 0); }
 function cabecalho(ic, tit, txt, chave, fala){
   return '<div class="cab"><span class="ic" aria-hidden="true">' + ic + '</span><div><h2>' + tit + '</h2><p>' + txt + '</p></div>'
@@ -3337,7 +3358,7 @@ function aplicarEdicao(k, v){
     if(a === 'diesel'){ if(M.dieselRS > 0) M.dieselLpd = v / (M.dieselRS * dm); }
     else if(/Dia$/.test(mapa[a])) M[mapa[a]] = v / dm; else M[mapa[a]] = v; } }
 function voltarEstudo(un){
-  const O = DATA_ORIG[un], D = DATA[un];
+  const O = DATA_ORIG[un], D = DATA[un]; if(COM.sobAba) delete COM.sobAba[un];   /* Rev. 51 */
   D.produtos.forEach((p, i) => p.variaveis.forEach((x, j) => x[1] = O.produtos[i].variaveis[j][1]));
   D.estrutura.modelo.forEach((x, i) => x[2] = O.estrutura.modelo[i][2]); recalcVar(un);
   if(un === 'ubp' && typeof aplicarMix === 'function'){ COM.embUBP = embUBP0(); COM.formaUBP = FORMA0(); aplicarMix(); }
@@ -3634,6 +3655,7 @@ function secoesUnidade(c){
   h += secao('ano-' + un, '📅', upa ? 'O ano inteiro' : 'O ano inteiro, com o defeso', 'Foram feitas projeções da DRE para o período do defeso?', upa ? anoHTML(c) : anoUBPmodo(c));
   if(!upa) h += secao('ger', '⛽', 'Gerador: quando compensa?', 'Avaliar o funcionamento do gerador em uso 24 h para verificar se em algum período do mês compensa', geradorHTML(c));
   if(!upa) h += secao('div', '🤝', 'Como as sobras são divididas', null, divisaoHTML(c));
+  if(upa) h += secao('sa-upa', '🤝', SA_TIT, null, sobrasAbaHTML('upa', c));   /* Rev. 51 */
   return h;
 }
 
@@ -4259,6 +4281,7 @@ function secoesBarco(c){
   h += secao('coop-barco', '🤝', 'Barco cooperado ou não cooperado: o que muda', 'Diferença entre barcos cooperados e não cooperados, e a partilha das sobras entre a tripulação e a embarcação', coopBarco(c));
   h += secao('praca-barco', '🔎', 'Pesquisa de preços: Niterói, São Paulo e Itajaí', 'Pesquisar preços de mercado e preparar um documento para atrair os donos de barco', pracasBarco(c));
   h += secao('ano-barco', '📅', 'O ano inteiro, com o defeso', 'Foram feitas projeções da DRE para o período do defeso?', anoBarco(c));
+  h += secao('sa-barco', '🤝', SA_TIT, null, sobrasAbaHTML('barco', c));   /* Rev. 51 */
   return h;
 }
 
@@ -4739,7 +4762,8 @@ function secoesUPM(c){
     melhorarHTML(c, alavancasUPM(c), false, 'Cada cartão mostra quanto as sobras do ano mudariam com uma ação, mantendo todo o resto igual:'));
   h += secao('prod-upm', '🐚', 'Os três mariscos: qual longline rende mais?', null, produtosUPM(c));
   h += secao('valor-upm', '🥫', 'Vender com mais valor: porção pronta e algas', 'Cultivo agregado com algas e porções depuradas e envasadas de 120 g', valorUPM(c));
-  h += secao('fam-upm', '👪', 'A renda das famílias e a divisão das sobras', null, familiasUPM(c));
+  h += secao('fam-upm', '👪', 'A renda das famílias', null, familiasUPM(c));
+  h += secao('sa-upm', '🤝', SA_TIT, null, sobrasAbaHTML('upm', c));   /* Rev. 51 */
   return h; }
 
 function dinheiroUPM(c){
@@ -4854,7 +4878,6 @@ function familiasUPM(c){
     + '</div>';
   h += nota('', '🌊', 'Na criação, todos aprendem a fazer tudo — mergulhar, pilotar o barco, manejar as lanternas e vigiar — e o grupo decide o rodízio. Além dos cooperados, o estudo prevê 6 funcionários contratados: gerente e supervisor de produção, gerente de vendas, vendedor, assistente administrativo e técnico de manutenção.');
   h += nota('lei', '⚖️', 'As ' + T('sobras', 'sobras') + ' voltam para os cooperados na proporção do trabalho de cada um com a cooperativa (Lei 5.764/71, art. 4º, VII). Dividir em partes iguais, guardar para o capital de giro ou investir em mais longlines é decisão da Assembleia Geral (art. 44).');
-  h += sobrasNoFim('upm');
   return h; }
 
 /* ================================================================
@@ -4935,7 +4958,7 @@ function whatsComunidade(){
     + '\nQuilos vendáveis: ' + pescKgApp(R.vendavel) + '\nPreço mínimo: ' + fB2(R.minimo) + '/kg' + '\nPreço sugerido: ' + fB2(R.sugerido) + '/kg'
     + (R.benefKg > 0 ? '\n\n*Se for beneficiado* (+' + fB2(R.benefKg) + '/kg de mão de obra, energia, água, ingredientes, higienização e embalagem)'
         + '\nPreço mínimo integrado: ' + fB2(R.minimoInt) + '/kg' + '\nPreço sugerido integrado: ' + fB2(R.sugeridoInt) + '/kg' : '')
-    + '\n\nCalculado com as contas do app Preço Justo — Pescador (Pescarte).' + '\nConferido na ferramenta da comunidade — Rev. 50.';
+    + '\n\nCalculado com as contas do app Preço Justo — Pescador (Pescarte).' + '\nConferido na ferramenta da comunidade — Rev. 51.';
   COM.msgPesc = ''; window.open('https://wa.me/?text=' + encodeURIComponent(msg), '_blank', 'noopener'); }
 
 function resultadoPescador(){
@@ -5687,6 +5710,7 @@ const TUT = {
     { sec: 'alev', t: 'Alevinos, mortalidade e o ciclo do tanque', x: 'De cada 3.000 alevinos, o estudo conta que 2.500 chegam à despesca. Troquem pelos números dos tanques de vocês e vejam quanto custa o alevino em cada kg. Aqui também está o ciclo do caixa: os meses em que a UPA só gasta.' },
     { sec: 'clima', t: 'E se o clima atrapalhar?', x: 'Digam quantos tanques a criação perde num ano por calor, chuva forte ou frio. A tabela mostra as sobras do ano e quanto guardar por mês para cobrir.' },
     { sec: 'ano-upa', t: 'O ano inteiro', x: 'A tilápia não tem defeso, mas há meses fracos. Escolham quantos meses e quanto os tanques produzem neles.' },
+    { sec: 'sa-upa', t: 'As sobras do ano: três formas de dividir', x: 'Igual, pelas horas ou pelas horas e pontos, lado a lado: toquem na forma. Quem decide é a assembleia.' },
     { alvo: '.guia', t: 'Para levar para a comunidade', x: 'O botão Cartilha desta aba abre o material para imprimir, com os números da tela, exercícios e as respostas.' } ],
   ubp: [
     { alvo: '.cab', t: 'Para que serve esta aba', x: 'Aqui vocês descobrem quanto custa limpar, preparar e embalar o camarão e o peixe na fábrica, e se a venda paga esse custo.' },
@@ -5719,7 +5743,8 @@ const TUT = {
     { sec: 'gas-upm', t: 'Os gastos, um por um', x: 'Toquem em Trocar para colocar o valor real de qualquer gasto.' },
     { sec: 'prod-upm', t: 'Qual longline rende mais?', x: 'A comparação é por longline, porque cada uma ocupa o mesmo espaço no mar.' },
     { sec: 'valor-upm', t: 'Porção pronta e produto agregado', x: 'Pedido do Grupo de Maricultura. A conta da porção de 120 g a R$ 50,00, com o kg a R$ 14,00 na base, e o cultivo de algas junto com os mariscos.' },
-    { sec: 'fam-upm', t: 'A renda das famílias', x: 'Quanto cada família recebe por mês e quanto receberia das sobras, se a assembleia dividir.' },
+    { sec: 'fam-upm', t: 'A renda das famílias', x: 'Quanto cada família recebe por mês.' },
+    { sec: 'sa-upm', t: 'As sobras do ano: três formas de dividir', x: 'Igual, pelas horas ou pelas horas e pontos, lado a lado: toquem na forma. Quem decide é a assembleia.' },
     { alvo: '.guia', t: 'Para levar para a comunidade', x: 'O botão Cartilha desta aba abre o material para imprimir.' } ],
   pescador: [
     { alvo: '.cab', t: 'Para que serve esta aba', x: 'Aqui cada pescador, pescadora ou marisqueira descobre o preço justo da sua saída. As contas são as mesmas do aplicativo Preço Justo.' },
@@ -5750,6 +5775,7 @@ const TUT = {
     { sec: 'coop-barco', t: 'Barco cooperado ou não cooperado', x: 'A comparação pedida pelo grupo: diesel e gelo mais baratos na compra coletiva e as sobras do fim do ano, a segunda venda. Embaixo, a divisão das sobras com a cota do barco e as saídas em que cada um embarcou.' },
     { sec: 'praca-barco', t: 'Pesquisa de preços', x: 'Anotem os preços de Niterói, São Paulo e Itajaí quando a comissão fizer a pesquisa.' },
     { sec: 'ano-barco', t: 'O ano inteiro, com o defeso', x: 'Meses de pescaria boa, de pescaria fraca e de defeso.' },
+    { sec: 'sa-barco', t: 'As sobras do ano: três formas de dividir', x: 'Igual, pelas horas ou pelas horas e pontos, lado a lado: toquem na forma. Quem decide é a assembleia.' },
     { alvo: '.guia', t: 'Para levar para a comunidade', x: 'A cartilha desta aba pode ser impressa e levada à conversa com os donos de barco.' } ] };
 
 COM.tut = null;
@@ -5771,18 +5797,60 @@ function tutMarca(rolar){ if(!HAS_DOM) return;
 function tutMostra(rolar){ if(!HAS_DOM) return;
   let box = document.getElementById('tutBox');
   if(!COM.tut){ if(box) box.hidden = true; document.body.classList.remove('com-tut'); tutMarca(false); return; }
-  if(!box){ box = document.createElement('div'); box.id = 'tutBox'; box.className = 'tutbox nao-imprimir'; box.setAttribute('role', 'dialog'); box.setAttribute('aria-label', 'Tutorial da aba'); document.body.appendChild(box); }
+  if(!box){ box = document.createElement('div'); box.id = 'tutBox'; box.className = 'tutbox nao-imprimir'; box.setAttribute('role', 'dialog'); box.setAttribute('aria-label', 'Tutorial da aba'); document.body.appendChild(box); tutCxEventos(box); }
   const T = COM.tut, L = TUT[T.aba], p = L[T.i], G = ABAS_GUIA[T.aba], ult = T.i === L.length - 1;
   if(p.sec && !COM.aberto[p.sec]){ COM.aberto[p.sec] = true; const d = document.getElementById('sec-' + p.sec); if(d) d.open = true; }
   FALAS.tut = p.t + '. ' + p.x;
-  box.innerHTML = '<div class="tut-topo"><span>🎓 Tutorial · ' + G[0] + ' ' + G[1] + '</span><span class="tut-n">passo ' + (T.i + 1) + ' de ' + L.length + '</span>'
+  const qd = tutCxForma() === 'quad';
+  box.innerHTML = '<div class="tut-topo" title="Arrastem por aqui para mudar a caixa de lugar. Dois toques voltam a caixa para o lugar de sempre."><span class="tut-pega" aria-hidden="true">⠿</span><span class="tut-tit">🎓 Tutorial · ' + G[0] + ' ' + G[1] + '</span><span class="tut-n" aria-label="passo ' + (T.i + 1) + ' de ' + L.length + '"><span class="lg">passo </span>' + (T.i + 1) + '<span class="lg"> de </span><span class="ct">/</span>' + L.length + '</span>'
+    + '<span class="tut-formas"><button type="button" aria-pressed="' + !qd + '" onclick="tutForma(\'ret\')" aria-label="Caixa em retângulo" title="Retângulo">▭</button><button type="button" aria-pressed="' + qd + '" onclick="tutForma(\'quad\')" aria-label="Caixa em quadrado" title="Quadrado">◻</button>'
+    + '<button type="button" onclick="tutForma(\'volta\')" aria-label="Voltar a caixa para o lugar e o tamanho de sempre" title="Voltar ao lugar de sempre">⟲</button></span>'
     + '<button type="button" class="tut-x" onclick="tutFechar()" aria-label="Sair do tutorial">✖</button></div>'
     + '<div class="tut-barra" aria-hidden="true"><i style="width:' + (100 * (T.i + 1) / L.length).toFixed(1) + '%"></i></div>'
     + '<h4>' + p.t + '</h4><p>' + p.x + '</p>'
     + '<div class="tut-acoes"><button type="button" class="ouvir pequeno" onclick="falar(FALAS.tut)" aria-label="Ouvir este passo">🔊 Ouvir</button>'
     + '<button type="button" class="btn claro" onclick="tutVai(-1)"' + (T.i === 0 ? ' disabled' : '') + '>◀ Voltar</button>'
-    + '<button type="button" class="btn" onclick="tutVai(1)">' + (ult ? '✔ Terminar' : 'Próximo ▶') + '</button></div>';
-  box.hidden = false; document.body.classList.add('com-tut'); tutMarca(rolar); }
+    + '<button type="button" class="btn" onclick="tutVai(1)">' + (ult ? '✔ Terminar' : 'Próximo ▶') + '</button></div>'
+    + '<span class="tut-ajuste" aria-hidden="true" title="Puxem este canto para mudar o tamanho">◢</span>';
+  box.hidden = false; document.body.classList.add('com-tut'); tutCxAplica(box); tutMarca(rolar); }
+/* Rev. 51 — a caixa do tutorial se arrasta pelo topo e muda de tamanho pelo canto ◢ (com o dedo ou o mouse), em retângulo ou quadrado.
+   O lugar e o tamanho ficam guardados só neste aparelho (conveniência); se não der para guardar, a caixa volta ao lugar de sempre. */
+const TUT_CX_CHAVE = 'nossopeixe.tutcaixa.v1';
+COM.tutCx = (() => { try { const x = HAS_DOM ? JSON.parse(localStorage.getItem(TUT_CX_CHAVE) || 'null') : null;
+  return x && typeof x === 'object' && isFinite(x.x) && isFinite(x.y) ? { x: +x.x, y: +x.y, w: x.w ? +x.w : null, h: x.h ? +x.h : null } : null; } catch(e){ return null; } })();
+function tutCxSalva(){ try { if(COM.tutCx) localStorage.setItem(TUT_CX_CHAVE, JSON.stringify(COM.tutCx)); else localStorage.removeItem(TUT_CX_CHAVE); } catch(e){} }
+function tutCxForma(){ const C = COM.tutCx; return C && C.w && C.h && Math.abs(C.w - C.h) < 2 ? 'quad' : 'ret'; }
+function tutCxAplica(box){ if(!HAS_DOM) return; box = box || document.getElementById('tutBox'); if(!box) return; const C = COM.tutCx, vw = window.innerWidth, vh = window.innerHeight;
+  if(!C){ box.classList.remove('solta', 'alto'); ['left', 'top', 'width', 'height'].forEach(k => box.style[k] = ''); return; }
+  const w = C.w ? clamp(C.w, Math.min(240, vw - 8), vw - 8) : null, h = C.h ? clamp(C.h, Math.min(170, vh - 8), vh - 8) : null;
+  box.classList.add('solta'); box.classList.toggle('alto', !!h); box.style.width = w ? w + 'px' : ''; box.style.height = h ? h + 'px' : '';
+  const r = box.getBoundingClientRect(), x = clamp(C.x, 4, Math.max(4, vw - r.width - 4)), y = clamp(C.y, 4, Math.max(4, vh - r.height - 4));
+  box.style.left = x + 'px'; box.style.top = y + 'px'; C.x = x; C.y = y; if(w) C.w = w; if(h) C.h = h; }
+function tutForma(k){ const box = HAS_DOM && document.getElementById('tutBox'); if(!box) return;
+  if(k === 'volta'){ COM.tutCx = null; tutCxAplica(box); tutCxSalva(); tutMostra(false); return; }
+  const r = box.getBoundingClientRect(), vw = window.innerWidth, vh = window.innerHeight;
+  if(k === 'quad'){ const q = Math.round(Math.max(Math.min(240, vw - 8), Math.min(380, vw - 16, vh - 100))); COM.tutCx = { x: r.left + r.width / 2 - q / 2, y: r.bottom - q, w: q, h: q }; }
+  else { const w = Math.min(680, vw - 16); COM.tutCx = { x: r.left + r.width / 2 - w / 2, y: r.top, w: null, h: null }; }
+  tutCxAplica(box); tutCxSalva(); tutMostra(false); }
+function tutCxEventos(box){
+  let toque = null;   /* dois toques no topo (dedo ou mouse) voltam a caixa para o lugar de sempre */
+  box.addEventListener('pointerdown', e => {
+    const aj = e.target.closest('.tut-ajuste'), topo = e.target.closest('.tut-topo');
+    if(!aj && (!topo || e.target.closest('button'))) return;
+    e.preventDefault(); const agora = Date.now();
+    if(!aj && toque && agora - toque.t < 450 && Math.abs(e.clientX - toque.x) < 12 && Math.abs(e.clientY - toque.y) < 12){ toque = null; tutForma('volta'); return; }
+    toque = aj ? null : { t: agora, x: e.clientX, y: e.clientY };
+    const r = box.getBoundingClientRect(), x0 = e.clientX, y0 = e.clientY, antes = COM.tutCx ? Object.assign({}, COM.tutCx) : null; let mexeu = false;
+    try { box.setPointerCapture(e.pointerId); } catch(x){}
+    const mv = ev => { const dx = ev.clientX - x0, dy = ev.clientY - y0;
+      if(!mexeu){ if(Math.abs(dx) < 4 && Math.abs(dy) < 4) return; mexeu = true; toque = null; box.classList.add(aj ? 'mudando' : 'arrastando');
+        COM.tutCx = { x: r.left, y: r.top, w: (antes && antes.w) || (aj ? r.width : null), h: (antes && antes.h) || (aj ? r.height : null) }; }
+      if(aj){ COM.tutCx.w = Math.round(r.width + dx); COM.tutCx.h = Math.round(r.height + dy); } else { COM.tutCx.x = Math.round(r.left + dx); COM.tutCx.y = Math.round(r.top + dy); }
+      tutCxAplica(box); };
+    const fim = () => { box.removeEventListener('pointermove', mv); box.removeEventListener('pointerup', fim); box.removeEventListener('pointercancel', fim);
+      box.classList.remove('arrastando', 'mudando'); if(!mexeu) return; tutCxAplica(box); tutCxSalva(); if(aj) tutMostra(false); };
+    box.addEventListener('pointermove', mv); box.addEventListener('pointerup', fim); box.addEventListener('pointercancel', fim); }); }
+if(HAS_DOM) window.addEventListener('resize', () => { if(COM.tutCx) tutCxAplica(); });
 /* a tela é redesenhada a cada mudança: o destaque do tutorial volta junto */
 const desenharResultados0 = desenharResultados;
 desenharResultados = function(){ desenharResultados0(); tutMarca(false); };
@@ -5800,7 +5868,7 @@ if(HAS_DOM) document.addEventListener('keydown', e => { if(!COM.tut) return; if(
    a tela nunca mostram valores diferentes.
    ================================================================ */
 COM.cart = null;
-const CART_REV = 'Rev. 50';
+const CART_REV = 'Rev. 51';
 /* PDFs prontos, com os valores do estudo, publicados na pasta cartilhas/ do site (só aparecem quando a ferramenta é aberta pela internet) */
 const CART_ARQ = { upa: 'Cartilha_aba_Criacao_de_tilapia', ubp: 'Cartilha_aba_Beneficiamento', upm: 'Cartilha_aba_Criacao_de_mariscos', pescador: 'Cartilha_aba_Minha_pescaria', barco: 'Cartilha_aba_Barco_de_pesca' }, CART_PDF_DATA = '11/11/2026';
 const cartNoSite = () => HAS_DOM && /^https?:$/.test(location.protocol);
@@ -5863,7 +5931,7 @@ function cComoUsar(aba){
   const L = TUT[aba], G = ABAS_GUIA[aba];
   return cCab('', '🎓', 'Como usar a aba ' + G[1], 'O mesmo roteiro do botão «Tutorial desta aba»')
     + cIdeia('Abra a ferramenta em <b>nossopeixe.github.io</b>, toque na aba <b>' + G[0] + ' ' + G[1] + '</b> e siga os passos. Na tela, o botão «🎓 Tutorial desta aba» mostra cada passo no lugar certo e lê em voz alta.')
-    + '<ol class="c-passos">' + L.slice(0, -1).map(p => '<li><b>' + p.t.replace(/^Passo \d+: /, '').replace(/^./, x => x.toUpperCase()) + '.</b> ' + p.x + '</li>').join('') + '</ol>'; }
+    + '<ol class="c-passos">' + L.slice(0, -1).filter(p => !/^sa-/.test(p.sec || '')).map(p => '<li><b>' + p.t.replace(/^Passo \d+: /, '').replace(/^./, x => x.toUpperCase()) + '.</b> ' + p.x + '</li>').join('') + '</ol>'; }
 const cResp = itens => cCab('', '✅', 'Respostas', 'Confira o que você respondeu') + '<ol class="c-resp">' + itens.map(x => '<li>' + x + '</li>').join('') + '</ol>'
   + cCaixa('🎨 As cores da tela', cSinais('As sobras estão na meta ou perto dela (90% ou mais).', 'Sobra dinheiro, mas abaixo da meta.', 'Falta dinheiro — ou o número foi digitado errado: o campo fica vermelho até ser corrigido.'))
   + cCaixa('📖 Palavras que usamos', '<p><b>Custo de 1 kg</b>: tudo o que se gasta, dividido pelos quilos. <b>Gasto fixo</b>: não muda com a produção. <b>Gasto que cresce</b>: aumenta quando se produz mais. <b>Preço mínimo</b>: o menor preço que paga todos os gastos. '
@@ -5929,8 +5997,9 @@ function cartUPA(){
       + '<p>A Assembleia Geral Ordinária, nos 3 primeiros meses do ano seguinte, aprova as contas e decide o destino das sobras (Lei 5.764/71, art. 44). Se o ano fechar com prejuízo, usa-se primeiro o Fundo de Reserva; se não bastar, o prejuízo é dividido entre os cooperados (art. 89).</p>')
     + cCaixa('🛠️ O que mais muda o resultado do mês', cTab(['Ação', 'Sobras do mês'], al.map(a => [a.ic + ' ' + a.t, sM(a.d)])), 'cinza')
     + cVez(['Sobras do ano: R$ 200.000. Fundo de Reserva: R$ ' + cBr + ' FATES: R$ ' + cBr + ' Para a assembleia: R$ ' + cBr, 'Escolha três ações para melhorar o resultado da sua cooperativa: ' + cBr + cBr + cBr]));
+  pg.push(cSobrasAba('upa'));
   pg.push(cComoUsar('upa'));
-  pg.push(cResp(['Lição 1: R$ 7,50 · R$ 3,96', 'Lição 2: sobra R$ 0,50 por kg, R$ 500 em 1.000 kg · R$ 10,00 e R$ 7,00', 'Lição 3: 700 peixes · R$ 0,26', 'Lição 4: 1.940 kg · R$ 600', 'Lição 5: R$ 20.000 · R$ 10.000 · R$ 170.000']));
+  pg.push(cResp(['Lição 1: R$ 7,50 · R$ 3,96', 'Lição 2: sobra R$ 0,50 por kg, R$ 500 em 1.000 kg · R$ 10,00 e R$ 7,00', 'Lição 3: 700 peixes · R$ 0,26', 'Lição 4: 1.940 kg · R$ 600', 'Lição 5: R$ 20.000 · R$ 10.000 · R$ 170.000', 'Sobras do ano: R$ 12.000 · R$ 8,57 a hora (R$ 120.000 ÷ 14.000 horas); R$ 17.142,86 para cada uma das 4 e R$ 8.571,43 para cada uma das 6']));
   return pg; }
 
 /* ---------- 🏭 Beneficiamento ---------- */
@@ -6036,8 +6105,9 @@ function cartUPM(){
     + cCaixa('🛠️ O que mais muda as sobras do ano', cTab(['Ação', 'Sobras do ano'], al.map(a => [a.ic + ' ' + a.t, sM(a.d)])), 'cinza')
     + cCaixa('⚖️ As sobras', '<p>Voltam para os cooperados na proporção do trabalho de cada um (Lei 5.764/71, art. 4º, VII). Dividir, guardar para o capital de giro ou investir em mais longlines é decisão da Assembleia Geral (art. 44).</p>', 'cinza')
     + cVez(['Uma longline de ostra traz R$ 30.000 no ano; uma de mexilhão, R$ 12.000. Trocar uma de mexilhão por uma de ostra muda as sobras em R$ ' + cBr, 'Escolha três ações para melhorar o resultado da criação: ' + cBr + cBr + cBr]));
+  pg.push(cSobrasAba('upm'));
   pg.push(cComoUsar('upm'));
-  pg.push(cResp(['Lição 1: sobra R$ 3,50 · 1.800 ostras', 'Lição 2: R$ 320.000 · R$ 80.000', 'Lição 3: 4.080 litros, R$ 24.480 · R$ 2.040', 'Lição 4: R$ 300,00 · resposta de cada um', 'Lição 5: + R$ 18.000']));
+  pg.push(cResp(['Lição 1: sobra R$ 3,50 · 1.800 ostras', 'Lição 2: R$ 320.000 · R$ 80.000', 'Lição 3: 4.080 litros, R$ 24.480 · R$ 2.040', 'Lição 4: R$ 300,00 · resposta de cada um', 'Lição 5: + R$ 18.000', 'Sobras do ano: R$ 12.000 · R$ 8,57 a hora (R$ 120.000 ÷ 14.000 horas); R$ 17.142,86 para cada uma das 4 e R$ 8.571,43 para cada uma das 6']));
   return pg; }
 
 /* ---------- 🎣 Minha pescaria ---------- */
@@ -6118,8 +6188,9 @@ function cartBarco(){
       + cTab(['Praça', 'Espécie e tamanho', 'Preço do kg', 'Frete por kg', 'Data'], COM.pracas.map(p => [esc(p.nome), '', p.preco > 0 ? R2(p.preco) : 'R$', p.frete > 0 ? R2(p.frete) : 'R$', '']).concat([['Aqui, hoje', '', 'R$', '—', '']]), null, 'branco'))
     + cCaixa('☕ Para a conversa com os donos de barco', '<p>Levem três números do barco de vocês: quanto se economiza no diesel e no gelo, quanto a tripulação ganha a mais em cada parte e quanto a cooperativa devolve em sobras por kg. A seção «Barco cooperado ou não cooperado» faz as três contas.</p>', 'cinza')
     + cVez(['São 6 meses com resultado de R$ 9.000, 3 meses com R$ 2.000 e 3 meses de defeso com − R$ 10.000. Resultado do ano: R$ ' + cBr]));
+  pg.push(cSobrasAba('barco'));
   pg.push(cComoUsar('barco'));
-  pg.push(cResp(['Lição 1: 1.440 litros, R$ 8.640 · 1.500 kg', 'Lição 2: R$ 4.000 · R$ 1.200', 'Lição 3: R$ 7.160 · R$ 1.600 para cada tripulante; R$ 4.000 para o barco (R$ 2.400 + R$ 1.600)', 'Lição 4: R$ 30.000']));
+  pg.push(cResp(['Lição 1: 1.440 litros, R$ 8.640 · 1.500 kg', 'Lição 2: R$ 4.000 · R$ 1.200', 'Lição 3: R$ 7.160 · R$ 1.600 para cada tripulante; R$ 4.000 para o barco (R$ 2.400 + R$ 1.600)', 'Lição 4: R$ 30.000', 'Sobras do ano: R$ 12.000 · R$ 8,57 a hora (R$ 120.000 ÷ 14.000 horas); R$ 17.142,86 para cada uma das 4 e R$ 8.571,43 para cada uma das 6']));
   return pg; }
 
 const CART_FN = { upa: cartUPA, ubp: cartUBP, upm: cartUPM, pescador: cartPesc, barco: cartBarco };
@@ -6340,7 +6411,8 @@ function secoesUPP(c){
   h += secao('ini-upp', '🚀', 'O primeiro ano: a fábrica começando', null, inicioUPP(c));
   h += secao('gas-upp', '📋', 'Os gastos do mês, um por um', 'Os gastos mensais apresentados estão superestimados? Ou refletem a realidade?', gastosHTML(c));
   h += secao('mel-upp', '🛠️', 'O que podemos fazer para melhorar o resultado', 'Como os cooperados poderão atuar para alterar os resultados estimados na DRE, quando forem negativos ou não alcançados?', melhorarHTML(c, alavancasUPP(c)));
-  h += secao('fam-upp', '👪', 'As famílias, os turnos e a divisão das sobras', null, familiasUPP(c));
+  h += secao('fam-upp', '👪', 'As famílias e os turnos', null, familiasUPP(c));
+  h += secao('sa-upp', '🤝', SA_TIT, null, sobrasAbaHTML('upp', c));   /* Rev. 51 */
   return h; }
 
 const uppPis = () => st.trib.upp.pisVenda;
@@ -6533,7 +6605,6 @@ function familiasUPP(c){
   h += nota('lei', '⚖️', 'As ' + T('sobras', 'sobras') + ' voltam para os cooperados na proporção do trabalho de cada um com a cooperativa (Lei 5.764/71, art. 4º, VII). Dividir, guardar para o capital de giro ou investir em máquinas é decisão da Assembleia Geral (art. 44). '
     + 'Se pescadores que entregam a matéria-prima também forem cooperados, o estatuto precisa dizer como as sobras se dividem entre quem trabalha na fábrica e quem entrega — como na UBP-M.');
   h += nota('lei', '🤝', 'A matéria-prima pode vir das outras unidades do PEA Pescarte. Se as cooperativas se juntarem numa central ou federação (Lei 5.764/71, arts. 6º e 8º), os negócios entre elas são atos cooperativos (art. 79).');
-  h += sobrasNoFim('upp');
   return h; }
 
 /* ---------- glossário, tutorial e cartilha ---------- */
@@ -6557,7 +6628,8 @@ TUT.upp = [
   { sec: 'ini-upp', t: 'O primeiro ano', x: 'A fábrica começa vazia e enche aos poucos. Cada mês do primeiro ano e o capital de giro para atravessar o começo.' },
   { sec: 'gas-upp', t: 'Os gastos, um por um', x: 'Toquem em Trocar para colocar o valor real de qualquer gasto. No fim estão os gastos que o estudo não traz: taxa de lixo, taxa de incêndio e controle de pragas.' },
   { sec: 'mel-upp', t: 'O que fazer para melhorar', x: 'Cada cartão mostra quanto as sobras mudariam com uma ação, e quanto isso dá para cada família.' },
-  { sec: 'fam-upp', t: 'As famílias e os turnos', x: 'A renda de cada família, quem trabalha em cada turno e como as sobras podem ser divididas.' },
+  { sec: 'fam-upp', t: 'As famílias e os turnos', x: 'A renda de cada família e quem trabalha em cada turno.' },
+  { sec: 'sa-upp', t: 'As sobras do ano: três formas de dividir', x: 'Igual, pelas horas ou pelas horas e pontos, lado a lado: toquem na forma. Quem decide é a assembleia.' },
   { alvo: '.guia', t: 'Para levar para a comunidade', x: 'O botão Cartilha desta aba abre o material para imprimir, com os números da tela, exercícios e as respostas.' } ];
 CART_ARQ.upp = 'Cartilha_aba_Produtos_prontos';
 
@@ -6616,8 +6688,9 @@ function cartUPP(){
     + cCaixa('🛠️ O que mais muda as sobras do mês', cTab(['Ação', 'Sobras do mês'], al.map(a => [a.ic + ' ' + a.t, sM(a.d)])), 'cinza')
     + cCaixa('⚖️ As sobras', '<p>Voltam para os cooperados na proporção do trabalho de cada um (Lei 5.764/71, art. 4º, VII). Dividir, guardar para o capital de giro ou investir é decisão da Assembleia Geral (art. 44).</p>', 'cinza')
     + cVez(['As sobras líquidas do mês são R$ 240.000 e há 102 famílias. Dividindo em partes iguais, quanto recebe cada família? R$ ' + cBr, 'Escolha três ações para melhorar o resultado da fábrica: ' + cBr + cBr + cBr]));
+  pg.push(cSobrasAba('upp'));
   pg.push(cComoUsar('upp'));
-  pg.push(cResp(['Lição 1: sobra R$ 1,50 · 2 pacotes · 5 pacotes', 'Lição 2: R$ 20.400 · sobra R$ 0,17', 'Lição 3: R$ 2.380 · R$ 1.080', 'Lição 4: R$ 1.050.000', 'Lição 5: R$ 2.352,94 (cerca de R$ 2.353) · resposta de cada um']));
+  pg.push(cResp(['Lição 1: sobra R$ 1,50 · 2 pacotes · 5 pacotes', 'Lição 2: R$ 20.400 · sobra R$ 0,17', 'Lição 3: R$ 2.380 · R$ 1.080', 'Lição 4: R$ 1.050.000', 'Lição 5: R$ 2.352,94 (cerca de R$ 2.353) · resposta de cada um', 'Sobras do ano: R$ 12.000 · R$ 8,57 a hora (R$ 120.000 ÷ 14.000 horas); R$ 17.142,86 para cada uma das 4 e R$ 8.571,43 para cada uma das 6']));
   return pg; }
 CART_FN.upp = cartUPP;
 
@@ -6857,7 +6930,8 @@ function secoesUBM(c){
   h += secao('gas-ubm', '📋', 'Os gastos do mês, um por um', 'Os gastos mensais apresentados estão superestimados? Ou refletem a realidade?', gastosHTML(c));
   h += secao('mel-ubm', '🛠️', 'O que podemos fazer para melhorar o resultado', 'Como os cooperados poderão atuar para alterar os resultados estimados na DRE, quando forem negativos ou não alcançados?',
     melhorarHTML(c, alavancasUBM(c), false, 'Cada cartão mostra quanto as sobras do ano mudariam com uma ação, mantendo todo o resto igual:'));
-  h += secao('fam-ubm', '👪', 'As famílias, os setores e a divisão das sobras', null, familiasUBM(c));
+  h += secao('fam-ubm', '👪', 'As famílias e os setores', null, familiasUBM(c));
+  h += secao('sa-ubm', '🤝', SA_TIT, null, sobrasAbaHTML('ubm', c));   /* Rev. 51 */
   return h; }
 
 function dinheiroUBM(c){
@@ -7046,7 +7120,6 @@ function familiasUBM(c){
     + 'E serviços de empresas: portaria de dia e de noite, limpeza, consultor do SIF e consultor de segurança do trabalho.');
   h += nota('lei', '⚖️', 'As ' + T('sobras', 'sobras') + ' voltam para os cooperados na proporção do trabalho de cada um com a cooperativa (Lei 5.764/71, art. 4º, VII). Dividir, guardar para o capital de giro dos meses fracos ou investir é decisão da Assembleia Geral (art. 44).');
   h += nota('lei', '🤝', 'A UBM compra o marisco das cooperativas das UPMs. Se as cooperativas se juntarem numa central ou federação (Lei 5.764/71, arts. 6º e 8º), os negócios entre elas são atos cooperativos (art. 79). O preço pago às UPMs (passo 4) decide quanto do resultado fica em cada ponta da cadeia.');
-  h += sobrasNoFim('ubm');
   return h; }
 
 /* ---------- tutorial e cartilha ---------- */
@@ -7070,7 +7143,8 @@ TUT.ubm = [
   { sec: 'ini-ubm', t: 'O primeiro ano', x: 'A unidade começa vazia. Cada mês do primeiro ano e o capital de giro para atravessar o começo.' },
   { sec: 'gas-ubm', t: 'Os gastos, um por um', x: 'Toquem em Trocar para colocar o valor real de qualquer gasto.' },
   { sec: 'mel-ubm', t: 'O que fazer para melhorar', x: 'Cada cartão mostra quanto as sobras do ano mudariam com uma ação, e quanto isso dá para cada família.' },
-  { sec: 'fam-ubm', t: 'As famílias e os setores', x: 'A renda de cada família, quem trabalha em cada setor e como as sobras podem ser divididas.' },
+  { sec: 'fam-ubm', t: 'As famílias e os setores', x: 'A renda de cada família e quem trabalha em cada setor.' },
+  { sec: 'sa-ubm', t: 'As sobras do ano: três formas de dividir', x: 'Igual, pelas horas ou pelas horas e pontos, lado a lado: toquem na forma. Quem decide é a assembleia.' },
   { alvo: '.guia', t: 'Para levar para a comunidade', x: 'O botão Cartilha desta aba abre o material para imprimir, com os números da tela, exercícios e as respostas.' } ];
 CART_ARQ.ubm = 'Cartilha_aba_Beneficiamento_de_mariscos';
 
@@ -7118,8 +7192,9 @@ function cartUBM(){
     + cCaixa('🛠️ O que mais muda as sobras do ano', cTab(['Ação', 'Sobras do ano'], al.map(a => [a.ic + ' ' + a.t, sM(a.d)])), 'cinza')
     + cCaixa('⚖️ As sobras', '<p>Voltam para os cooperados na proporção do trabalho de cada um (Lei 5.764/71, art. 4º, VII). Dividir, guardar para os meses fracos ou investir é decisão da Assembleia Geral (art. 44).' + (c.liq > 0 ? ' Neste cenário, se dividir em partes iguais, cada família recebe mais ' + R0(c.liq * 12 / Math.max(1, F.nCoop)) + ' no ano.' : '') + '</p>', 'cinza')
     + cVez(['Venda de R$ 100.000 em ostra. Imposto com ICMS de 7% (+ 2,5% + 0,65%): R$ ' + cBr + ' Com ICMS de 20% (+ 2,5% + 0,65%): R$ ' + cBr, 'Sobras líquidas do ano de R$ 2.000.000 e 42 famílias. Cada família, em partes iguais: R$ ' + cBr]));
+  pg.push(cSobrasAba('ubm'));
   pg.push(cComoUsar('ubm'));
-  pg.push(cResp(['Lição 1: sobra R$ 2,50 · 140 kg', 'Lição 2: R$ 9,64 · R$ 26,78', 'Lição 3: R$ 2.950.000 · R$ 1.250.000', 'Lição 4: R$ 1.160.000', 'Lição 5: R$ 10.150 e R$ 23.150 · R$ 47.619,05']));
+  pg.push(cResp(['Lição 1: sobra R$ 2,50 · 140 kg', 'Lição 2: R$ 9,64 · R$ 26,78', 'Lição 3: R$ 2.950.000 · R$ 1.250.000', 'Lição 4: R$ 1.160.000', 'Lição 5: R$ 10.150 e R$ 23.150 · R$ 47.619,05', 'Sobras do ano: R$ 12.000 · R$ 8,57 a hora (R$ 120.000 ÷ 14.000 horas); R$ 17.142,86 para cada uma das 4 e R$ 8.571,43 para cada uma das 6']));
   return pg; }
 CART_FN.ubm = cartUBM;
 
@@ -7221,7 +7296,7 @@ function upaCarregar(k){
   Object.keys(COM.editados).forEach(c => { if(c.split('|')[1] === 'upa') delete COM.editados[c]; });
   COM.upaTq = { mod: 0 }; aplicarPeso(); recalcEstrutura();
   META0.upa = isolar(() => { st.un = 'upa'; st.ocup = 100; return calc().sobras; }); upaRotulos(); }
-function upaModelo(k){ if(k === COM.upaMod) return; upaCarregar(k); st.un = 'upa'; st.ocup = 100; desenharTela(); }
+function upaModelo(k){ if(k === COM.upaMod) return; upaCarregar(k); if(COM.sobAba) delete COM.sobAba.upa; st.un = 'upa'; st.ocup = 100; desenharTela(); }
 function upaModeloHTML(){
   const b = (k, n, onde) => '<button type="button" class="op" aria-pressed="' + (COM.upaMod === k) + '" onclick="upaModelo(\'' + k + '\')"><span class="e" aria-hidden="true">🏗️</span><span><b>UPA de ' + n + ' postos de trabalho</b><br><small style="font-weight:400">' + onde + '</small></span></button>';
   return '<div class="modelo-upa"><div class="rot">🏗️ Qual UPA vocês querem ver?</div><div class="botoes">'
@@ -7386,7 +7461,8 @@ function secoesUPALE(c){
   h += secao('sen-upale', '📊', 'Preço e produção: o que muda nas sobras', null, sensUPALE(c));
   h += secao('gas-upale', '📋', 'Os gastos do mês, um por um', 'Os gastos mensais apresentados estão superestimados? Ou refletem a realidade?', gastosHTML(c));
   h += secao('mel-upale', '🛠️', 'O que podemos fazer para melhorar o resultado', 'Como os cooperados poderão atuar para alterar os resultados estimados na DRE, quando forem negativos ou não alcançados?', melhorarHTML(c, alavancasUPALE(c)));
-  h += secao('fam-upale', '👪', 'As famílias, os setores e a divisão das sobras', null, familiasUPALE(c));
+  h += secao('fam-upale', '👪', 'As famílias e os setores', null, familiasUPALE(c));
+  h += secao('sa-upale', '🤝', SA_TIT, null, sobrasAbaHTML('upale', c));   /* Rev. 51 */
   return h; }
 
 function dinheiroUPALE(c){
@@ -7546,7 +7622,6 @@ function familiasUPALE(c){
     + 'O estudo pede que os cooperados aprendam mais de um setor, para um poder cobrir o outro: o peixe come e a água precisa de cuidado todos os dias, inclusive domingo e feriado.');
   h += nota('lei', '⚖️', 'As ' + T('sobras', 'sobras') + ' voltam para os cooperados na proporção do trabalho de cada um com a cooperativa (Lei 5.764/71, art. 4º, VII). Dividir, guardar para o capital de giro ou investir é decisão da Assembleia Geral (art. 44). Antes da divisão, a lei manda separar 10% para o Fundo de Reserva e 5% para o FATES (art. 28).');
   h += nota('lei', '🤝', 'Os compradores dos alevinos são as cooperativas das criações de tilápia. Se as cooperativas se juntarem numa central ou federação (Lei 5.764/71, arts. 6º e 8º), os negócios entre elas são atos cooperativos (art. 79). É um bom caminho para combinar o preço do alevino e o frete.');
-  h += sobrasNoFim('upale');
   return h; }
 
 /* ---------- glossário, tutorial e cartilha ---------- */
@@ -7570,7 +7645,8 @@ TUT.upale = [
   { sec: 'sen-upale', t: 'Preço e produção', x: 'Uma tabela com as sobras do mês para cinco preços e cinco quantidades.' },
   { sec: 'gas-upale', t: 'Os gastos, um por um', x: 'Toquem em Trocar para colocar o valor real de qualquer gasto. Embaixo está a lista da ração e dos insumos.' },
   { sec: 'mel-upale', t: 'O que fazer para melhorar', x: 'Cada cartão mostra quanto as sobras mudariam com uma ação, e quanto isso dá para cada família.' },
-  { sec: 'fam-upale', t: 'As famílias e os setores', x: 'A renda de cada família, quem trabalha em cada setor e como as sobras podem ser divididas.' },
+  { sec: 'fam-upale', t: 'As famílias e os setores', x: 'A renda de cada família e quem trabalha em cada setor.' },
+  { sec: 'sa-upale', t: 'As sobras do ano: três formas de dividir', x: 'Igual, pelas horas ou pelas horas e pontos, lado a lado: toquem na forma. Quem decide é a assembleia.' },
   { alvo: '.guia', t: 'Para levar para a comunidade', x: 'O botão Cartilha desta aba abre o material para imprimir, com os números da tela, exercícios e as respostas.' } ];
 CART_ARQ.upale = 'Cartilha_aba_Producao_de_alevinos';
 
@@ -7632,8 +7708,9 @@ function cartUPALE(){
     + cCaixa('🛠️ O que mais muda as sobras do mês', cTab(['Ação', 'Sobras do mês'], al.map(a => [a.ic + ' ' + a.t, sM(a.d)])), 'cinza')
     + cCaixa('⚖️ As sobras', '<p>Voltam para os cooperados na proporção do trabalho de cada um (Lei 5.764/71, art. 4º, VII). Antes, a lei manda separar 10% para o Fundo de Reserva e 5% para o FATES (art. 28). Dividir, guardar ou investir é decisão da Assembleia Geral (art. 44).</p>', 'cinza')
     + cVez(['As sobras líquidas do mês são R$ 24.000 e há 12 famílias. Dividindo em partes iguais, quanto recebe cada família? R$ ' + cBr, 'Escolha três ações para melhorar o resultado da unidade: ' + cBr + cBr + cBr]));
+  pg.push(cSobrasAba('upale'));
   pg.push(cComoUsar('upale'));
-  pg.push(cResp(['Lição 1: 3.000 alevinos · 500 alevinos · sobra R$ 17,00', 'Lição 2: R$ 16.065 · não sai do caixa; é a reserva para trocar os equipamentos', 'Lição 3: R$ 600.000 · R$ 150.000', 'Lição 4: R$ 3.960 · R$ 42.000', 'Lição 5: R$ 2.000 · resposta de cada um']));
+  pg.push(cResp(['Lição 1: 3.000 alevinos · 500 alevinos · sobra R$ 17,00', 'Lição 2: R$ 16.065 · não sai do caixa; é a reserva para trocar os equipamentos', 'Lição 3: R$ 600.000 · R$ 150.000', 'Lição 4: R$ 3.960 · R$ 42.000', 'Lição 5: R$ 2.000 · resposta de cada um', 'Sobras do ano: R$ 12.000 · R$ 8,57 a hora (R$ 120.000 ÷ 14.000 horas); R$ 17.142,86 para cada uma das 4 e R$ 8.571,43 para cada uma das 6']));
   return pg; }
 CART_FN.upale = cartUPALE;
 
@@ -7799,7 +7876,8 @@ function secoesUPS(c){
   h += secao('sen-ups', '📊', 'Preço da vieira e produção: o que muda nas sobras', null, sensUPS(c));
   h += secao('gas-ups', '📋', 'Os gastos do mês, um por um', 'Os gastos mensais apresentados estão superestimados? Ou refletem a realidade?', gastosHTML(c));
   h += secao('mel-ups', '🛠️', 'O que podemos fazer para melhorar o resultado', 'Como os cooperados poderão atuar para alterar os resultados estimados na DRE, quando forem negativos ou não alcançados?', melhorarHTML(c, alavancasUPS(c)));
-  h += secao('fam-ups', '👪', 'As famílias, a equipe e a divisão das sobras', null, familiasUPS(c));
+  h += secao('fam-ups', '👪', 'As famílias e a equipe', null, familiasUPS(c));
+  h += secao('sa-ups', '🤝', SA_TIT, null, sobrasAbaHTML('ups', c));   /* Rev. 51 */
   return h; }
 
 function upsOper(c, ids){ return c.OP.itens.filter(i => ids.includes(i.id)).reduce((s, i) => s + i.valor, 0); }
@@ -7979,7 +8057,6 @@ function familiasUPS(c){
     + 'Os cooperados aprendem as etapas com a equipe técnica; o estudo pede que todos conheçam mais de um setor, porque os tanques precisam de cuidado todos os dias, inclusive domingo e feriado.');
   h += nota('lei', '⚖️', 'As ' + T('sobras', 'sobras') + ' voltam para os cooperados na proporção do trabalho de cada um com a cooperativa (Lei 5.764/71, art. 4º, VII). Dividir, guardar para o capital de giro ou investir é decisão da Assembleia Geral (art. 44). Antes da divisão, a lei manda separar 10% para o Fundo de Reserva e 5% para o FATES (art. 28).');
   h += nota('lei', '🤝', 'Os compradores das sementes são, em boa parte, as cooperativas das criações de mariscos. Se as cooperativas se juntarem numa central ou federação (Lei 5.764/71, arts. 6º e 8º), os negócios entre elas são atos cooperativos (art. 79). É um bom caminho para combinar preço, frete e quantidade de sementes antes de cada safra.');
-  h += sobrasNoFim('ups');
   return h; }
 
 /* ---------- glossário, tutorial e cartilha ---------- */
@@ -8006,7 +8083,8 @@ TUT.ups = [
   { sec: 'sen-ups', t: 'Preço da vieira e produção', x: 'Uma tabela com as sobras do mês para cinco preços da vieira e cinco quantidades.' },
   { sec: 'gas-ups', t: 'Os gastos, um por um', x: 'Toquem em Trocar para colocar o valor real de qualquer gasto. Leiam as perguntas sobre a energia e a água.' },
   { sec: 'mel-ups', t: 'O que fazer para melhorar', x: 'Cada cartão mostra quanto as sobras mudariam com uma ação, e quanto isso dá para cada família.' },
-  { sec: 'fam-ups', t: 'As famílias e a equipe', x: 'A renda de cada família, a equipe contratada e como as sobras podem ser divididas.' },
+  { sec: 'fam-ups', t: 'As famílias e a equipe', x: 'A renda de cada família e a equipe contratada.' },
+  { sec: 'sa-ups', t: 'As sobras do ano: três formas de dividir', x: 'Igual, pelas horas ou pelas horas e pontos, lado a lado: toquem na forma. Quem decide é a assembleia.' },
   { alvo: '.guia', t: 'Para levar para a comunidade', x: 'O botão Cartilha desta aba abre o material para imprimir, com os números da tela, exercícios e as respostas.' } ];
 CART_ARQ.ups = 'Cartilha_aba_Sementes_de_moluscos';
 
@@ -8062,8 +8140,9 @@ function cartUPS(){
     + cCaixa('🛠️ O que mais muda as sobras do mês', cTab(['Ação', 'Sobras do mês'], al.map(a => [a.ic + ' ' + a.t, sM(a.d)])), 'cinza')
     + cCaixa('⚖️ As sobras', '<p>Voltam para os cooperados na proporção do trabalho de cada um (Lei 5.764/71, art. 4º, VII). Antes, a lei manda separar 10% para o Fundo de Reserva e 5% para o FATES (art. 28). Dividir, guardar ou investir é decisão da Assembleia Geral (art. 44).</p>', 'cinza')
     + cVez(['As sobras líquidas do mês são R$ 60.000 e há 12 famílias. Dividindo em partes iguais, quanto recebe cada família? R$ ' + cBr, 'Escolha três ações para melhorar o resultado da unidade: ' + cBr + cBr + cBr]));
+  pg.push(cSobrasAba('ups'));
   pg.push(cComoUsar('ups'));
-  pg.push(cResp(['Lição 1: 3.000 sementes · 500 sementes · sobra R$ 73,67', 'Lição 2: R$ 15.300 · não sai do caixa; é a reserva para trocar os equipamentos', 'Lição 3: R$ 420.000 · R$ 210.000', 'Lição 4: R$ 104.832,00 · cerca de 18 UPMs (960 × 12 ÷ 630)', 'Lição 5: R$ 5.000 · resposta de cada um']));
+  pg.push(cResp(['Lição 1: 3.000 sementes · 500 sementes · sobra R$ 73,67', 'Lição 2: R$ 15.300 · não sai do caixa; é a reserva para trocar os equipamentos', 'Lição 3: R$ 420.000 · R$ 210.000', 'Lição 4: R$ 104.832,00 · cerca de 18 UPMs (960 × 12 ÷ 630)', 'Lição 5: R$ 5.000 · resposta de cada um', 'Sobras do ano: R$ 12.000 · R$ 8,57 a hora (R$ 120.000 ÷ 14.000 horas); R$ 17.142,86 para cada uma das 4 e R$ 8.571,43 para cada uma das 6']));
   return pg; }
 CART_FN.ups = cartUPS;
 
@@ -8327,6 +8406,7 @@ function secoesUPRFC(c){
   h += secao('pen-uprfc', '📌', 'O que falta resolver (pendências do estudo)', null, pendUPRFC(c));
   h += secao('r9-uprfc', '🔁', 'O que mudou da Rev. 9 para a Rev. 10', null, rev9UPRFC(c));
   h += secao('mel-uprfc', '🛠️', 'O que podemos fazer para melhorar o resultado', 'Como os cooperados poderão atuar para alterar os resultados estimados na DRE, quando forem negativos ou não alcançados?', melhorarHTML(c, alavancasUPRFC(c)));
+  h += secao('sa-uprfc', '🤝', SA_TIT, null, sobrasAbaHTML('uprfc', c));   /* Rev. 51 */
   return h; }
 
 const tabU = (cab, linhas, cls) => '<div class="rolagem"><table class="tab' + (cls ? ' ' + cls : '') + '"><thead><tr>' + cab.map((x, i) => '<th' + (i ? ' class="v"' : '') + '>' + x + '</th>').join('') + '</tr></thead><tbody>'
@@ -8691,6 +8771,7 @@ TUT.uprfc = [
   { sec: 'pen-uprfc', t: 'As pendências', x: 'O que o estudo ainda precisa resolver, quem e quando.' },
   { sec: 'r9-uprfc', t: 'Rev. 9 e Rev. 10', x: 'O que mudou do estudo antigo para o novo, e por quê.' },
   { sec: 'mel-uprfc', t: 'O que fazer para melhorar', x: 'Cada cartão mostra quanto a sobra de caixa do mês mudaria com uma ação.' },
+  { sec: 'sa-uprfc', t: 'As sobras do ano: três formas de dividir', x: 'Igual, pelas horas ou pelas horas e pontos, lado a lado: toquem na forma. Quem decide é a assembleia.' },
   { alvo: '.guia', t: 'Para levar para a comunidade', x: 'O botão Cartilha desta aba abre o material para imprimir, com os números da tela, exercícios e as respostas.' } ];
 CART_ARQ.uprfc = 'Cartilha_aba_Fabrica_de_farinha';
 
@@ -8746,6 +8827,7 @@ function cartUPRFC(){
     + cCaixa('📒 Os impostos', '<p>A redução de 60% do IBS e da CBS (LC 214/2025, art. 138) depende do registro dos produtos no MAPA. O convênio do ICMS dos insumos vale só até 31/12/2027 (Convênio ICMS 79/2025).</p>', 'cinza')
     + cVez(['Qual é o primeiro portão, e o que ele exige? ' + cBr + cBr, 'Por que o odor é o maior risco da fábrica? ' + cBr + cBr])
     + cFer('abram «O que a lei exige» e «A blindagem da fábrica».'));
+  pg.push(cSobrasAba('uprfc'));
   { const L = TUT.uprfc.filter(x => !x.sec), Sx = TUT.uprfc.filter(x => x.sec), G = ABAS_GUIA.uprfc;   /* a aba tem 19 seções: elas vão numa linha só */
     pg.push(cCab('', '🎓', 'Como usar a aba ' + G[1], 'O mesmo roteiro do botão «Tutorial desta aba»')
       + cIdeia('Abra a ferramenta em <b>nossopeixe.github.io</b>, toque na aba <b>' + G[0] + ' ' + G[1] + '</b> e siga os passos. Na tela, o botão «🎓 Tutorial desta aba» mostra cada passo no lugar certo e lê em voz alta.')
@@ -9895,6 +9977,141 @@ function sbPlanilha(){
   desenharResultados(); }
 
 /* ---------- a tela ---------- */
+/* ================================================================
+   REV. 51 — AS SOBRAS DO ANO EM CADA ABA, COM AS TRÊS FORMAS DE DIVIDIR
+   ----------------------------------------------------------------
+   Cada unidade mostra as sobras do ano (as mesmas que a aba «Divisão das sobras» traz: sbFonteCalc × 12)
+   divididas igual para todos, pelas horas e pelas horas × pontos, lado a lado. A conta é por atividade e sem
+   nomes (nada fica no aparelho); os centavos fecham pela mesma regra da aba (sbReparte). A UBP-M tem a sua
+   divisão própria (40 · 40 · 10 · 10) e não entra aqui.
+   ================================================================ */
+const SA_ABAS = ['upa', 'upale', 'ups', 'upp', 'upm', 'ubm', 'uprfc', 'barco'];
+const SA_DIAS = 264, SA_HORAS = 8, SA_TIT = 'As sobras do ano: três formas de dividir';
+COM.sobAba = {};
+function saModos(){ return SB_MODELOS.filter(m => m[0] !== 'entregue'); }
+/* quantas pessoas a aba tem e como começam repartidas pelas atividades da tipologia */
+function saBase(un){
+  const A = SB_TIPO_ATIV[un] || []; let N, ns;
+  if(un === 'barco'){ const T = (st.partilha.barco && st.partilha.barco.tripulacao) || [], q = re => T.filter(t => re.test(t.nome)).reduce((s, t) => s + Math.max(0, Math.round(t.qtd)), 0);
+    const mestre = q(/^mestre/i), mot = q(/^motorista/i); N = T.reduce((s, t) => s + Math.max(0, Math.round(t.qtd)), 0);
+    ns = A.map(a => /^Mestre/.test(a[0]) ? mestre : /^Motorista/.test(a[0]) ? mot : /^Saída de pesca/.test(a[0]) ? Math.max(0, N - mestre - mot) : 0); }
+  else { N = un === 'uprfc' ? Math.round(DATA.uprfc.estudo.postos) : Math.max(0, Math.round(st.folha[un].nCoop));
+    const k = A.length, b = k ? Math.floor(N / k) : 0, r = k ? N - b * k : 0; ns = A.map((a, i) => b + (i < r ? 1 : 0)); }
+  return { N, L: A.map((a, i) => ({ nome: a[0], n: ns[i], d: SA_DIAS, h: SA_HORAS, p: a[1] })) }; }
+/* enquanto ninguém mexe, a lista segue a aba (nº de cooperados, modelo da UPA, tripulação do barco) */
+function saEstado(un){ const B = saBase(un); let G = COM.sobAba[un];
+  if(!G) G = COM.sobAba[un] = { modo: 'igual', mexeu: false, L: B.L };
+  else if(!G.mexeu) G.L = B.L;
+  G.N = B.N; return G; }
+function saMuda(un, i, campo, v){ const G = saEstado(un); if(!G.mexeu){ G.L = G.L.map(r => Object.assign({}, r)); G.mexeu = true; } if(G.L[i]) G.L[i][campo] = v; }
+function saModo(un, k){ const G = saEstado(un); G.modo = saModos().some(m => m[0] === k) ? k : 'igual'; desenharTela(); }
+function saVolta(un){ delete COM.sobAba[un]; desenharTela(); }
+function saLeva(un){ const G = saEstado(un); SB.modelo = G.modo; sbSalva(); irSobras(un); }
+function saValor(un){ return Math.round(sbFonteCalc(un).v * 12 * 100) / 100; }
+/* a conta: cada pessoa com o seu peso; os centavos que sobram vão para quem tem a maior fração (a mesma regra da aba) */
+function saConta(V, modo, L){
+  const pes = [], ix = [];
+  L.forEach((r, i) => { const n = Math.max(0, Math.round(r.n)); for(let k = 0; k < n; k++){ ix.push(i); pes.push(modo === 'igual' ? 1 : modo === 'horas' ? r.d * r.h : r.d * r.h * r.p); } });
+  const por = sbReparte(Math.round(Math.max(0, V) * 100), pes), R = L.map(() => ({ mn: Infinity, mx: -Infinity, soma: 0 }));
+  por.forEach((x, j) => { const o = R[ix[j]]; o.mn = Math.min(o.mn, x); o.mx = Math.max(o.mx, x); o.soma += x; });
+  const tot = por.reduce((a, x) => a + x, 0);
+  return { R: R.map(o => o.mn === Infinity ? null : { mn: o.mn / 100, mx: o.mx / 100, soma: o.soma / 100 }), ok: tot > 0, total: tot / 100, n: pes.length,
+    H: L.reduce((a, r) => a + Math.max(0, Math.round(r.n)) * r.d * r.h, 0), W: L.reduce((a, r) => a + Math.max(0, Math.round(r.n)) * r.d * r.h * r.p, 0) }; }
+const saVal = o => o == null ? '—' : R2(o.mx);   /* na mesma linha, as pessoas têm o mesmo peso: a diferença é de no máximo 1 centavo */
+const SA_CURTO = { igual: 'Igual', horas: 'Pelas horas', pontos: 'Horas × pontos' };
+const saCentavo = C3 => Object.keys(C3).some(k => C3[k].R.some(o => o && o.mx - o.mn >= 0.005));
+function saFaixa(C){ const o = C.R.filter(Boolean); if(!o.length) return null; return { mn: Math.min(...o.map(x => x.mn)), mx: Math.max(...o.map(x => x.mx)) }; }
+/* a frase da forma escolhida (html) e a mesma em texto, para o 🔊 */
+function saVeredito(un, G, V, C){
+  const nT = G.L.reduce((a, r) => a + Math.max(0, Math.round(r.n)), 0);
+  if(!(nT > 0)) return '👥 Coloquem quantas pessoas trabalham em cada atividade, em «Mudar pessoas, horas e pontos de cada atividade».';
+  if(!C.ok) return '⏱️ Ninguém tem horas' + (G.modo === 'pontos' ? ' e pontos' : '') + ' anotados: ' + (G.modo === 'horas' ? 'pelas horas' : 'pelas horas e pelos pontos') + ', não há como dividir. Anotem as horas ou escolham «Igual para todos».';
+  if(G.modo === 'igual'){ const f = saFaixa(C), um = f.mx - f.mn < 0.005;
+    return 'Igual para todos: cada um dos ' + fN(nT) + ' cooperados recebe <b>' + R2(f.mx) + '</b> no ano'
+      + (um ? '' : ' (alguns, 1 centavo a menos, para a soma fechar)') + '.'; }
+  let top = -1; C.R.forEach((o, i) => { if(o && (top < 0 || o.mx > C.R[top].mx)) top = i; });
+  return (G.modo === 'horas' ? 'Pelas horas trabalhadas: cada hora vale <b>' + R2(V / C.H) + '</b> (' + R2(V) + ' ÷ ' + sbH(C.H) + ' horas de todos no ano).'
+    : 'Pelas horas e pelos pontos: cada ponto × hora vale <b>' + R2(V / C.W) + '</b>; uma hora numa atividade de 10 pontos vale ' + R2(10 * V / C.W) + '.')
+    + ' Quem mais recebe: ' + esc(G.L[top].nome) + ', com ' + R2(C.R[top].mx) + ' por pessoa no ano.'; }
+function saLei(un){
+  return nota('lei', '⚖️', 'As ' + T('sobras', 'sobras') + ' voltam para cada cooperado na proporção das operações que ele fez com a cooperativa'
+    + (un === 'uprfc' ? '' : ' — aqui, o trabalho —') + ', <b>salvo decisão diferente da Assembleia Geral</b> (Lei 5.764/71, art. 4º, VII). Por isso, dividir igual para todos precisa de decisão da assembleia. '
+    + 'Antes, a lei manda separar 10% para o Fundo de Reserva e 5% para o FATES (art. 28) — o valor acima já está sem eles. Quem decide o destino das sobras do ano é a Assembleia Geral Ordinária (art. 44, II), e a forma escolhida vai para o estatuto ou o regimento interno.'
+    + (un === 'uprfc' ? ' <b>Na fábrica:</b> no estudo, os ' + fN(DATA.uprfc.estudo.postos, 1) + ' postos de trabalho são de empregados, e empregado recebe salário, não sobras. A conta acima mostra a divisão se esses postos forem de cooperados. '
+      + 'Pela lei, a forma natural aqui é pelo resíduo que cada cooperado entrega (art. 4º, VII); o resultado do resíduo de quem não é cooperado vai para o FATES (art. 87). '
+      + 'Na contabilidade, a depreciação das máquinas doadas deixa o resultado do ano negativo: só há sobras para dividir se o contador registrar a doação de um jeito que compense a depreciação (pendências P-08 e P-21 do estudo).' : '')
+    + (un === 'barco' ? ' <b>No barco:</b> só recebe quem é cooperado. Se o barco não for de cooperado, a sobra fica com o dono, como mostra o resultado lá em cima. O que cada pessoa ganha maré a maré é a partilha; aqui é só a sobra do ano.' : '')); }
+function sobrasAbaHTML(un, c){
+  const G = saEstado(un), V = saValor(un), M = saModos(), fab = un === 'uprfc', barco = un === 'barco';
+  const nT = G.L.reduce((a, r) => a + Math.max(0, Math.round(r.n)), 0);
+  const rotV = fab ? 'Sobras do ano para os cooperados' : barco ? 'Sobras do ano do barco' : 'Sobras do ano';
+  let h = '<p class="sa-valor">💰 ' + rotV + ': <b class="' + corSaldo(V) + '">' + R2(V) + '</b>'
+    + (V > 0 ? ' — ' + (fab ? 'a parte dos cooperados (' + fN(COM.uprfc.coop, 0) + '% do resíduo) na sobra de caixa, ' : '') + 'já sem os 10% do ' + T('reserva', 'Fundo de Reserva') + ' e os 5% do ' + T('fates', 'FATES')
+      + '. É o resultado do mês desta aba × 12: mudou uma escolha lá em cima, muda aqui.' : '') + '</p>';
+  const botao = '<div class="botoes" style="margin-top:10px"><button type="button" class="btn claro" onclick="saLeva(\'' + un + '\')">🤝 Fazer a divisão pessoa por pessoa, com a matrícula de cada um</button></div>'
+    + '<p class="dica">Na aba «Divisão das sobras» vão juntos o valor do ano desta unidade e a forma escolhida aqui. Lá entram o número de matrícula de cada um, as horas de verdade e a frequência mínima. Os nomes ficam de fora (LGPD).'
+    + (SB.tipo && sbFonteTipo(un) && SB_TIPO_GRUPO[SB.tipo] !== SB_TIPO_GRUPO[sbFonteTipo(un)] ? ' Lá, a lista de atividades passa para a desta unidade; as atividades que já têm horas anotadas ficam.' : '') + '</p>';
+  if(!(V > 0)){
+    const fala = rotV + ': ' + R2(V) + '. Com as escolhas de agora, esta unidade fecha o ano no vermelho: não há sobras para dividir.';
+    return '<div class="sa" id="sa-' + un + '" data-fala-bloco="' + esc(fala) + '">' + h
+      + nota('', '🔴', '<b>Com as escolhas de agora, esta unidade fecha o ano no vermelho: não há sobras para dividir.</b> Na cooperativa, a perda é coberta pelo Fundo de Reserva e, se ele não bastar, rateada entre os cooperados (Lei 5.764/71, art. 89).')
+      + saLei(un) + botao + '</div>'; }
+  const C3 = {}; M.forEach(([k]) => { C3[k] = saConta(V, k, G.L); });
+  const Cm = C3[G.modo], cl = k => G.modo === k ? ' sa-esc' : '';
+  h += '<div class="ctl" style="border-top:0;padding-top:4px"><div class="rot">⚖️ Como dividir?</div><div class="botoes">'
+    + M.map(([k, ic, t, d]) => '<button type="button" class="op sob-op" aria-pressed="' + (G.modo === k) + '" onclick="saModo(\'' + un + '\',\'' + k + '\')"><span class="e" aria-hidden="true">' + ic + '</span><span><b>' + t + '</b><small>' + d + '</small></span></button>').join('')
+    + '</div></div>';
+  const ver = saVeredito(un, G, V, Cm);
+  h += '<div class="veredito sa-ver"><span class="sinal" aria-hidden="true">🤝</span><div><p class="frase" style="margin:0">' + ver + '</p></div></div>';
+  h += '<div class="rolagem"><table class="tab sob-tab sa-tab"><thead><tr><th>Atividade</th><th class="v">Pessoas</th><th class="v">Horas no ano, cada</th><th class="v">Pontos</th>'
+    + M.map(([k, ic, t]) => '<th class="v' + cl(k) + '">' + ic + ' ' + SA_CURTO[k] + '<br><small>cada pessoa, no ano</small></th>').join('') + '</tr></thead><tbody>'
+    + G.L.map((r, i) => '<tr><td class="larga" data-r="Atividade"><b>' + esc(r.nome) + '</b></td><td class="v num" data-r="Pessoas">' + fN(Math.max(0, Math.round(r.n))) + '</td>'
+      + '<td class="v num" data-r="Horas no ano, cada">' + sbH(r.d * r.h) + '</td><td class="v num" data-r="Pontos">' + sbH(r.p) + '</td>'
+      + M.map(([k, ic, t]) => '<td class="v num' + cl(k) + '" data-r="' + ic + ' ' + SA_CURTO[k] + '">' + (r.n > 0 ? saVal(C3[k].R[i]) : '—') + '</td>').join('') + '</tr>').join('')
+    + '<tr class="tot"><td class="larga" data-r=""><b>Total</b></td><td class="v num" data-r="Pessoas"><b>' + fN(nT) + '</b></td><td class="v num" data-r="Horas de todos"><b>' + sbH(C3.horas.H) + '</b></td><td class="v" data-r=""></td>'
+    + M.map(([k, ic, t]) => '<td class="v num' + cl(k) + '" data-r="' + ic + ' ' + SA_CURTO[k] + ' — soma"><b>' + (C3[k].ok ? R2(C3[k].total) : '—') + '</b></td>').join('') + '</tr></tbody></table></div>'
+    + (saCentavo(C3) ? '<p class="dica" style="margin-top:4px">Os centavos que sobram da divisão vão para os primeiros da lista, para a soma fechar: por isso, numa mesma atividade, alguns recebem 1 centavo a menos que o valor da tabela.</p>' : '');
+  if(G.mexeu && G.N > 0 && nT !== G.N)
+    h += '<p class="soma100 ' + (nT > G.N ? 'passou' : 'falta') + '" role="status">' + (nT > G.N ? '🔴' : '🟡') + ' A soma das pessoas (' + fN(nT) + ') não bate com '
+      + (barco ? 'a tripulação da partilha' : fab ? 'os postos do estudo' : 'os cooperados da aba') + ' (' + fN(G.N) + '). Confiram em «Mudar pessoas, horas e pontos de cada atividade».</p>';
+  const ativos = G.L.filter(r => r.n > 0), mesmas = ativos.length > 1 && ativos.every(r => Math.abs(r.d * r.h - ativos[0].d * ativos[0].h) < 1e-9);
+  if(mesmas) h += '<p class="dica">Com todos trabalhando as mesmas horas, <b>«pelas horas» dá o mesmo que «igual para todos»</b>. Mudem as horas de uma atividade em «Mudar pessoas, horas e pontos de cada atividade» para ver a diferença.</p>';
+  const it = (rot, html) => '<div class="item"><span>' + rot + '</span>' + html + '</div>';
+  h += '<details class="mini" id="sa-ed-' + un + '"' + (COM.aberto['sa-ed-' + un] ? ' open' : '') + ' ontoggle="COM.aberto[\'sa-ed-' + un + '\']=this.open"><summary>✏️ Mudar pessoas, horas e pontos de cada atividade</summary><div class="corpo-mini">'
+    + G.L.map((r, i) => '<h5 class="upp-sub">' + esc(r.nome) + '</h5><div class="precos">'
+      + it('Pessoas', passo('sa-' + un + '-n' + i, { nome: 'Pessoas — ' + r.nome, get: () => saEstado(un).L[i].n, set: v => saMuda(un, i, 'n', Math.round(v)), step: 1, min: 0, max: 2000, dec: 0, curto: true }))
+      + it('Dias no ano', passo('sa-' + un + '-d' + i, { nome: 'Dias no ano — ' + r.nome, get: () => saEstado(un).L[i].d, set: v => saMuda(un, i, 'd', v), step: 10, min: 0, max: 366, dec: 0, un: 'dias', curto: true }))
+      + it('Horas por dia', passo('sa-' + un + '-h' + i, { nome: 'Horas por dia — ' + r.nome, get: () => saEstado(un).L[i].h, set: v => saMuda(un, i, 'h', v), step: 1, min: 0, max: 24, dec: 1, un: 'h', curto: true }))
+      + it('Pontos', passo('sa-' + un + '-p' + i, { nome: 'Pontos — ' + r.nome, get: () => saEstado(un).L[i].p, set: v => saMuda(un, i, 'p', v), step: 1, min: 0, max: 1000, dec: 0, curto: true }))
+      + '</div>').join('')
+    + '<p class="dica"><b>Ponto de partida para a conversa:</b> ' + (barco ? 'a tripulação da partilha' : fab ? 'os postos do estudo' : 'os cooperados da aba') + ' repartidos pelas atividades, ' + fN(SA_DIAS) + ' dias no ano (22 por mês) e ' + SA_HORAS + ' horas por dia para todos, '
+      + 'e os pontos de partida da aba «Divisão das sobras» (o trabalho mais pesado ou de mais responsabilidade vale mais por hora). Quem decide quantas pessoas, quantas horas e quantos pontos é a assembleia.</p>'
+    + (G.mexeu ? '<div class="botoes"><button type="button" class="lapis" onclick="saVolta(\'' + un + '\')">↺ Voltar à partida</button></div>' : '')
+    + '</div></details>';
+  /* a fala do 🔊: o valor, a forma escolhida e as outras duas, sem ler a tabela célula por célula */
+  const fx = k => { const f = saFaixa(C3[k]); return !f ? '' : Math.abs(f.mx - f.mn) < 0.005 ? 'cada um recebe ' + R2(f.mx) : f.mx - f.mn < 0.05 ? 'cada um recebe cerca de ' + R2(f.mx) : 'cada pessoa recebe de ' + R2(f.mn) + ' a ' + R2(f.mx) + ', conforme a atividade'; };
+  const fala = rotV + ': ' + R2(V) + ', já sem o Fundo de Reserva e o FATES. Forma escolhida: ' + saModos().find(m => m[0] === G.modo)[2] + '. '
+    + (G.modo === 'igual' || !(nT > 0) || !Cm.ok ? (!(nT > 0) || !Cm.ok ? ver.replace(/<[^>]+>/g, '') + ' ' : '') : ver.replace(/<[^>]+>/g, '') + ' ') + 'Comparando as três formas: '
+    + M.map(([k, ic, t]) => t + ', ' + (fx(k) || 'sem conta')).join('; ') + '. Quem decide a forma é a assembleia.';
+  return '<div class="sa" id="sa-' + un + '" data-fala-bloco="' + esc(fala) + '">' + h + saLei(un) + botao + '</div>'; }
+/* a página da cartilha de cada aba */
+function cSobrasAba(un){
+  const G = saEstado(un), V = saValor(un), M = saModos(), C3 = {}; M.forEach(([k]) => { C3[k] = saConta(V, k, G.L); });
+  const lin = G.L.map((r, i) => [esc(r.nome), fN(Math.max(0, Math.round(r.n))), sbH(r.p)].concat(M.map(([k]) => r.n > 0 ? saVal(C3[k].R[i]) : '—')));
+  lin.push(['<b>Total</b>', '<b>' + fN(G.L.reduce((a, r) => a + Math.max(0, Math.round(r.n)), 0)) + '</b>', ''].concat(M.map(([k]) => '<b>' + (C3[k].ok ? R2(C3[k].total) : '—') + '</b>')));
+  const hs = [...new Set(G.L.filter(r => r.n > 0).map(r => r.d * r.h))];
+  return cCab('', '🤝', SA_TIT, 'Quem decide é a assembleia')
+    + cIdeia('As <b>sobras</b> do ano são o que fica depois de pagar tudo, já sem os 10% do Fundo de Reserva e os 5% do FATES. A assembleia decide como dividir: <b>igual para todos</b>, <b>pelas horas</b> ou <b>pelas horas e pelos pontos</b> de cada atividade.')
+    + (V > 0 ? cCaixa('👀 ' + (un === 'uprfc' ? 'Sobras do ano para os cooperados' : un === 'barco' ? 'Sobras do ano do barco' : 'Sobras do ano') + ': ' + R2(V) + ' — o que cada pessoa recebe no ano',
+        cTab(['Atividade', 'Pessoas', 'Pontos', '🟰 Igual', '⏱️ Horas', '⭐ Horas × pontos'], lin, -1, 'c-tab-mini')
+        + '<p>' + (hs.length === 1 ? 'Todos com ' + sbH(hs[0]) + ' horas no ano (ponto de partida): por isso «pelas horas» dá o mesmo que «igual». ' : 'Cada atividade com as suas horas no ano. ')
+        + (un === 'uprfc' ? 'No estudo, os postos da fábrica são de empregados, e empregado não entra nas sobras.' : '') + '</p>')
+      : cCaixa('🔴 Sem sobras no ano', '<p>Com os números de agora, a unidade fecha o ano no vermelho: não há sobras para dividir. A perda é coberta pelo Fundo de Reserva e, se ele não bastar, rateada entre os cooperados (Lei 5.764/71, art. 89).</p>'))
+    + cCaixa('⚖️ A lei', '<p>As sobras voltam na proporção do que cada um fez com a cooperativa, salvo decisão diferente da Assembleia Geral (Lei 5.764/71, art. 4º, VII); antes, 10% para a Reserva e 5% para o FATES (art. 28). A Assembleia Geral Ordinária decide o destino das sobras (art. 44, II).</p>', 'cinza')
+    + (G.L.length > 10 ? '' : cVez(['Sobras de R$ 120.000 no ano para 10 pessoas, igual para todos: R$ ' + cBr + ' cada.',
+        '4 pessoas com 2.000 horas e 6 com 1.000 horas no ano. Quanto vale a hora? R$ ' + cBr + ' Cada uma das 4 recebe R$ ' + cBr + ' e cada uma das 6, R$ ' + cBr]))   /* a fábrica tem 13 atividades: a página não tem lugar para o «Sua vez» */
+    + cFer('abram «' + SA_TIT + '», no fim da aba.'); }
+
 function telaSobras(){
   const V = sbValor();
   let h = cabecalho('🤝', 'Divisão das sobras entre quem trabalha', 'Quanto cada cooperado recebe das ' + T('sobras', 'sobras') + ', conforme a forma de dividir: <b>igual para todos</b>, <b>pelas horas trabalhadas</b> ou <b>pelas horas e pelos pontos de cada atividade</b>. Os nomes não entram: usem o nº de matrícula ou um apelido. Tudo fica guardado só neste aparelho.', 'cab-sob',
