@@ -620,7 +620,8 @@ a.btn{display:inline-flex;align-items:center;text-decoration:none}
 @keyframes tutPisca{0%,100%{box-shadow:0 0 0 0 rgba(232,114,12,0)}50%{box-shadow:0 0 0 10px rgba(232,114,12,.28)}}
 @media (prefers-reduced-motion:reduce){ .tut-alvo{animation:none} }
 .tutbox{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(min(100vw - 24px, 496px) * .1211 + 26px + env(safe-area-inset-bottom, 0px));z-index:60;width:min(680px, calc(100vw - 16px));
-  background:#fff;border:3px solid var(--boia);border-radius:18px;padding:12px 14px 12px;box-shadow:0 10px 34px rgba(10,61,98,.35)}
+  background:#fff;border:3px solid var(--boia);border-radius:18px;padding:12px 14px 24px;box-shadow:0 10px 34px rgba(10,61,98,.35)}
+.tutbox[hidden]{display:none!important}   /* Rev. 51: o quadrado (display:flex) não pode passar por cima do hidden */
 .tutbox[hidden]{display:none}
 .tut-topo{display:flex;gap:10px;align-items:center;font-size:.88rem;color:var(--tinta2);font-weight:700;cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none}
 /* Rev. 51 — caixa do tutorial que se arrasta e muda de tamanho */
@@ -633,7 +634,8 @@ a.btn{display:inline-flex;align-items:center;text-decoration:none}
 .tutbox.alto{display:flex;flex-direction:column;overflow:hidden}
 .tutbox.alto p{flex:1 1 auto;max-height:none;min-height:2.6em}
 .tutbox.arrastando{box-shadow:0 16px 44px rgba(10,61,98,.45);opacity:.97}.tutbox.arrastando .tut-topo{cursor:grabbing}
-.tut-ajuste{position:absolute;right:3px;bottom:1px;width:24px;height:24px;display:flex;align-items:flex-end;justify-content:flex-end;font-size:.95rem;line-height:1;color:var(--boia);cursor:nwse-resize;touch-action:none;user-select:none}
+.tut-ajuste{position:absolute;right:0;bottom:0;width:24px;height:24px;font-size:0;color:transparent;cursor:nwse-resize;touch-action:none;user-select:none;border-bottom-right-radius:14px;background:linear-gradient(135deg,transparent 0 46%,var(--boia) 46% 54%,transparent 54% 62%,var(--boia) 62% 70%,transparent 70% 78%,var(--boia) 78% 86%,transparent 86%)}
+.tut-ajuste:hover,.tutbox.mudando .tut-ajuste{background-color:var(--boia-bg)}
 .tut-n{font-variant-numeric:tabular-nums}.tut-n .ct{display:none}
 .tutbox{container:tutcx / inline-size}
 @container tutcx (max-width:470px){ .tut-n .lg{display:none} .tut-n .ct{display:inline} }
@@ -715,7 +717,7 @@ body.com-tut{padding-bottom:calc(min(100vw - 24px, 496px) * .1211 + 300px)}
   .c-sinais,.c-4{grid-template-columns:1fr} .c-nome{grid-template-columns:1fr} .c-passos{columns:1}
   .c-meses{grid-template-columns:repeat(3,1fr)}
   .cart .c-tab{font-size:.82rem} .cart .c-tab .v{white-space:normal}
-  .tutbox{padding:10px 12px} .tutbox h4{font-size:1.05rem} .tutbox p{max-height:22vh;font-size:.95rem;line-height:1.4}
+  .tutbox{padding:10px 12px 24px} .tutbox h4{font-size:1.05rem} .tutbox p{max-height:22vh;font-size:.95rem;line-height:1.4}
   .tut-acoes{flex-wrap:nowrap;gap:6px} .tut-acoes .btn{padding:8px 10px;font-size:.95rem;white-space:nowrap}
 }
 /* ---------- Rev. 18 · UPP: produtos prontos ---------- */
