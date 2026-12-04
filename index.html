@@ -3,10 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Quanto custa o nosso peixe? — Rev. 51 Comunidade</title>
+<title>Quanto custa o nosso peixe? — Rev. 52 Comunidade</title>
 <style>
 /* ================================================================
-   REV. 51 COMUNIDADE — versão para pescadores e aquicultores
+   REV. 52 COMUNIDADE — versão para pescadores e aquicultores
    Mesmo motor de cálculo da Rev. 14 técnica. Muda a apresentação:
    letras grandes, ícones, frases simples, botão de ouvir.
    ================================================================ */
@@ -328,6 +328,8 @@ input[type=range].trilho{width:100%;height:44px;accent-color:var(--boia);margin:
 .calendario .n{background:var(--verde-bg);color:var(--verde)}
 .calendario .f{background:var(--amarelo-bg);color:var(--amarelo)}
 .calendario .d{background:var(--vermelho-bg);color:var(--vermelho)}
+.calendario .l{background:#EFE6F7;color:#6B3FA0}
+.calendario .p{background:#E3EEF8;color:#1F5F95}   /* Rev. 52: lagoa */
 
 /* botão ouvir */
 .ouvir{background:var(--boia);color:#fff;border:0;border-radius:999px;padding:8px 14px;font-weight:700;font-size:.98rem;min-height:44px;display:inline-flex;gap:6px;align-items:center;white-space:nowrap}
@@ -875,14 +877,14 @@ details.sob-hist{margin-top:8px}
       <span class="logo" aria-hidden="true">🐟</span>
       <div>
         <h1>Quanto custa o nosso peixe?</h1>
-        <p>Custo de 1 kg, preço de venda e sobras — ferramenta da comunidade · PEA Pescarte · Rev. 51</p>
+        <p>Custo de 1 kg, preço de venda e sobras — ferramenta da comunidade · PEA Pescarte · Rev. 52</p>
       </div>
     </div>
     <div class="util">
       <button type="button" onclick="mudarLetra(-1)" aria-label="Diminuir as letras">A−</button>
       <button type="button" onclick="mudarLetra(1)" aria-label="Aumentar as letras">A+</button>
       <button type="button" onclick="imprimir()">🖨️ Imprimir</button>
-      <a id="bt-baixar-tudo" href="index.html" download="Quanto_custa_o_nosso_peixe_Rev51_completo.html" hidden title="Baixar a ferramenta completa num arquivo só, para usar sem internet">⬇️ Baixar tudo (HTML)</a>
+      <a id="bt-baixar-tudo" href="index.html" download="Quanto_custa_o_nosso_peixe_Rev52_completo.html" hidden title="Baixar a ferramenta completa num arquivo só, para usar sem internet">⬇️ Baixar tudo (HTML)</a>
     </div>
   </div>
   <nav class="abas" role="tablist" aria-label="Telas da ferramenta">
@@ -931,6 +933,7 @@ details.sob-hist{margin-top:8px}
       <li>UPM Arraial do Cabo (Rev. 16): Projeção Econômica UPM Rev. 18 (Anexos 1, 3, 4, 6 e 7) e EVTEAS UPM Rev. 2 (dez/2024). Mês-tipo = 1/12 do ano cheio de colheita (meses 7 a 18 da DRE): com a OCB fora, 12 meses-tipo reproduzem a coluna «acumulado últimos 12 meses» (sobras de R$ 2.869.963,34) com diferença menor que R$ 1 no ano. Vieira e ostra por dúzia, mexilhão por kg.</li>
       <li>UPM — escolhas da ferramenta: embalagem (R$ 67.070,40 no ano) repartida na proporção das vendas; estrutura (pessoal, combustível, manutenção, depreciação, OCB) rateada pelas longlines de cada marisco (36 · 20 · 16), não por unidade vendida; combustível, manutenção, EPI, refeições e laboratório como gastos fixos (o manejo é diário com qualquer colheita); sementes, embalagem, mexilhoneiras, limpeza e energia como gastos que crescem com a colheita. PIS de 1% sobre a folha total e encargo de 9% só sobre a cooperada, como no Anexo 4. ICMS de 20% na vieira e na ostra e de 7% no mexilhão, mais 0,65% de PIS. OCB com cooperativista e taxa de manutenção, sobre o investimento fixo (R$ 6.553.799,53). Fundos separados sobre o resultado do ano (a planilha separa mês a mês).</li>
       <li>UPM — «Quando entra o dinheiro?»: as quantidades do ano repartidas mês a mês no ritmo da DRE (vieira em 5 meses, ostra em 6, mexilhão em todos, com meses de meia colheita; sementes compradas no 7º mês da lista). A soma dos 12 meses é igual a 12 meses-tipo.</li>
+      <li>Rev. 52 — <b>nada de começar em zero, placa solar em todas as tipologias e o defeso da Laguna de Araruama</b> (prompt mestre da Rev. 52). (0) <b>Placa solar em todas</b>: UPA, alevinos, sementes, beneficiamento, produtos prontos, beneficiamento de mariscos e fábrica de farinha abrem com a placa cobrindo o consumo e a conta na <b>taxa mínima de R$ 500 por mês</b> (na criação de mariscos o estudo já usava R$ 500); a placa do estudo e a conta sem placa continuam a um toque; o investimento na placa não está na conta. Fábrica de farinha: fica só a <b>Rev. 10-B</b> (saem o caso-base e a seção «O que mudou da Rev. 9 para a Rev. 10»), e a divisão das sobras parte dos <b>62 cooperados do primeiro estudo</b> (2025, Tabela 29: farinha, ração e conchas, em dois turnos) e ganha a quarta forma, pelo resíduo entregue. (1) Os gastos que o estudo não traz — na UBP-M, combustível dos veículos, coleta dos resíduos em veículo separado, taxa de lixo, taxa de incêndio e controle de pragas; na UPP e na UBM, taxa de lixo, taxa de incêndio e controle de pragas — começam com uma <b>estimativa da ferramenta</b>, com a conta escrita embaixo de cada nome, e continuam trocáveis em ✏️ Trocar. A coleta dos resíduos da UBP-M segue o mix (o que não sai como produto nem como CMS). (2) <b>Laguna de Araruama</b>: peixes de 1º de agosto a 31 de outubro (INI MPA/MMA nº 2/2013) e camarão de 1º de abril a 30 de junho (Portaria SAP/MAPA nº 1.217/2022), explicados com as regras do ano todo, as multas e o seguro-defeso; na UBP-M, em «Cada espécie com o seu defeso», o ano passa a ser contado mês a mês com a parte do camarão e do peixe que vem da lagoa (partida pela Estatística Pesqueira da Lagoa de Araruama, UVA e Prolagos, jan a ago de 2026). (3) Na divisão das sobras da UBP-M, as porcentagens só aparecem em «Sobre o total das sobras».</li>
       <li>Rev. 51 — <b>as sobras voltam para todas as abas</b> (prompt mestre da Rev. 51). Criação de tilápia, alevinos, sementes, produtos prontos, mariscos, beneficiamento de mariscos, fábrica de farinha e barco ganham, no fim da aba, a seção «As sobras do ano: três formas de dividir»: as sobras do ano da unidade (já sem os 10% do Fundo de Reserva e os 5% do FATES) divididas <b>igual para todos</b>, <b>pelas horas trabalhadas</b> e <b>pelas horas e pelos pontos</b> de cada atividade, lado a lado, e quem usa escolhe a forma. Pessoas, dias, horas e pontos de cada atividade podem ser mudados; a conta em centavos é a mesma da aba «Divisão das sobras», para onde um botão leva o valor e a forma escolhida. Desfaz a parte da Rev. 49 que levava as sobras só para a aba «Divisão das sobras». O beneficiamento (UBP-M) continua com a sua divisão própria, sem mudança; as contas de todas as unidades ficam iguais às da Rev. 50.</li>
       <li>Rev. 50 — <b>o mix manda em tudo</b> (prompt mestre da Rev. 50). Beneficiamento: cada linha do mix paga a <b>embalagem dos kg de produto que saem dela</b>; a <b>CMS sai só das linhas de filé</b>; cada forma pode ter o <b>seu imposto</b> (começa igual à alíquota efetiva do estudo); o <b>preço mínimo de cada linha</b> usa os próprios gastos; o resumo do mix mostra o <b>trabalho da equipe</b> (pesos de partida por forma, a conferir com o grupo), a <b>parte congelada</b> e as linhas com <b>preço equivalente</b>; no ano, «cada espécie com o seu defeso» segue o mix: o camarão de cativeiro continua, os do mar param (Portaria SAP/MAPA nº 656/2022), e os peixes com regra na tabela da FIPERJ são apontados para conferir. UBM: novo passo 8, <b>o que fazer com o marisco</b> — a parte de cada espécie que vira in natura, pacote ou conserva, com as três cores da soma. Fábrica de farinha: a parte do resíduo comprada de cooperados mostra na hora o FATES e o que fica para a assembleia. Com o mix do estudo, as sobras, as vendas, os gastos e o resultado de cada unidade ficam iguais aos da Rev. 49; mudam só os números de cada linha do mix, que agora carregam os próprios gastos.</li>
       <li>Rev. 49 — <b>refatoração pedida no documento «Refatoração do nossopeixe»</b>, em todas as abas parecidas: (1) <b>🔊 Ouvir em todos os blocos</b> — cada seção e cada painel ganha o botão, que lê o que está escrito nele, com os valores digitados; (2) <b>sai o bloco do investimento</b> («E o investimento?» da UPALE e da UPS, o tempo de retorno da UPP e da UBM, o orçamento da fábrica de farinha — que fica com «Os portões de decisão» — e o «não volta» do selo verde); (3) <b>as sobras ficam para o fim</b>: sai o cartão «Sobras para cada família», e cada seção das famílias termina com o caminho para a aba «Divisão das sobras»; (4) sai a frase «Os números são os do estudo…» do alto das abas e dos tutoriais; (5) <b>porcentagens em três cores</b> — verde em 100%, amarelo quando falta, vermelho quando passa, com o pedido de ajuste — no mix da UBP-M, nos tamanhos da tilápia, nas partes da UPP e na divisão das sobras da UBP-M; (6) o passo 6 da UBP-M («De quem a fábrica compra?») mostra na hora quanto vai para o FATES e para o imposto, e por quê; (7) sai o exemplo da traineira. Nenhum número muda.</li>
@@ -1001,6 +1004,9 @@ const CARTILHA_B64="JVBERi0xLjcKJcK1wrYKJSBXcml0dGVuIGJ5IE11UERGIDEuMjguNgoKMSAw
    Tudo que o usuário edita vive em `st`; tudo que é derivado vive
    em `EST`. Os valores da DRE ficam em DATA para servir de reset.
    ================================================================ */
+/* Rev. 52 — estimativas que valem para a UBP-M, a UPP e a UBM (o estudo não traz estes gastos) */
+const TAXA_INC_EST = 'imóvel não residencial com mais de 1.000 m²: R$ 2.796,97 por ano (tabela do FUNESBOM, exercício 2026) ÷ 12; área menor paga menos — confiram a guia do Corpo de Bombeiros';
+const PRAGAS_EST = 'controle de roedores todo mês e desinsetização a cada 3 meses: R$ 13.813 por ano ÷ 12 (contratação da Conab em 2025, preço público de referência); peçam 3 orçamentos a empresas licenciadas na vigilância sanitária';
 const DATA = {
   upa: {
     sigla:'UPA-RO/AC', nome:'UPA Rio das Ostras/Arraial do Cabo', municipio:'Rio das Ostras e Arraial do Cabo/RJ',
@@ -1185,22 +1191,21 @@ const DATA = {
         fonte:'Anexo 3 · Subtotal II — custos variáveis (B25)' },
       { id:'energiaVar', nome:'Energia elétrica de processo',                 valor:119255.55, fixoPct:0, energia:true, grupo:'II',
         fonte:'Anexo 3 · Subtotal II · bandeira vermelha com cogeração fotovoltaica (B28) · a parcela fixa da energia já está isolada no Subtotal I (B16)' },
-      /* Rev. 16 — Grupo Beneficiamento: gastos que o estudo NÃO traz.
-         Entram com valor ZERO — nenhum número muda até a comunidade
-         digitar o valor real (botão ✏️). O gerador recebe valor só
-         quando «Usar o gerador no horário de ponta» está ligado.     */
+      /* Rev. 16 — Grupo Beneficiamento: gastos que o estudo NÃO traz. Rev. 52 — começam com uma estimativa
+         da ferramenta (est, escrita embaixo do nome), trocável no ✏️. O gerador recebe valor só quando
+         «Usar o gerador no horário de ponta» está ligado; a coleta dos resíduos segue o mix (residuosSinc). */
       { id:'gerador',    nome:'Diesel do gerador (horário de ponta)',          valor:0, fixoPct:100, grupo:'X', extra:true,
         fonte:'não consta do estudo — calculado em «Gerador: quando compensa?»' },
-      { id:'combVeic',   nome:'Combustível dos veículos',                      valor:0, fixoPct:0,   grupo:'X', extra:true,
-        fonte:'não consta do estudo — acompanha as entregas e as coletas' },
-      { id:'lixo',       nome:'Taxa de lixo (coleta e destino dos resíduos)',  valor:0, fixoPct:100, grupo:'X', extra:true,
-        fonte:'não consta do estudo' },
-      { id:'bombeiros',  nome:'Taxa de incêndio (Corpo de Bombeiros) — 1/12 do ano', valor:0, fixoPct:100, grupo:'X', extra:true,
-        fonte:'não consta do estudo' },
-      { id:'pragas',     nome:'Controle de pragas (dedetização e desratização)', valor:0, fixoPct:100, grupo:'X', extra:true,
-        fonte:'não consta do estudo — exigência das Boas Práticas de Fabricação' },
-      { id:'residuos',   nome:'Coleta dos resíduos de peixe em veículo separado', valor:0, fixoPct:0,   grupo:'X', extra:true,
-        fonte:'não consta do estudo — veículo distinto do que leva o gelo (Grupo Beneficiamento, nov/2026)' } ],
+      { id:'combVeic',   nome:'Combustível dos veículos',                      valor:3927.00, fixoPct:0,   grupo:'X', extra:true,
+        fonte:'não consta do estudo — estimativa da ferramenta (Rev. 52)', est:'o caminhão das coletas a 100% da capacidade: 220 t ÷ 4 t por viagem = 55 viagens de 60 km ida e volta (comunidades num raio de 30 km), a 5 km por litro: 660 litros de diesel × R$ 5,95 (preço do diesel da ferramenta); carro e moto ficam de fora' },
+      { id:'lixo',       nome:'Taxa de lixo (coleta e destino dos resíduos)',  valor:1093.40, fixoPct:100, grupo:'X', extra:true,
+        fonte:'não consta do estudo — estimativa da ferramenta (Rev. 52)', est:'1% do que entra (220 t → 2,2 t por mês de embalagem, papelão, plástico, EPI e pescado rejeitado na triagem) × R$ 497 a tonelada de coleta e destino (média do Brasil: R$ 38,9 bilhões ÷ 78,2 milhões de t, SINISA 2024, ano-base 2023)' },
+      { id:'bombeiros',  nome:'Taxa de incêndio (Corpo de Bombeiros) — 1/12 do ano', valor:233.08, fixoPct:100, grupo:'X', extra:true,
+        fonte:'não consta do estudo — estimativa da ferramenta (Rev. 52)', est:TAXA_INC_EST },
+      { id:'pragas',     nome:'Controle de pragas (dedetização e desratização)', valor:1151.08, fixoPct:100, grupo:'X', extra:true,
+        fonte:'não consta do estudo — exigência das Boas Práticas de Fabricação; estimativa da ferramenta (Rev. 52)', est:PRAGAS_EST },
+      { id:'residuos',   nome:'Coleta dos resíduos de peixe em veículo separado', valor:7513.17, fixoPct:0,   grupo:'X', extra:true,
+        fonte:'não consta do estudo — veículo distinto do que leva o gelo (Grupo Beneficiamento, nov/2026); estimativa da ferramenta que segue o mix (Rev. 52)' } ],
       energia:[ ['Vermelha + fotovoltaica', 119255.55, 'cenário adotado na DRE Projetada — cogeração fotovoltaica (B28)'],
                 ['Bandeira verde',          189324.03, 'sem cogeração, tarifa em bandeira verde (B26)'],
                 ['Bandeira vermelha',       207267.82, 'sem cogeração, cenário de maior consumo (B27)'] ] },
@@ -1539,10 +1544,10 @@ const DATA = {
       { id:'quimicos',   nome:'Produtos químicos',                                 valor:2155.56,   fixoPct:0, grupo:'II', fonte:'Anexo 3 · custos variáveis (C25)' },
       { id:'energiaVar', nome:'Energia elétrica de processo',                      valor:1445.76,   fixoPct:0, energia:true, grupo:'II',
         fonte:'Anexo 3 · bandeira vermelha com cogeração fotovoltaica (C28)' },
-      /* gastos que o estudo não traz — começam em zero, como na UBP-M */
-      { id:'lixo',       nome:'Taxa de lixo (coleta e destino dos resíduos)',      valor:0, fixoPct:100, grupo:'X', extra:true, fonte:'não consta do estudo' },
-      { id:'bombeiros',  nome:'Taxa de incêndio (Corpo de Bombeiros) — 1/12 do ano', valor:0, fixoPct:100, grupo:'X', extra:true, fonte:'não consta do estudo' },
-      { id:'pragas',     nome:'Controle de pragas (dedetização e desratização)',   valor:0, fixoPct:100, grupo:'X', extra:true, fonte:'não consta do estudo — exigência das Boas Práticas de Fabricação' } ],
+      /* gastos que o estudo não traz — começam com uma estimativa da ferramenta, como na UBP-M (Rev. 52) */
+      { id:'lixo',       nome:'Taxa de lixo (coleta e destino dos resíduos)',      valor:775.32, fixoPct:100, grupo:'X', extra:true, fonte:'não consta do estudo — estimativa da ferramenta (Rev. 52)', est:'1% do que sai (156 t de produto pronto → 1,56 t por mês de embalagem, papelão, plástico, EPI e refugo) × R$ 497 a tonelada de coleta e destino (média do Brasil: R$ 38,9 bilhões ÷ 78,2 milhões de t, SINISA 2024, ano-base 2023)' },
+      { id:'bombeiros',  nome:'Taxa de incêndio (Corpo de Bombeiros) — 1/12 do ano', valor:233.08, fixoPct:100, grupo:'X', extra:true, fonte:'não consta do estudo — estimativa da ferramenta (Rev. 52)', est:TAXA_INC_EST },
+      { id:'pragas',     nome:'Controle de pragas (dedetização e desratização)',   valor:1151.08, fixoPct:100, grupo:'X', extra:true, fonte:'não consta do estudo — exigência das Boas Práticas de Fabricação; estimativa da ferramenta (Rev. 52)', est:PRAGAS_EST } ],
       energia:[ ['Vermelha + fotovoltaica', 1445.76,  'cenário adotado no Anexo 7 — cogeração fotovoltaica (C28)'],
                 ['Bandeira verde',          82167.04, 'sem cogeração, tarifa em bandeira verde (C26)'],
                 ['Bandeira vermelha',       90119.46, 'sem cogeração, cenário de maior consumo (C27)'] ] },
@@ -1674,9 +1679,9 @@ const DATA = {
       { id:'ete',        nome:'Estação de tratamento de efluentes',      valor:8431.02,  fixoPct:100, grupo:'II', fonte:'Anexo 3 (C24) · 12,01 × 27 m³ × 26 dias' },
       { id:'quimicos',   nome:'Produtos químicos',                       valor:10345.56, fixoPct:100, grupo:'II', fonte:'Anexo 3 (C25) · inclui o hipoclorito da depuração' },
       { id:'energiaVar', nome:'Energia elétrica de processo',            valor:38161.19441349002, fixoPct:100, energia:true, grupo:'II', fonte:'Anexo 3 (C28) · bandeira vermelha com cogeração fotovoltaica' },
-      { id:'lixo',       nome:'Taxa de lixo (coleta e destino dos resíduos)', valor:0, fixoPct:100, grupo:'X', extra:true, fonte:'não consta do estudo' },
-      { id:'bombeiros',  nome:'Taxa de incêndio (Corpo de Bombeiros) — 1/12 do ano', valor:0, fixoPct:100, grupo:'X', extra:true, fonte:'não consta do estudo' },
-      { id:'pragas',     nome:'Controle de pragas (dedetização e desratização)', valor:0, fixoPct:100, grupo:'X', extra:true, fonte:'não consta do estudo — exigência das Boas Práticas de Fabricação' } ],
+      { id:'lixo',       nome:'Taxa de lixo (coleta e destino dos resíduos)', valor:167.86, fixoPct:100, grupo:'X', extra:true, fonte:'não consta do estudo — estimativa da ferramenta (Rev. 52)', est:'1% do marisco que entra (405,3 t por ano ÷ 12 = 33,8 t → 0,34 t por mês de embalagem, papelão, plástico, EPI e refugo) × R$ 497 a tonelada de coleta e destino (média do Brasil, SINISA 2024, ano-base 2023); as conchas não entram aqui: vão para a fábrica de farinha, que faz pó de concha' },
+      { id:'bombeiros',  nome:'Taxa de incêndio (Corpo de Bombeiros) — 1/12 do ano', valor:233.08, fixoPct:100, grupo:'X', extra:true, fonte:'não consta do estudo — estimativa da ferramenta (Rev. 52)', est:TAXA_INC_EST },
+      { id:'pragas',     nome:'Controle de pragas (dedetização e desratização)', valor:1151.08, fixoPct:100, grupo:'X', extra:true, fonte:'não consta do estudo — exigência das Boas Práticas de Fabricação; estimativa da ferramenta (Rev. 52)', est:PRAGAS_EST } ],
       energia:[ ['Vermelha + fotovoltaica', 38161.19441349002, 'cenário adotado — cogeração fotovoltaica'],
                 ['Bandeira verde',          64748.658721200016, 'sem cogeração'],
                 ['Bandeira vermelha',       69047.10487599001,  'sem cogeração, cenário de maior consumo'] ],
@@ -1957,7 +1962,8 @@ const DATA = {
       { id:'manut10',    nome:'Manutenção',                            valor:964650.747460237/12, fixoPct:100, grupo:'I', fonte:'Custos operacionais!B25 · 3% dos equipamentos e 1% da obra' },
       { id:'seguroRC',   nome:'Seguros',                               valor:241582.400189759/12, fixoPct:100, grupo:'I', fonte:'Custos operacionais!B26 · 0,5% do investimento' } ],
       energia:[ ['Enel RJ, tarifa A4 Verde (o estudo)', 795788.884237241/12, 'Balanço de energia e água!C42'],
-                ['Mercado livre de energia (−35% na conta, cenário C15)', 795788.884237241/12*0.65, 'Cenários!C15'] ] },
+                ['Mercado livre de energia (−35% na conta, cenário C15)', 795788.884237241/12*0.65, 'Cenários!C15'],
+                ['Placa solar cobrindo o consumo (taxa mínima)', 500, 'Rev. 52 — pedido da comunidade: placa solar em todas as tipologias; o investimento na placa não está na conta'] ] },
     estudo:{ investimento:48316480.038, fatorial:36568320, postos:18.5 },
     refs:[ ['EBITDA em regime (2033 em diante) — caso-base', '−R$ 3.576.913,84 por ano (Indicadores!B13)'],
            ['EBITDA em regime — Rev. 10-B', 'R$ 887.439,71 por ano'],
@@ -2290,7 +2296,10 @@ function setOperEnergia(i){
 }
 function resetOper(){
   const un=st.un, D=DATA[un];
-  st.oper[un]=D.operDRE? clone(D.operDRE.itens) : []; st.operCen[un]=0; renderDin();
+  st.oper[un]=D.operDRE? clone(D.operDRE.itens) : []; st.operCen[un]=0;
+  if(un==='ubp'&&typeof residuosSinc==='function') residuosSinc();   /* Rev. 52 */
+  if(COM.energia&&COM.energia[un]&&typeof aplicarEnergia==='function') aplicarEnergia(un);
+  renderDin();
 }
 
 /* ================================================================
@@ -3364,13 +3373,13 @@ function voltarEstudo(un){
   D.produtos.forEach((p, i) => p.variaveis.forEach((x, j) => x[1] = O.produtos[i].variaveis[j][1]));
   D.estrutura.modelo.forEach((x, i) => x[2] = O.estrutura.modelo[i][2]); recalcVar(un);
   if(un === 'ubp' && typeof aplicarMix === 'function'){ COM.embUBP = embUBP0(); COM.formaUBP = FORMA0(); aplicarMix(); }
-  if(COM.energia && COM.energia[un]){ COM.energia[un] = { placa: true, band: 'vermelha' }; if(un === 'ubp') COM.ger.ativo = false; }
+  if(COM.energia && COM.energia[un]){ COM.energia[un] = { placa: 'min', band: 'vermelha' }; if(un === 'ubp') COM.ger.ativo = false; }
   if(un === 'upm'){ COM.comb = { diesel: 5.95, gasolina: 5.98 }; COM.perdas.upm = PERDAS0(); }
   if(un === 'upp'){ COM.upp.mp = { peixe: 100, camarao: 100 }; COM.upp.emb = { prod: 100, cx: 100 }; COM.perdas.upp = PERDAS0(); aplicarUPP(); }
   if(un === 'ubm'){ COM.ubm.mp = Object.assign({}, UBM_MP0); COM.ubm.ingr = 100; COM.ubm.emb = 100; COM.ubm.partes = ubmPartes0(); COM.perdas.ubm = PERDAS0(); aplicarUBM(); }
-  if(un === 'uprfc'){ COM.uprfc.res = U10.prem.p_residuo; COM.uprfc.lenha = U10.prem.p_lenha; COM.uprfc.energia = 'enel'; COM.perdas.uprfc = PERDAS0(); aplicarUPRFC(); }
-  if(un === 'ups'){ COM.ups.ins = 0; COM.perdas.ups = PERDAS0(); COM.energia.ups = { placa: true, band: 'verde' }; aplicarUPS(); }
-  if(un === 'upale'){ COM.upale.racao = 100; COM.perdas.upale = PERDAS0(); COM.energia.upale = { placa: false, band: 'verde' }; aplicarUPALE(); }
+  if(un === 'uprfc'){ COM.uprfc.res = U10.prem.p_residuo; COM.uprfc.lenha = U10.prem.p_lenha; COM.uprfc.energia = 'solar'; COM.perdas.uprfc = PERDAS0(); aplicarUPRFC(); }
+  if(un === 'ups'){ COM.ups.ins = 0; COM.perdas.ups = PERDAS0(); COM.energia.ups = { placa: 'min', band: 'verde' }; aplicarUPS(); }
+  if(un === 'upale'){ COM.upale.racao = 100; COM.perdas.upale = PERDAS0(); COM.energia.upale = { placa: 'min', band: 'verde' }; aplicarUPALE(); }
   if(un === 'upa'){ COM.alev = { tanque: ALEV_TANQUE, vivos: VIVOS_TANQUE }; COM.perdas.upa = PERDAS0(); COM.alevPeixe = O.produtos[0].variaveis[1][1] * PESO_BASE; COM.precoRacao = O.produtos[0].variaveis[0][1] / CA_BASE; COM.upaTq = { mod: 0 }; st.ocbBase.upa = UPA_MOD[COM.upaMod].ocbBase; aplicarPeso(); }
   SILENCIO++;
   try{ if(D.operDRE){ resetOper(); resetFolha(); }
@@ -3380,6 +3389,7 @@ function voltarEstudo(un){
   if(un === 'uprfc') aplicarUPRFC();
   recalcEstrutura();
   Object.keys(COM.editados).forEach(k => { if(k.split('|')[1] === un) delete COM.editados[k]; });
+  if(un === 'ubp') residuosSinc();   /* Rev. 52: a coleta dos resíduos volta a seguir o mix */
   COM.editando = null; desenharTela(); }
 const editado = k => COM.editados[k] ? '<span class="etq voces">✏️ valor de vocês</span>' : '';
 
@@ -3710,6 +3720,9 @@ function dinheiroHTML(c){
   return h;
 }
 
+/* Rev. 52 — o gasto que o estudo não traz mostra a conta da estimativa (ou que o valor é de vocês) */
+function estExtra(un, oi, k, N){ if(COM.editados[k]) return N[2] || '';
+  const e = oi.id === 'residuos' && un === 'ubp' ? residuosTxt() : oi.est; return e ? '💡 estimativa da ferramenta: ' + e + '. Troquem pelo valor de vocês.' : (N[2] || ''); }
 function linhaGasto(ic, nome, sub, valor, chave, calculado, termo){
   return '<div class="gasto"><span class="ic" aria-hidden="true">' + ic + '</span><span class="nm">' + (termo ? T(termo, nome) : nome)
     + (chave ? editado(chave) : '') + (calculado ? '<span class="etq calc">calculado sozinho</span>' : '') + (sub ? '<small>' + sub + '</small>' : '') + '</span>'
@@ -3730,7 +3743,7 @@ function gastosHTML(c){
     if(i.id === 'gerador' && !(i.valor > 0)) return;
     const oi = (st.oper[un] || []).find(x => x.id === i.id) || {};
     const sub = i.energia ? (st.operCen[un] >= 0 ? energiaRot(un) : 'valor digitado por vocês')
-      : (oi.comb ? fN(oi.litros) + ' litros por mês × ' + R2(COM.comb[oi.comb]) : (N[2] || ''));
+      : (oi.extra && i.id !== 'gerador' ? estExtra(un, oi, k, N) : oi.comb ? fN(oi.litros) + ' litros por mês × ' + R2(COM.comb[oi.comb]) : (N[2] || ''));
     const row = linhaGasto(N[0], N[1], sub, i.valor, i.fator > 0 && i.id !== 'gerador' ? k : null, i.id === 'gerador');
     if(oi.extra && i.id !== 'gerador'){ extras += row; tExtra += i.valor; }
     else if(i.fixoPct >= 100){ fixosOp += row; tFix += i.valor; } else { cres += row; tCres += i.valor; } });
@@ -3744,7 +3757,7 @@ function gastosHTML(c){
   h += '<div class="grupo-gastos"><h4>📈 ' + T('variavel', upm ? 'Gastos que crescem com a colheita' : 'Gastos que crescem com a produção') + '<span style="margin-left:auto;font-size:1rem">' + R0(tCres) + ' por mês</span></h4>' + cres + '</div>';
   h += '<div class="grupo-gastos"><h4>🔒 ' + T('fixo', upm ? 'Gastos que não mudam com a colheita' : 'Gastos que não mudam com a produção') + '<span style="margin-left:auto;font-size:1rem">' + R0(tFix) + ' por mês</span></h4>' + fixos + fixosOp + '</div>';
   if(extras) h += '<div class="grupo-gastos"><h4>➕ Gastos que o estudo não traz<span style="margin-left:auto;font-size:1rem">' + R0(tExtra) + ' por mês</span></h4>'
-    + '<p class="dica" style="margin:0 0 4px">Começam em zero porque o estudo não fala deles. Toquem em <b>✏️ Trocar</b> e digitem o valor que vocês pagam ou o orçamento: a conta muda na hora.</p>' + extras + '</div>';
+    + '<p class="dica" style="margin:0 0 4px">O estudo não fala deles: a ferramenta começa com uma <b>estimativa</b>, com a conta escrita embaixo de cada nome. Toquem em <b>✏️ Trocar</b> e digitem o valor que vocês pagam ou o orçamento: a conta muda na hora.</p>' + extras + '</div>';
   if(upm) h += nota('', '🌱', 'As sementes estão na conta como gasto de cada dúzia ou kg colhido. Atenção: quando a colheita cai porque morreu marisco, o gasto com sementes <b>não cai</b> — elas já foram compradas. Nesse caso a conta real fica pior que a da tela.')
     + nota('', '⛽', 'Depois do pessoal, o maior gasto da criação é o <b>combustível</b> dos barcos e do gerador: ' + R0(c.OP.itens.filter(i => /^(diesel|gasolina)/.test(i.id)).reduce((s, i) => s + i.valor, 0)) + ' por mês. Mudem o preço do litro no passo 3, lá em cima.');
   if(ubp) h += nota('bom', '🎣', 'O maior gasto da UBP-M é a <b>compra do peixe e do camarão dos pescadores</b>: ' + R0(P.v0) + ' por mês, ' + fN(100 * P.v0 / Math.max(1, totGastos), 0) + '% de todos os gastos. É dinheiro que fica na comunidade pesqueira.');
@@ -4006,7 +4019,16 @@ function aplicarMix(){
     else { p.variaveis[0][1] = O.produtos[i].variaveis[0][1]; st.precos.ubp[pid] = O.produtos[i].precoDRE; }   /* grupo fora do mix */
     const aq = aliqGrupo(k); if(aq == null) delete p.aliq; else p.aliq = aq;   /* Rev. 50 — o imposto de cada forma */
   });
-  recalcVar('ubp'); }
+  residuosSinc(); recalcVar('ubp'); }
+/* Rev. 52 — a coleta dos resíduos segue o mix: o que não sai como produto nem como CMS vai para a fábrica de farinha */
+const RES_UBP = { km: 190, t: 10, rkm: 2.4 };   /* Cabo Frio → Campos dos Goytacazes; caminhão de 10 t; R$ 2,40 o km, o custo do km do estudo da fábrica */
+function residuoFracUBP(){ let w = 0, r = 0; COM.mix.itens.forEach(it => { const x = mixVal(it); if(!x) return; const wi = Math.max(0, +it.w || 0); w += wi; r += wi * Math.max(0, 1 - x.rend - cmsKgLinha(x)); }); return w > 0 ? r / w : 0; }
+function residuosUBP(){ const t = DATA.ubp.kgPleno * residuoFracUBP() / 1000, v = t / RES_UBP.t; return { t, viagens: v, km: v * 2 * RES_UBP.km, valor: v * 2 * RES_UBP.km * RES_UBP.rkm }; }
+function residuosSinc(){ const L = (st.oper && st.oper.ubp) || [], it = L.find(i => i.id === 'residuos'); if(it && !COM.editados['oper|ubp|residuos']) it.valor = Math.round(residuosUBP().valor * 100) / 100; }
+function residuosTxt(){ const R = residuosUBP();
+  return 'o resíduo que o mix deixa — ' + fN(100 * residuoFracUBP(), 1) + '% do que entra, ' + fN(R.t, 1) + ' t por mês a 100% — levado à fábrica de farinha de Campos dos Goytacazes, a cerca de ' + RES_UBP.km + ' km: '
+    + fN(R.viagens, 1) + ' viagens de ' + RES_UBP.t + ' t, ' + fN(R.km) + ' km ida e volta, a ' + R2(RES_UBP.rkm) + ' o km (o custo do km do estudo da fábrica). Se a fábrica buscar com os caminhões dela, este gasto pode ir a zero; e ela paga '
+    + R0(U10.prem.p_residuo) + ' a tonelada de resíduo, uma receita que o estudo da UBP-M não conta'; }
 function formaUBPEstudo(){ COM.formaUBP = FORMA0(); aplicarMix(); desenharTela(); }
 /* trabalho e imposto de cada forma: a tabela para mudar */
 function editoresFormaUBP(){ const ef = aliqEf(), lin = [];
@@ -4393,11 +4415,11 @@ const lista = a => a.length < 2 ? a.join('') : a.slice(0, -1).join(', ') + ' e '
 COM.ocup.upm = 100;
 COM.comb = { diesel: 5.95, gasolina: 5.98 };                 /* UPM: preço do litro no Anexo 3 */
 COM.canal = { pv: 0, mais: 25 };                             /* UBP-M: % vendida no varejo · quanto o varejo paga a mais (exemplo) */
-COM.energia = { upa: { placa: true, band: 'vermelha' }, ubp: { placa: true, band: 'vermelha' } };
+COM.energia = { upa: { placa: 'min', band: 'vermelha' }, ubp: { placa: 'min', band: 'vermelha' } };   /* Rev. 52: placa cobrindo o consumo */
 COM.ger = { ativo: false, kW: 300, hPonta: 3, dias: 22, lkwh: 0.30, diesel: 5.95, tarPonta: 3.00, tarFora: 0.60 };
 COM.geloConst = false;
 COM.ato = { pctCoop: 100 };
-COM.anoUbp = { cam: { meses: 3, pct: 0 }, pesNoCam: 100, pes: { meses: 0, pct: 50 } };
+COM.anoUbp = { cam: { meses: 3, pct: 0 }, pesNoCam: 100, pes: { meses: 0, pct: 50 }, lag: { auto: true, cam: 0, pes: 0 } };   /* Rev. 52: lag = parte que vem da Laguna de Araruama */
 
 /* ---------- destino das sobras ----------
    Fundo de Reserva (10%) e FATES (5%) sobre as sobras — art. 28 da
@@ -4446,7 +4468,16 @@ function campoExato(un){ const D = DATA[un], upm = un === 'upm' || un === 'ubm';
    ================================================================ */
 const BANDEIRAS = [['verde', '🟢'], ['amarela', '🟡'], ['vermelha', '🔴']];
 const BAND_AMARELA = 1.885 / 4.463;
+/* Rev. 52 — pedido da comunidade: placa solar em todas as tipologias. Com a placa cobrindo o consumo, a conta da distribuidora fica na
+   taxa mínima (custo de disponibilidade, iluminação pública e encargos), que a ferramenta põe em R$ 500 por mês. placa: 'min' = cobre o
+   consumo; true = a placa do estudo (cobre parte, onde o estudo traz); false = sem placa. O investimento na placa não está na conta. */
+const ENERGIA_MIN = 500;
+function temPlacaEstudo(un){ const E = DATA[un].operDRE, TB = E && E.energiaTab; if(TB) return TB.placa.vermelha < TB.sem.vermelha - 1 && TB.placa.vermelha > ENERGIA_MIN + 1;
+  return !!(E && E.energia && un !== 'upa' && E.energia[0][1] > ENERGIA_MIN + 1 && /fotovolt|placa/i.test(E.energia[0][0])); }
+const ENERGIA_MIN_TXT = 'Com a placa cobrindo todo o consumo, a conta da distribuidora fica na <b>taxa mínima, que a ferramenta põe em R$ 500 por mês</b> (pedido da comunidade: placa solar em todas as tipologias). '
+  + 'O investimento na placa não está nesta conta, e quem é atendido em média tensão (grupo A) também paga a demanda contratada: confiram o valor com a Enel e o tamanho da placa com o projetista. ';
 function energiaCen(un, placa, band){
+  if(placa === 'min') return { v: ENERGIA_MIN, est: false, min: true };   /* Rev. 52 */
   const TB = DATA[un].operDRE.energiaTab; if(TB) return { v: TB[placa ? 'placa' : 'sem'][band], est: false };
   const E = DATA[un].operDRE.energia, comPlaca = E[0][1], verde = E[1][1], verm = E[2][1];
   const sem = band === 'verde' ? verde : (band === 'vermelha' ? verm : verde + (verm - verde) * BAND_AMARELA);
@@ -4454,7 +4485,7 @@ function energiaCen(un, placa, band){
   if(un === 'upa' || band === 'vermelha') return { v: comPlaca, est: false };
   return { v: sem * comPlaca / verm, est: true }; }
 function energiaRot(un){ const e = COM.energia[un]; if(!e) return un === 'uprfc' ? uprfcEnergiaRot() : '';
-  return (e.placa ? '☀️ Com placa solar' : '🔌 Sem placa solar') + ' — bandeira ' + e.band; }
+  return e.placa === 'min' ? '☀️ Placa solar cobrindo o consumo — taxa mínima de ' + R0(ENERGIA_MIN) : (e.placa ? '🌤️ Placa solar do estudo' : '🔌 Sem placa solar') + ' — bandeira ' + e.band; }
 function aplicarEnergia(un){ const it = (st.oper[un] || []).find(x => x.energia), e = COM.energia[un]; if(!it || !e) return;
   const g = un === 'ubp' ? gerCalc() : null;
   it.valor = Math.max(0, energiaCen(un, e.placa, e.band).v - (g && g.ativo ? g.evitado : 0));
@@ -4465,14 +4496,14 @@ function escolherEnergia(campo, valor){ const un = st.un, e = COM.energia[un]; i
 function controleEnergia(un, n){
   const e = COM.energia[un], digitado = st.operCen[un] === -1, ubp = un === 'ubp', prop = ubp || un === 'upp';
   let h = '<div class="ctl"><div class="rot"><span class="n">' + n + '</span>⚡ De onde vem a energia das máquinas?</div><div class="botoes">'
-    + [[true, '☀️', 'Com placa solar'], [false, '🔌', 'Sem placa solar']].map(([p, ic, t]) =>
-        '<button type="button" class="op" aria-pressed="' + (!digitado && e.placa === p) + '" onclick="escolherEnergia(\'placa\',' + p + ')"><span class="e" aria-hidden="true">' + ic + '</span>' + t + '</button>').join('')
+    + [['min', '☀️', 'Placa cobrindo o consumo — taxa mínima de ' + R0(ENERGIA_MIN)]].concat(temPlacaEstudo(un) ? [[true, '🌤️', 'Placa do estudo (cobre parte do consumo)']] : [], [[false, '🔌', 'Sem placa solar']]).map(([p, ic, t]) =>
+        '<button type="button" class="op" aria-pressed="' + (!digitado && e.placa === p) + '" onclick="escolherEnergia(\'placa\',' + (p === 'min' ? '\'min\'' : p) + ')"><span class="e" aria-hidden="true">' + ic + '</span>' + t + '</button>').join('')
     + '</div><div class="botoes" style="margin-top:8px">'
     + BANDEIRAS.map(([b, ic]) => { const x = energiaCen(un, e.placa, b);
         return '<button type="button" class="op" aria-pressed="' + (!digitado && e.band === b) + '" onclick="escolherEnergia(\'band\',\'' + b + '\')"><span class="e" aria-hidden="true">' + ic + '</span>Bandeira ' + b
           + ' <small style="font-weight:400">· ' + R0(x.v) + ' por mês' + (x.est ? ' (estimativa)' : '') + '</small></button>'; }).join('')
-    + '</div><p class="dica">' + T('solar', 'Placa solar') + ' e ' + T('bandeira', 'bandeira da conta de luz') + ' mudam o gasto de energia das máquinas. '
-    + (DATA[un].operDRE.energiaTab ? 'A planilha desta unidade traz as seis contas: com e sem placa solar, nas bandeiras verde, amarela e vermelha. Mesmo com a placa, a conta continua alta: ela cobre menos da metade do consumo. ' : 'A bandeira amarela não está no estudo: foi calculada entre a verde e a vermelha, na proporção dos adicionais da ANEEL'
+    + '</div><p class="dica">' + (e.placa === 'min' ? ENERGIA_MIN_TXT : '') + T('solar', 'Placa solar') + ' e ' + T('bandeira', 'bandeira da conta de luz') + ' mudam o gasto de energia das máquinas. '
+    + (DATA[un].operDRE.energiaTab ? 'A planilha desta unidade traz as seis contas: com e sem placa solar, nas bandeiras verde, amarela e vermelha. Mesmo com a placa do estudo, a conta continua alta: ela cobre menos da metade do consumo. ' : 'A bandeira amarela não está no estudo: foi calculada entre a verde e a vermelha, na proporção dos adicionais da ANEEL'
     + (prop ? '; com placa solar o estudo só traz a bandeira vermelha, e a verde e a amarela seguem a mesma proporção. ' : '. Com o kit de placas da UPA, o estudo traz um valor só para qualquer bandeira. '))
     + (ubp ? 'Gerador e falta de luz: vejam <button type="button" class="lapis" onclick="irParaSecao(\'ubp\',\'ger\')">⛽ Gerador: quando compensa?</button>' : '')
     + (digitado ? ' <b>Agora está valendo o valor de energia que vocês digitaram.</b>' : '')
@@ -4594,6 +4625,24 @@ function anoCamAuto(){ COM.anoUbp.cam.auto = true; desenharTela(); }
 const DEF_CAM = 'Portaria SAP/MAPA nº 656/2022, art. 2º: 28 de janeiro a 30 de abril no RJ, para camarão-rosa, sete-barbas, branco, santana e barba-ruça';
 const DEFESO_ESP = { 'cam:Barba Russa': {}, 'cam:7 barbas': {}, 'cam:Rosa': {}, 'cam:VG': { conf: 'VG é classificação de tamanho: confiram a espécie' } };
 const DEFESO_CONF = { 'pei:Tainha': 'tainha', 'pei:Badejo': 'badejo', 'pei:Sardinha Maromba': 'sardinha-maromba (o defeso da sardinha-verdadeira vale para o cerco de traineira)' };
+/* Rev. 52 — Laguna de Araruama: camarão e outros crustáceos de 1º/abr a 30/jun (Portaria SAP/MAPA nº 1.217/2022); peixes de 1º/ago a 31/out
+   (INI MPA/MMA nº 2/2013, art. 2º, I). Partida da parte que vem da lagoa: Estatística Pesqueira da Lagoa de Araruama (UVA e Prolagos), jan a ago de 2026:
+   94,2 t de camarão em 5 meses abertos e 361,2 t de peixe e outros em 7 meses abertos — o teto, se a fábrica comprar tudo o que a lagoa desembarca. */
+const ARA = { cam: [3, 4, 5], pes: [7, 8, 9], camT: 94.2 / 5, pesT: 361.2 / 7 };
+function lagAuto(){ const D = DATA.ubp, oc = Math.max(0, st.ocup) / 100, cam = D.produtos[0].kgMes * oc, pes = D.produtos[1].kgMes * oc;
+  return { cam: cam > 0 ? Math.min(100, 100 * ARA.camT * 1000 / cam) : 0, pes: pes > 0 ? Math.min(100, 100 * ARA.pesT * 1000 / pes) : 0 }; }
+function lagPct(k){ const L = COM.anoUbp.lag; return L.auto !== false ? Math.round(lagAuto()[k] * 10) / 10 : L[k]; }
+function lagSet(k, v){ const L = COM.anoUbp.lag; if(L.auto !== false){ L.cam = lagPct('cam'); L.pes = lagPct('pes'); L.auto = false; } L[k] = v; }
+function lagVolta(){ COM.anoUbp.lag.auto = true; desenharTela(); }
+function notaLeiAraruama(){
+  return nota('lei', '🏞️', '<b>Laguna de Araruama — o defeso em vigor.</b> A lagoa tem regras próprias: as do defeso do camarão no mar não valem nas lagoas (Portaria SAP/MAPA nº 656/2022, art. 19). '
+    + '🐟 <b>Peixes:</b> proibido pescar de <b>1º de agosto a 31 de outubro</b> (Instrução Normativa Interministerial MPA/MMA nº 2, de 16/05/2013, art. 2º, I). '
+    + '🦐 <b>Camarão e outros crustáceos:</b> de <b>1º de abril a 30 de junho</b>, pela Portaria SAP/MAPA nº 1.217, de 19/08/2022 (publicada em 22/08/2022 e valendo desde 2023), que separou o defeso do camarão do defeso dos peixes e revogou a Portaria IBAMA nº 110/1997: '
+    + 'o camarão nasce no mar e entra na lagoa para crescer, e o defeso antigo, junto com o dos peixes, deixava pescar o camarão ainda pequeno. '
+    + 'O ano todo: proibidos o arrasto motorizado, a sonda e as redes puxadas por barco de mais de 7 m ou motor de mais de 15 HP (IN 2/2013, art. 2º, II a IV); de 1º de março a 30 de julho, sem redes de espera e de cerco entre o Canal do Boqueirão e a Praia do Sudoeste, em Cabo Frio (art. 3º); '
+    + 'e há tamanho mínimo — camarão-rosa 9 cm, carapeba 17 cm, tainha 35 cm, robalo-flecha 50 cm (art. 4º e Anexo II). '
+    + 'Pescar no defeso dá multa de R$ 700 a R$ 100.000, mais R$ 20 por kg (Decreto 6.514/2008, art. 35), e é crime (Lei 9.605/1998, art. 34). O pescador artesanal com registro (RGP) tem direito ao seguro-defeso, de um salário mínimo por mês (Lei 10.779/2003). '
+    + '<b>Atenção:</b> a lista de defesos do MPA (atualizada em 02/07/2026) ainda mostra «peixes e crustáceos, 1º de agosto a 31 de outubro» só pela IN 2/2013, enquanto as prefeituras da região aplicam a separação da Portaria 1.217/2022. Confiram o ano em curso com a FIPERJ ou com a Superintendência do MPA no RJ.'); }
 function defesoMix(){ let wc = 0, wl = 0; const no = [], fora = [], conf = [];
   COM.mix.itens.forEach(it => { const x = mixVal(it); if(!x) return; const w = Math.max(0, +it.w || 0);
     if(x.mp.grupo === 'cam'){ wc += w; const nome = x.mp.outro ? (it.nome || 'outro camarão') : x.mp.nome, d = DEFESO_ESP[x.mp.id];
@@ -4621,24 +4670,42 @@ function anoUBP(c){
   h += '<div class="ctl"><div class="rot">🐟 Algum peixe importante tem defeso? Quantos meses?</div>'
     + passo('anoPes', { nome: 'Meses de defeso de peixe', get: () => COM.anoUbp.pes.meses, set: v => { COM.anoUbp.pes.meses = Math.round(v); }, step: 1, min: 0, max: 12, dec: 0, un: 'meses', curto: true })
     + (n2 > 0 ? '<div style="margin-top:10px">' + botoes([0, 25, 50, 75], A.pes.pct, 'pes', 'pct', ' do peixe normal') + '</div><p class="dica">Nesses meses o camarão entra normalmente. A ferramenta considera que este defeso cai em meses diferentes do defeso do camarão.</p>' : '') + '</div>';
+  { const la = lagAuto(), LG = A.lag;
+    h += '<div class="ctl"><div class="rot">🏞️ Quanto vem da Laguna de Araruama?</div><div class="precos">'
+      + '<div class="item"><span>🦐 Do camarão que entra</span>' + passo('anoLagCam', { nome: 'Parte do camarão que vem da Laguna de Araruama', get: () => lagPct('cam'), set: v => { lagSet('cam', v); }, step: 5, min: 0, max: 100, dec: 1, un: '%', curto: true }) + '</div>'
+      + '<div class="item"><span>🐟 Do peixe que entra</span>' + passo('anoLagPes', { nome: 'Parte do peixe que vem da Laguna de Araruama', get: () => lagPct('pes'), set: v => { lagSet('pes', v); }, step: 5, min: 0, max: 100, dec: 1, un: '%', curto: true }) + '</div></div>'
+      + (LG.auto === false ? '<div class="botoes" style="margin-top:8px"><button type="button" class="op" onclick="lagVolta()">🔁 Voltar à estimativa pela estatística da lagoa</button></div>' : '')
+      + '<p class="dica">Na lagoa, o camarão para de <b>1º de abril a 30 de junho</b> e o peixe de <b>1º de agosto a 31 de outubro</b>. <b>Partida (teto):</b> tudo o que a lagoa desembarcou de janeiro a agosto de 2026 — '
+      + '94,2 t de camarão em 5 meses abertos (cerca de ' + fN(ARA.camT, 1) + ' t por mês) e 361,2 t de peixe e outros em 7 meses abertos (cerca de ' + fN(ARA.pesT, 1) + ' t por mês), pela Estatística Pesqueira da Lagoa de Araruama (UVA e Prolagos) — '
+      + 'comparado com o que a fábrica compra por mês: ' + pctTxt(la.cam) + ' do camarão e ' + pctTxt(la.pes) + ' do peixe. Se a fábrica comprar só uma parte do que a lagoa desembarca, diminuam.</p></div>'; }
   if(nN < 0) return h + nota('alerta', '📅', 'Os meses de defeso somam <b>' + (n1 + n2) + '</b>. Ajustem para caber em 12 meses.');
-  const MESES = ['Jan', 'Fev', 'Mar', 'Abr', 'Mai', 'Jun', 'Jul', 'Ago', 'Set', 'Out', 'Nov', 'Dez'], marca = new Array(12).fill('n');
-  for(let i = 0; i < n1; i++) marca[(1 + i) % 12] = 'd';         /* Rev. 45: o defeso do camarão começa em fevereiro */
-  for(let i = 0; i < n2; i++) marca[(1 + n1 + i) % 12] = 'f';
-  h += '<div class="calendario" aria-hidden="true">' + MESES.map((m, i) => '<span class="' + marca[i] + '">' + m + '</span>').join('') + '</div>'
-    + '<p class="dica" style="margin-top:0">🔴 defeso do camarão' + (n2 > 0 ? ' · 🟡 defeso de peixe (a posição no calendário é só um exemplo)' : '') + '</p>';
-  const normal = c.sobras, m1 = n1 > 0 ? mesUBP(pcCam, A.pesNoCam) : null, m2 = n2 > 0 ? mesUBP(100, A.pes.pct) : null;
-  const s1 = m1 ? m1.sobras : 0, s2 = m2 ? m2.sobras : 0, anoS = nN * normal + n1 * s1 + n2 * s2, d = destino(anoS, 'ubp', 12);
+  /* Rev. 52 — o ano mês a mês: o defeso do camarão no mar (a partir de fevereiro), o da lagoa (abril a junho, camarão; agosto a outubro, peixe) e o de peixe que vocês marcarem */
+  const MESES = ['Jan', 'Fev', 'Mar', 'Abr', 'Mai', 'Jun', 'Jul', 'Ago', 'Set', 'Out', 'Nov', 'Dez'], MESES_N = ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', 'agosto', 'setembro', 'outubro', 'novembro', 'dezembro'];
+  const Lc0 = lagPct('cam'), Lp = lagPct('pes'), Lc = Math.min(Lc0, Math.max(0, 100 - pcCam)), mar = new Array(12).fill(false), fpx = new Array(12).fill(false);
+  for(let i = 0; i < n1; i++) mar[(1 + i) % 12] = true;         /* Rev. 45: o defeso do camarão começa em fevereiro */
+  for(let i = 0; i < n2; i++) fpx[(1 + n1 + i) % 12] = true;
+  const lagC = m => Lc > 0 && ARA.cam.includes(m), lagP = m => Lp > 0 && ARA.pes.includes(m), r6 = v => Math.round(v * 1e6) / 1e6;
+  const fc = m => r6(pcCam + (mar[m] ? 0 : 100 - pcCam - Lc) + (lagC(m) ? 0 : Lc));
+  const fp = m => r6((mar[m] ? A.pesNoCam : fpx[m] ? A.pes.pct : 100) * (lagP(m) ? (100 - Lp) / 100 : 1));
+  const normal = c.sobras, memo = {}, mesDe = m => { const k = fc(m) + '|' + fp(m); if(!(k in memo)) memo[k] = fc(m) === 100 && fp(m) === 100 ? null : mesUBP(fc(m), fp(m)); return memo[k]; };
+  const marca = MESES.map((x, m) => mar[m] ? 'd' : lagC(m) ? 'l' : fpx[m] ? 'f' : lagP(m) ? 'p' : 'n');
+  h += '<div class="calendario" aria-hidden="true">' + MESES.map((x, i) => '<span class="' + marca[i] + '">' + x + '</span>').join('') + '</div>'
+    + '<p class="dica" style="margin-top:0">🔴 defeso do camarão no mar' + (Lc > 0 ? ' · 🟣 camarão parado na lagoa' : '') + (n2 > 0 ? ' · 🟡 defeso de peixe (a posição no calendário é só um exemplo)' : '') + (Lp > 0 ? ' · 🔵 peixe parado na lagoa' : '') + '</p>'
+    + (Lc0 > Lc + 0.05 ? '<p class="dica">A parte da lagoa no camarão ficou em ' + pctTxt(Lc) + ': o resto do camarão que entra no defeso do mar já é de cativeiro.</p>' : '');
+  const G = [], porK = {};
+  for(let m = 0; m < 12; m++){ const k = fc(m) + '|' + fp(m); if(!(k in porK)){ porK[k] = G.length; G.push({ meses: [], fc: fc(m), fp: fp(m), r: mesDe(m), mar: mar[m], lagC: lagC(m), fpx: fpx[m], lagP: lagP(m) }); } G[porK[k]].meses.push(m); }
+  const sobM = g => g.r ? g.r.sobras : normal, anoS = G.reduce((a, g) => a + sobM(g) * g.meses.length, 0), d = destino(anoS, 'ubp', 12);
+  const nomeMeses = g => lista(g.meses.map(m => MESES_N[m])), porque = g => [g.mar ? 'defeso do camarão no mar' : '', g.lagC ? 'camarão parado na lagoa' : '', g.fpx ? 'defeso de peixe' : '', g.lagP ? 'peixe parado na lagoa' : ''].filter(Boolean).join(' + ');
   h += '<div class="ano">';
-  h += '<div class="mes"><span class="ic" aria-hidden="true">🟢</span><span class="r">Mês normal (' + pOc(st.ocup) + ')</span><b class="' + corSaldo(normal) + '">' + R0(normal) + '</b><span class="r">× ' + nN + ' meses = ' + R0(nN * normal) + '</span></div>';
-  if(m1) h += '<div class="mes"><span class="ic" aria-hidden="true">' + (s1 >= 0 ? '🟡' : '🔴') + '</span><span class="r">Mês de defeso do camarão — 🦐 ' + KG(m1.kgs.camarao) + ' e 🐟 ' + KG(m1.kgs.pescado) + '</span><b class="' + corSaldo(s1) + '">' + R0(s1) + '</b><span class="r">× ' + n1 + ' meses = ' + R0(n1 * s1) + '</span></div>';
-  if(m2) h += '<div class="mes"><span class="ic" aria-hidden="true">' + (s2 >= 0 ? '🟡' : '🔴') + '</span><span class="r">Mês de defeso de peixe — 🦐 ' + KG(m2.kgs.camarao) + ' e 🐟 ' + KG(m2.kgs.pescado) + '</span><b class="' + corSaldo(s2) + '">' + R0(s2) + '</b><span class="r">× ' + n2 + ' meses = ' + R0(n2 * s2) + '</span></div>';
+  G.forEach(g => { const v = sobM(g), n = g.meses.length;
+    h += '<div class="mes"><span class="ic" aria-hidden="true">' + (!g.r ? '🟢' : v >= 0 ? '🟡' : '🔴') + '</span><span class="r">' + (g.r ? (n === 1 ? 'Mês' : 'Meses') + ' de ' + porque(g) + ' (' + nomeMeses(g) + ') — 🦐 ' + KG(g.r.kgs.camarao) + ' e 🐟 ' + KG(g.r.kgs.pescado) : 'Mês normal (' + pOc(st.ocup) + ') — ' + nomeMeses(g)) + '</span>'
+      + '<b class="' + corSaldo(v) + '">' + R0(v) + '</b><span class="r">× ' + n + (n === 1 ? ' mês' : ' meses') + ' = ' + R0(n * v) + '</span></div>'; });
   h += '<div class="mes"><span class="ic" aria-hidden="true">📅</span><span class="r">Sobras do ano inteiro</span><b class="' + corSaldo(anoS) + '">' + R0(anoS) + '</b><span class="r">' + (d.nc > 0 ? 'para dividir entre os cooperados, depois dos fundos: ' : 'depois dos fundos obrigatórios: ') + R0(d.liq) + '</span></div>';
   h += '</div>';
-  const falta = Math.max(0, -s1) * n1 + Math.max(0, -s2) * n2;
-  if(falta > 0 && nN > 0 && normal > 0)
-    h += nota('atencao', '💡', 'Nos meses de defeso os gastos fixos continuam e falta dinheiro. Para atravessar esse período sem dívida, é preciso guardar <b>' + R0(falta / nN) + '</b> em cada mês normal.');
-  if(m1 && s1 >= 0) h += nota('bom', '✅', 'Com o peixe segurando a fábrica, o mês de defeso do camarão ainda fecha no azul. Cada kg a mais de peixe nesses meses ajuda a pagar os gastos fixos.');
+  const nNorm = G.filter(g => !g.r).reduce((a, g) => a + g.meses.length, 0), falta = G.reduce((a, g) => a + Math.max(0, -sobM(g)) * g.meses.length, 0);
+  if(falta > 0 && nNorm > 0 && normal > 0)
+    h += nota('atencao', '💡', 'Nos meses de defeso os gastos fixos continuam e falta dinheiro. Para atravessar esse período sem dívida, é preciso guardar <b>' + R0(falta / nNorm) + '</b> em cada mês normal.');
+  if(G.some(g => g.r && g.mar && sobM(g) >= 0)) h += nota('bom', '✅', 'Com o peixe segurando a fábrica, o mês de defeso do camarão ainda fecha no azul. Cada kg a mais de peixe nesses meses ajuda a pagar os gastos fixos.');
   if(anoS < 0) h += nota('alerta', '🔴', 'Mesmo somando os meses normais, o ano fecha no vermelho. Vejam «O que podemos fazer para melhorar o resultado».');
   return h; }
 
@@ -4909,7 +4976,7 @@ const PERG_GB = [
   { n:'gb3', q:'Dá para separar a venda no atacado e no varejo?', r:'Sim. No passo «Para quem vamos vender?» da aba Beneficiamento vocês escolhem quanto vai para o varejo e quanto o varejo paga a mais. Os preços do estudo são de atacado.', ir:['ubp', null, 'Ver atacado e varejo'] },
   { n:'gb4', q:'Sem placa, com placa, bandeira amarela; tem bateria para quando faltar energia da Enel? E o gerador: compensa? Funciona a partir das 18h?', r:'A energia agora tem placa solar sim ou não, e bandeira verde, amarela ou vermelha. A seção «Gerador: quando compensa?» compara o kWh do gerador com o da Enel, só no horário de ponta e 24 horas por dia. O horário de ponta está na conta de luz. O estudo não fala em bateria: placa ligada à rede, sem bateria, desliga quando falta luz.', ir:['ubp', 'ger', 'Ver o gerador'] },
   { n:'gb5', q:'A produção de gelo já está incluída? É sempre igual?', r:'Está. O estudo prevê venda de gelo e frete, e a energia para fazer o gelo está na conta de luz. Na ferramenta o gelo acompanha a produção da fábrica; quem acha que a fábrica de gelo trabalha sempre no mesmo ritmo escolhe «igual o mês todo».', ir:['ubp', null, 'Ver a escolha do gelo'] },
-  { n:'gb6', q:'Consta taxa de lixo, taxa de bombeiros, tratamento de zoonoses e combustível dos veículos e do gerador?', r:'Não constam do estudo. Agora aparecem em «Gastos que o estudo não traz», com valor zero: toquem em ✏️ Trocar e digitem o valor que vocês pagam ou o orçamento.', ir:['ubp', 'gas-ubp', 'Ver os gastos da UBP-M'] },
+  { n:'gb6', q:'Consta taxa de lixo, taxa de bombeiros, tratamento de zoonoses e combustível dos veículos e do gerador?', r:'Não constam do estudo. Agora aparecem em «Gastos que o estudo não traz», com uma estimativa da ferramenta (a conta está embaixo de cada nome): toquem em ✏️ Trocar e digitem o valor que vocês pagam ou o orçamento.', ir:['ubp', 'gas-ubp', 'Ver os gastos da UBP-M'] },
   { n:'gb7', q:'Qual a porcentagem de ato cooperado e de ato não cooperado?', r:'O estudo não diz. A ferramenta começa com 100% de compras de cooperados e deixa escolher outra porcentagem. O resultado das compras de quem não é cooperado não vai para a divisão das sobras: paga imposto e vai para o FATES (Lei 5.764/71, arts. 87 e 111).', ir:['ubp', 'din-ubp', 'Ver para onde vai o dinheiro'] },
   { n:'gb8', q:'O defeso é por espécie? A fábrica continua com outras espécies?', r:'Sim. A seção do ano abre com a fábrica inteira a 20% nos 3 meses de defeso do camarão (fevereiro a abril), como o grupo descreveu no encontro de novembro. O botão «Cada espécie com o seu defeso» separa o camarão e o peixe, cada um com quanto ainda entra na fábrica: no defeso do camarão a fábrica continua com o peixe.', ir:['ubp', 'ano-ubp', 'Ver o ano com o defeso'] } ];
 
@@ -4960,7 +5027,7 @@ function whatsComunidade(){
     + '\nQuilos vendáveis: ' + pescKgApp(R.vendavel) + '\nPreço mínimo: ' + fB2(R.minimo) + '/kg' + '\nPreço sugerido: ' + fB2(R.sugerido) + '/kg'
     + (R.benefKg > 0 ? '\n\n*Se for beneficiado* (+' + fB2(R.benefKg) + '/kg de mão de obra, energia, água, ingredientes, higienização e embalagem)'
         + '\nPreço mínimo integrado: ' + fB2(R.minimoInt) + '/kg' + '\nPreço sugerido integrado: ' + fB2(R.sugeridoInt) + '/kg' : '')
-    + '\n\nCalculado com as contas do app Preço Justo — Pescador (Pescarte).' + '\nConferido na ferramenta da comunidade — Rev. 51.';
+    + '\n\nCalculado com as contas do app Preço Justo — Pescador (Pescarte).' + '\nConferido na ferramenta da comunidade — Rev. 52.';
   COM.msgPesc = ''; window.open('https://wa.me/?text=' + encodeURIComponent(msg), '_blank', 'noopener'); }
 
 function resultadoPescador(){
@@ -5048,13 +5115,16 @@ function anoPescador(R){
   let h = '<div class="precos">'
     + '<div class="item"><span>🗓️ Saídas por mês</span>' + passo('saidas', { nome:'Saídas por mês', get:() => st.pesc.saidasMes, set:v => { st.pesc.saidasMes = Math.round(v); }, step:1, min:0, max:60, dec:0, un:'saídas', curto:true }) + '</div>'
     + '<div class="item"><span>🚫 Meses de ' + T('defeso', 'defeso') + ' no ano</span>' + passo('pDefeso', { nome:'Meses de defeso no ano', get:() => COM.pescDefeso, set:v => { COM.pescDefeso = Math.round(v); }, step:1, min:0, max:12, dec:0, un:'meses', curto:true }) + '</div></div>';
-  if(!(R.preco > 0)){ return h + nota('atencao', '🏷️', 'Digite o preço oferecido (lá em cima) para ver a sobra do mês e do ano.'); }
+  h += '<div class="botoes" style="margin-top:8px"><button type="button" class="op" aria-pressed="' + (COM.pescDefeso === 3) + '" onclick="COM.pescDefeso=3;desenharTela()"><span class="e" aria-hidden="true">🏞️</span>Pesco na Laguna de Araruama: 3 meses</button></div>'
+    + '<p class="dica">Na lagoa, o peixe para de 1º de agosto a 31 de outubro e o camarão de 1º de abril a 30 de junho: são 3 meses para quem pesca só um dos dois. Quem pesca peixe e camarão pode trocar de pescaria nesses meses. Vejam a regra completa logo abaixo.</p>';
+  if(!(R.preco > 0)){ return h + notaLeiAraruama() + nota('atencao', '🏷️', 'Digite o preço oferecido (lá em cima) para ver a sobra do mês e do ano.'); }
   h += '<div class="ano">';
   h += '<div class="mes"><span class="ic" aria-hidden="true">🎣</span><span class="r">Sobra de uma saída</span><b class="' + corSaldo(R.sobra) + '">' + R2(R.sobra) + '</b></div>';
   h += '<div class="mes"><span class="ic" aria-hidden="true">🗓️</span><span class="r">Sobra do mês (' + P.saidasMes + ' saídas)</span><b class="' + corSaldo(R.mes) + '">' + R0(R.mes) + '</b></div>';
   h += '<div class="mes"><span class="ic" aria-hidden="true">📅</span><span class="r">Sobra do ano (' + mesesPesca + ' meses pescando)</span><b class="' + corSaldo(R.mes) + '">' + R0(R.mes * mesesPesca) + '</b><span class="r">média de ' + R0(R.mes * mesesPesca / 12) + ' por mês no ano</span></div>';
   h += '</div>';
   h += nota('', '🛟', 'No defeso, o pescador artesanal com direito recebe o seguro-defeso, de um salário mínimo por mês (Lei 10.779/2003). Ele não entra nesta conta, que é só da pescaria.');
+  h += notaLeiAraruama();
   return h; }
 
 function benefPescador(R){
@@ -5239,7 +5309,7 @@ function atividadesHTML(){
     ['⚖️', 'Pesar o rendimento', ['Na fábrica ou em casa, pesem 5 kg de camarão ou de peixe antes de limpar.', 'Limpem do jeito que vocês vendem (corpinho, limpo, filé, posta) e pesem de novo o que ficou pronto.', 'Dividam o peso pronto pelo peso que entrou: esse é o rendimento. Na aba Beneficiamento, digitem o número em «Nosso valor» e vejam o preço mínimo mudar.']],
     ['🧾', 'Cooperado ou não cooperado?', ['Na aba Beneficiamento, escolham 100%, 75% e 50% de compras de cooperados.', 'Em «Para onde vai o dinheiro do mês», vejam quanto vai para a divisão e quanto vai para o FATES e o imposto.', 'Conversem: o que a cooperativa ganha trazendo os pescadores de fora para dentro?']],
     ['🐚', 'O ano da colheita', ['Na aba Criação de mariscos, abram «Quando entra o dinheiro?».', 'Contem os meses no vermelho e vejam quanto é preciso guardar dos meses de colheita.', 'Testem a vieira mais barata. Quantos meses ficam no vermelho?']],
-    ['♻️', 'O resíduo que vira farinha', ['A aba Fábrica de farinha abre na Rev. 10-B. Quanto sobra de caixa num mês comum? E num mês de defeso do camarão?', 'Toquem em «Estudo (caso-base)» no passo 1. Por que a conta deixa de fechar sem a taxa de destinação? Quem pagaria essa taxa? Conversem.', 'Voltem para a Rev. 10-B e toquem em «Só peixe» no passo 3. Por que a conta deixa de fechar sem o camarão?']],
+    ['♻️', 'O resíduo que vira farinha', ['A aba Fábrica de farinha abre na Rev. 10-B. Quanto sobra de caixa num mês comum? E num mês de defeso do camarão?', 'Em «Suas escolhas», coloquem a taxa de destinação em zero. Por que a conta deixa de fechar sem ela? Quem pagaria essa taxa? Conversem.', 'Voltem a taxa para R$ 2.150 e toquem em «Só peixe» no passo 3. Por que a conta deixa de fechar sem o camarão?']],
     ['🐚', 'A semente e a criação de mariscos', ['Na aba Sementes de moluscos, no passo 3, coloquem o milheiro de vieira a R$ 140,00. Quanto sobra ou falta no mês?', 'Agora toquem em «Conta corrigida», no passo 2. O resultado muda quanto?', 'Se a semente ficar mais cara, a UPS ganha e a criação de mariscos paga mais. Quem decide o preço? Conversem.']],
     ['🐠', 'O alevino e a criação fecham juntos?', ['Na aba Produção de alevinos, no passo 2, coloquem o milheiro a R$ 240,00. Quanto sobra ou falta no mês?', 'Na aba Criação de tilápia, em «Os gastos do mês», troquem o gasto com alevinos pelo valor com o milheiro a R$ 300,00 (25% a mais). Quanto as sobras da criação caem?', 'Qual preço deixa as duas unidades no azul? Conversem: quem decide esse preço?']],
     ['🦪', 'A criação e a unidade de mariscos fecham juntas?', ['Na aba Criação de mariscos, anotem as sobras do ano.', 'Na aba Beneficiamento de mariscos, no passo 4, aumentem em R$ 2,00 o preço pago às UPMs. Quanto as sobras da unidade caem?', 'Qual preço deixa as duas no azul? Conversem: quem decide esse preço?']],
@@ -5473,7 +5543,7 @@ function anoUBPmodo(c){ const m = COM.anoUbpModo;
         '<button type="button" class="op" aria-pressed="' + (m === k) + '" onclick="COM.anoUbpModo=\'' + k + '\';desenharTela()"><span class="e" aria-hidden="true">' + ic + '</span>' + t + '</button>').join('')
     + '</div><p class="dica">' + (m === 'fabrica' ? 'É como o Grupo Beneficiamento descreveu no encontro de novembro de 2026: no defeso do camarão (fevereiro a abril), a fábrica trabalha em média a 20% da capacidade.'
       : 'O camarão para, o peixe continua: vocês dizem quanto de cada um entra na fábrica nos meses de defeso.') + '</p></div>'
-    + (m === 'fabrica' ? anoHTML(c) : anoUBP(c)) + notaLeiDefesoCam(); }
+    + (m === 'fabrica' ? anoHTML(c) + '<p class="dica">Para pôr na conta a parte do camarão e do peixe que vem da Laguna de Araruama, que tem defeso próprio, escolham «Cada espécie com o seu defeso».</p>' : anoUBP(c)) + notaLeiDefesoCam() + notaLeiAraruama(); }
 /* Rev. 45 — a regra do defeso dos camarões no mar do RJ, com a declaração de estoque e as multas */
 function notaLeiDefesoCam(){
   return nota('lei', '⚖️', '<b>A regra do defeso dos camarões no mar do RJ</b> (camarão-rosa, sete-barbas, branco, santana e barba-ruça): é proibido pescar de <b>28 de janeiro a 30 de abril</b>, e o que foi pescado antes pode ser desembarcado até 30 de janeiro '
@@ -5726,10 +5796,10 @@ const TUT = {
     { alvo: '.balancas', t: 'As duas balanças', x: 'Uma para o camarão e outra para o peixe. Cada uma compara o gasto de 1 kg que entra na fábrica com a venda dos produtos feitos com esse kg.' },
     { alvo: '.cartoes', t: 'Os cartões e a conferência da soma', x: 'Quanto entra, quanto sai de produto, quantos produtos estão acima do preço mínimo, as sobras do mês e quanto precisa entrar para não ter prejuízo. Embaixo, a ferramenta confere a soma: camarão, peixe, gelo e frete.' },
     { sec: 'din-ubp', t: 'Para onde vai o dinheiro do mês', x: 'A barra de cada R$ 100, a conta do mês, os fundos obrigatórios e a OCB explicada, com a tabela.' },
-    { sec: 'gas-ubp', t: 'Os gastos, um por um', x: 'No fim da lista estão os gastos que o estudo não traz: taxa de lixo, taxa de incêndio, controle de pragas, combustível dos veículos e coleta dos resíduos em veículo separado. Começam em zero: toquem em Trocar.' },
+    { sec: 'gas-ubp', t: 'Os gastos, um por um', x: 'No fim da lista estão os gastos que o estudo não traz: taxa de lixo, taxa de incêndio, controle de pragas, combustível dos veículos e coleta dos resíduos em veículo separado. Começam com uma estimativa da ferramenta, com a conta embaixo do nome: toquem em Trocar para pôr o valor de vocês.' },
     { sec: 'ano-ubp', t: 'O ano inteiro, com o defeso', x: 'A tela abre como o grupo descreveu: no defeso do camarão — no mar do RJ, de 28 de janeiro a 30 de abril —, a fábrica a 20% da capacidade. Quem quiser, muda para o defeso de cada espécie.' },
     { sec: 'ger', t: 'Gerador e energia entre as unidades', x: 'O gerador só compensa quando o kWh da Enel custa mais que o kWh do gerador. No fim da seção está a regra para mandar a sobra de energia solar de uma unidade para outra.' },
-    { sec: 'div', t: 'Como as sobras são divididas', x: 'As porcentagens de cada grupo aparecem ao tocar em «Mudar as porcentagens». Os dois lotes seguem a sobra de cada linha do mix: mudou o mix, muda a divisão. Há também as alternativas «mesmo padrão do pescador» e «sobre o total», e o caixa da cooperativa.' },
+    { sec: 'div', t: 'Como as sobras são divididas', x: 'As porcentagens de cada grupo aparecem ao escolher «Sobre o total das sobras» e tocar em «Mudar as porcentagens». Os dois lotes seguem a sobra de cada linha do mix: mudou o mix, muda a divisão. Há também as alternativas «mesmo padrão do pescador» e «sobre o total», e o caixa da cooperativa.' },
     { alvo: '.guia', t: 'Para levar para a comunidade', x: 'O botão Cartilha desta aba abre o material para imprimir, com os números da tela, exercícios e as respostas.' } ],
   upm: [
     { alvo: '.cab', t: 'Para que serve esta aba', x: 'Aqui vocês descobrem quanto custa produzir 1 dúzia de vieiras, 1 dúzia de ostras e 1 kg de mexilhão, e se o preço de venda paga esse custo.' },
@@ -5870,7 +5940,7 @@ if(HAS_DOM) document.addEventListener('keydown', e => { if(!COM.tut) return; if(
    a tela nunca mostram valores diferentes.
    ================================================================ */
 COM.cart = null;
-const CART_REV = 'Rev. 51';
+const CART_REV = 'Rev. 52';
 /* PDFs prontos, com os valores do estudo, publicados na pasta cartilhas/ do site (só aparecem quando a ferramenta é aberta pela internet) */
 const CART_ARQ = { upa: 'Cartilha_aba_Criacao_de_tilapia', ubp: 'Cartilha_aba_Beneficiamento', upm: 'Cartilha_aba_Criacao_de_mariscos', pescador: 'Cartilha_aba_Minha_pescaria', barco: 'Cartilha_aba_Barco_de_pesca' }, CART_PDF_DATA = '11/11/2026';
 const cartNoSite = () => HAS_DOM && /^https?:$/.test(location.protocol);
@@ -6028,13 +6098,13 @@ function cartUBP(){
     + cCaixa('🎣 Para onde vai o maior gasto', '<p>A compra do peixe e do camarão dos pescadores soma <b>' + R0(partesDinheiro(c).v0) + ' por mês</b>. É dinheiro que fica na comunidade pesqueira.</p>', 'cinza')
     + cCaixa('', '<p>🎯 <b>Meta de sobras</b>: começa na sobra do estudo com 100% da capacidade, <b>' + R0(META0.ubp) + ' por mês</b>. Na tela, o sinal fica 🟢 verde, 🟡 amarelo ou 🔴 vermelho conforme a meta — veja «As cores da tela», na última página.</p>', 'cinza')
     + cVez(['Paguei R$ 8,00 pelo kg ao pescador, R$ 0,50 de embalagem e R$ 3,50 é a parte dos gastos do mês. Custo de 1 kg que entra: R$ ' + cBr, 'A venda dos produtos desse kg dá R$ 15,00, com R$ 2,40 de impostos. Sobra ou falta? ' + cBr + ' Quanto? R$ ' + cBr]));
-  const en = [[true, 'vermelha'], [false, 'verde'], [false, 'amarela'], [false, 'vermelha']].map(([p, b]) => [(p ? '☀️ Com placa solar' : '🔌 Sem placa solar') + ' — bandeira ' + b, R0(energiaCen('ubp', p, b).v)]);
+  const en = [['min', 'vermelha'], [true, 'vermelha'], [false, 'verde'], [false, 'amarela'], [false, 'vermelha']].map(([p, b]) => [(p === 'min' ? '☀️ Placa cobrindo o consumo (taxa mínima)' : (p ? '🌤️ Placa do estudo' : '🔌 Sem placa solar') + ' — bandeira ' + b), R0(energiaCen('ubp', p, b).v)]);
   pg.push(cCab(3, '🏬', 'Atacado e varejo, energia e outros gastos', 'Lição 3 · pedidos do Grupo Beneficiamento')
     + cIdeia('Os preços do estudo são de <b>atacado</b>: venda em quantidade. No <b>varejo</b>, o kg sai mais caro — mas há gastos que o estudo não traz.')
     + cCaixa('🏬 Atacado ou varejo', '<p>Exemplo: o kg no atacado a R$ 20,00. Se o varejo paga 25% a mais, o kg sai a R$ 25,00. Vendendo 10% no varejo, o preço médio fica R$ 20,50. Os 25% são só um exemplo: perguntem no mercado.</p>')
-    + cCaixa('⚡ A conta de luz das máquinas', cTab(['Situação', 'Energia por mês'], en, COM.energia.ubp.placa ? 0 : null) + '<p>O gerador a diesel só compensa nas horas em que o kWh da Enel custa mais que o kWh do gerador. Placa solar ligada à rede, sem bateria, desliga quando falta luz.</p>'
+    + cCaixa('⚡ A conta de luz das máquinas', cTab(['Situação', 'Energia por mês'], en, COM.energia.ubp.placa === 'min' ? 0 : COM.energia.ubp.placa ? 1 : null) + '<p>O gerador a diesel só compensa nas horas em que o kWh da Enel custa mais que o kWh do gerador. Placa solar ligada à rede, sem bateria, desliga quando falta luz.</p>'
       + '<p>🔗 Mandar a sobra de energia solar de uma unidade para outra é permitido (Lei 14.300/2022): com o mesmo CNPJ, pelo autoconsumo remoto; com CNPJs diferentes, pela geração compartilhada. Todas precisam ser da mesma distribuidora.</p>')
-    + cCaixa('➕ Gastos que o estudo não traz (começam em zero)', '<p>🗑️ taxa de lixo · 🚒 taxa de incêndio · 🐀 controle de pragas («zoonoses») · ⛽ combustível dos veículos e do gerador · 🚛 coleta dos resíduos em veículo separado. '
+    + cCaixa('➕ Gastos que o estudo não traz (começam com uma estimativa)', '<p>🗑️ taxa de lixo · 🚒 taxa de incêndio · 🐀 controle de pragas («zoonoses») · ⛽ combustível dos veículos e do gerador · 🚛 coleta dos resíduos em veículo separado. '
       + '<b>Resíduo e gelo não andam no mesmo caminhão</b>, para não contaminar o produto. Anotem quanto a cooperativa paga por mês em cada um e digitem em «Os gastos do mês».</p>', 'cinza')
     + cVez(['O kg no atacado custa R$ 16,00. No varejo, 25% a mais: R$ ' + cBr, 'O gerador gasta 0,30 litro de diesel por kWh, a R$ 6,00 o litro. Cada kWh do gerador custa R$ ' + cBr + ' Se a Enel cobra R$ 0,60 por kWh, o gerador compensa? ' + cBr]));
   const normal = c.sobras, fraco = simular(() => { st.ocup = COM.ano.ubp.oc; }).c.sobras, nN = 12 - A.meses, anoS = nN * normal + A.meses * fraco, dA = destino(anoS, 'ubp', 12);
@@ -6242,7 +6312,7 @@ function UPP0(){ const O = DATA_ORIG.upp.produtos;
            pv: 0, mp: { peixe: 100, camarao: 100 }, emb: { prod: 100, cx: 100 } }; }
 COM.upp = UPP0();
 COM.ocup.upp = 100;
-COM.energia.upp = { placa: true, band: 'vermelha' };
+COM.energia.upp = { placa: 'min', band: 'vermelha' };
 COM.meta.upp = null;
 COM.perdas.upp = PERDAS0();
 COM_ISOLA.push('upp');
@@ -6750,7 +6820,7 @@ function controleMixUBM(n){ const U = COM.ubm, D = DATA.ubm, P0 = ubmPartes0(), 
     + 'a quantidade de cada produto, as vendas, os ingredientes, a embalagem e as sobras. Pacote e conserva gastam mais marisco por unidade e pedem potes, ingredientes e embalagem; o preço de cada um está no passo 2.</p></div>'; }
 COM.ubm = UBM0();
 COM.ocup.ubm = 100;
-COM.energia.ubm = { placa: true, band: 'vermelha' };
+COM.energia.ubm = { placa: 'min', band: 'vermelha' };
 COM.meta.ubm = null;
 COM.perdas.ubm = PERDAS0();
 COM_ISOLA.push('ubm');
@@ -7294,7 +7364,7 @@ function upaCarregar(k){
   st.ocbBase.upa = M.ocbBase;
   COM.mixTam = mixUnico(PESO_BASE); TAMANHOS.forEach(w => { COM.precoTam[String(w)] = M.produtos[0].precoDRE; COM.maxTam[String(w)] = 100; }); COM.alev = { tanque: ALEV_TANQUE, vivos: VIVOS_TANQUE }; COM.perdas.upa = PERDAS0();
   COM.alevPeixe = O.produtos[0].variaveis[1][1] * PESO_BASE; COM.precoRacao = O.produtos[0].variaveis[0][1] / CA_BASE;
-  COM.energia.upa = { placa: true, band: 'vermelha' }; COM.ocup.upa = 100; COM.meta.upa = null;
+  COM.energia.upa = { placa: 'min', band: 'vermelha' }; COM.ocup.upa = 100; COM.meta.upa = null;
   Object.keys(COM.editados).forEach(c => { if(c.split('|')[1] === 'upa') delete COM.editados[c]; });
   COM.upaTq = { mod: 0 }; aplicarPeso(); recalcEstrutura();
   META0.upa = isolar(() => { st.un = 'upa'; st.ocup = 100; return calc().sobras; }); upaRotulos(); }
@@ -7344,7 +7414,7 @@ const MIL = (v, d) => (v == null || isNaN(v)) ? '—' : fN(v, d || 0) + (Math.ab
 function UPALE0(){ return { preco: DATA_ORIG.upale.produtos[0].precoDRE, racao: 100, frete: true }; }
 COM.upale = UPALE0();
 COM.ocup.upale = 100;
-COM.energia.upale = { placa: false, band: 'verde' };
+COM.energia.upale = { placa: 'min', band: 'verde' };
 COM.meta.upale = null;
 COM.perdas.upale = PERDAS0();
 COM_ISOLA.push('upale');
@@ -7414,11 +7484,13 @@ function escolhasUPALE(){
 
   h += controlePerdas(un, 5);
 
-  h += '<div class="ctl"><div class="rot"><span class="n">6</span>⚡ Qual é a bandeira da conta de luz?</div><div class="botoes">'
-    + BANDEIRAS.map(([b, ic]) => '<button type="button" class="op" aria-pressed="' + (!digitado && e.band === b) + '" onclick="escolherEnergia(\'band\',\'' + b + '\')"><span class="e" aria-hidden="true">' + ic + '</span>Bandeira ' + b
+  h += '<div class="ctl"><div class="rot"><span class="n">6</span>⚡ De onde vem a energia?</div><div class="botoes">'
+    + '<button type="button" class="op" aria-pressed="' + (!digitado && e.placa === 'min') + '" onclick="escolherEnergia(\'placa\',\'min\')"><span class="e" aria-hidden="true">☀️</span>Placa cobrindo o consumo <small style="font-weight:400">· ' + R0(ENERGIA_MIN) + ' por mês (taxa mínima)</small></button></div>'
+    + '<div class="botoes" style="margin-top:8px">'
+    + BANDEIRAS.map(([b, ic]) => '<button type="button" class="op" aria-pressed="' + (!digitado && !e.placa && e.band === b) + '" onclick="COM.energia.upale.placa=false;escolherEnergia(\'band\',\'' + b + '\')"><span class="e" aria-hidden="true">' + ic + '</span>Sem placa, bandeira ' + b
         + ' <small style="font-weight:400">· ' + R0(energiaCen(un, false, b).v) + ' por mês</small></button>').join('')
     + '</div><p class="dica">As bombas, os sopradores de ar e os filtros dos sistemas de recirculação ficam ligados dia e noite: cerca de ' + fN(E.kwh) + ' kWh por mês. A ' + T('bandeira', 'bandeira da conta de luz') + ' muda o valor. '
-    + 'O estudo <b>não comprou a placa solar</b>: o kit está na lista do investimento com quantidade zero (custaria ' + R0(E.kitSolar) + '). Há um gerador a diesel de 50 kVA para as faltas de luz; o diesel das emergências não está nos gastos do mês.'
+    + 'O estudo <b>não comprou a placa solar</b>: o kit está na lista do investimento com quantidade zero (custaria ' + R0(E.kitSolar) + '). ' + (e.placa === 'min' ? ENERGIA_MIN_TXT : '') + 'Há um gerador a diesel de 50 kVA para as faltas de luz; o diesel das emergências não está nos gastos do mês.'
     + (digitado ? ' <b>Agora está valendo o valor de energia que vocês digitaram.</b>' : '') + '</p></div>';
   return h; }
 
@@ -7601,7 +7673,7 @@ function alavancasUPALE(c){
   L.push({ ic: '🔧', t: 'Gastar 10% menos com manutenção', p: 'Manutenção preventiva das bombas, dos sopradores, dos filtros e do caminhão evita conserto caro e lote perdido.', f: () => { st.oper[un].forEach(i => { if(i.id === 'manutEquip' || i.id === 'frotaUpale' || i.id === 'manutPred') i.valor *= 0.9; }); } });
   if(D.acess.receita > 0) L.push({ ic: '🚚', t: 'Cobrar o frete dos compradores', p: 'O estudo conta com ' + R2(upaleFrete()) + ' por milheiro, pagos por quem compra. Sem essa cobrança, a unidade paga sozinha o caminhão.', f: () => { COM.upale.frete = false; aplicarUPALE(); }, perda: true, perdaTxt: 'Se o comprador não pagar' });
   L.push({ ic: '👷', t: 'Motorista e ajudante na folha', p: 'A planilha não põe o salário deles nos gastos da unidade. Se forem contratados, entram ' + R2(M.salarios) + ' de salários, mais os encargos.', f: () => { st.folha.upale.folhaNC += M.salarios; }, perda: true, perdaTxt: 'Se forem contratados' });
-  if(st.operCen[un] !== -1 && COM.energia.upale.band !== 'vermelha') L.push({ ic: '⚡', t: 'Conta de luz na bandeira vermelha', p: 'Nos meses de bandeira vermelha, a energia dos sistemas de recirculação fica mais cara.', f: () => { st.oper[un].find(i => i.energia).valor = energiaCen(un, false, 'vermelha').v; }, perda: true, perdaTxt: 'Na bandeira vermelha' });
+  if(st.operCen[un] !== -1 && !COM.energia.upale.placa && COM.energia.upale.band !== 'vermelha') L.push({ ic: '⚡', t: 'Conta de luz na bandeira vermelha', p: 'Nos meses de bandeira vermelha, a energia dos sistemas de recirculação fica mais cara.', f: () => { st.oper[un].find(i => i.energia).valor = energiaCen(un, false, 'vermelha').v; }, perda: true, perdaTxt: 'Na bandeira vermelha' });
   return L.map(a => { const r = simular(a.f), dl = (r.c.liq - c.liq) / nF;
       return Object.assign(a, { d: r.c.sobras - c.sobras, extra: 'Para cada família: ' + (dl >= 0 ? '+ ' : '') + R0(dl) + ' por mês, depois dos fundos' }); })
     .sort((a, b) => Math.abs(b.d) - Math.abs(a.d)); }
@@ -7743,7 +7815,7 @@ MUNIS.ups = ['Armação dos Búzios'];
 function UPS0(){ return { frete: true, mex: 'planilha', icms: 'planilha', ins: 0 }; }
 COM.ups = UPS0();
 COM.ocup.ups = 100;
-COM.energia.ups = { placa: true, band: 'verde' };
+COM.energia.ups = { placa: 'min', band: 'verde' };
 COM.meta.ups = null;
 COM.perdas.ups = PERDAS0();
 COM_ISOLA.push('ups');
@@ -7828,7 +7900,7 @@ function escolhasUPS(){
   h += controlePerdas(un, 6);
 
   h += '<div class="ctl"><div class="rot"><span class="n">7</span>⚡ De onde vem a energia do laboratório?</div><div class="botoes">'
-    + '<button type="button" class="op" aria-pressed="' + (!digitado && e.placa) + '" onclick="escolherEnergia(\'placa\',true)"><span class="e" aria-hidden="true">☀️</span>Com a placa solar <small style="font-weight:400">· ' + R0(energiaCen(un, true, e.band).v) + ' por mês (estudo)</small></button>'
+    + '<button type="button" class="op" aria-pressed="' + (!digitado && e.placa) + '" onclick="escolherEnergia(\'placa\',\'min\')"><span class="e" aria-hidden="true">☀️</span>Placa cobrindo o consumo <small style="font-weight:400">· ' + R0(ENERGIA_MIN) + ' por mês (taxa mínima, como no estudo)</small></button>'
     + BANDEIRAS.map(([b, ic]) => '<button type="button" class="op" aria-pressed="' + (!digitado && !e.placa && e.band === b) + '" onclick="COM.energia.ups.placa=false;escolherEnergia(\'band\',\'' + b + '\')"><span class="e" aria-hidden="true">' + ic + '</span>Sem placa — bandeira ' + b
         + ' <small style="font-weight:400">· ' + R0(energiaCen(un, false, b).v) + ' por mês</small></button>').join('')
     + '</div><p class="dica">As bombas, a climatização, os aquecedores e os filtros do laboratório funcionam dia e noite. O estudo conta com uma usina de placas solares de ' + fN(E.kWp) + ' kWp (' + R0(E.kit) + ') e põe na conta só <b>R$ 500,00 por mês</b> de energia. '
@@ -8192,7 +8264,7 @@ const UPRFC_TAXA = { base: 0, b: 2150 };
 const UPRFC_VAR = [['res', 'Resíduo pago ao pescador'], ['gelo', 'Gelo ou ácido para conservar o resíduo'], ['lenha', 'Lenha da caldeira'], ['efl', 'Efluente levado para tratar fora'], ['emb', 'Embalagem e antioxidante']];
 PROD.farPeixe = ['🐟', 'Farinha de peixe']; PROD.farCamarao = ['🦐', 'Farinha de camarão']; PROD.oleo = ['🛢️', 'Óleo de pescado']; PROD.racao = ['🍽️', 'Ração para tilápia']; PROD.conchas = ['🐚', 'Pó de concha'];
 MUNIS.uprfc = ['Campos dos Goytacazes'];
-function UPRFC0(){ return { estudo: 'b', cam: true, mes: 'normal', cal: 'lei', res: U10.prem.p_residuo, lenha: U10.prem.p_lenha, taxa: 2150, energia: 'enel', coop: 30 }; }   /* Rev. 47: abre na Rev. 10-B */
+function UPRFC0(){ return { estudo: 'b', cam: true, mes: 'normal', cal: 'lei', res: U10.prem.p_residuo, lenha: U10.prem.p_lenha, taxa: 2150, energia: 'solar', coop: 30 }; }   /* Rev. 47: abre na Rev. 10-B */
 COM.uprfc = UPRFC0();
 COM.ocup.uprfc = 100;
 COM.meta.uprfc = null;
@@ -8242,11 +8314,11 @@ function aplicarUPRFC(){
   UPRFC_VAR.forEach(([k], j) => { fp.variaveis[j][1] = T[k] * kP; ol.variaveis[j][1] = T[k] * kP; fc.variaveis[j][1] = T[k] * kC; });
   D.acess.receita = (M.p + M.c) * Math.max(0, U.taxa);
   const it = (st.oper.uprfc || []).find(i => i.energia);
-  if(it && st.operCen.uprfc !== -1){ const k = U.energia === 'livre' ? 1 : 0; it.valor = D.operDRE.energia[k][1]; st.operCen.uprfc = k; }
+  if(it && st.operCen.uprfc !== -1){ const k = U.energia === 'livre' ? 1 : U.energia === 'solar' ? 2 : 0; it.valor = D.operDRE.energia[k][1]; st.operCen.uprfc = k; }
   recalcVar('uprfc'); }
 Object.defineProperty(DATA.uprfc, 'kgPleno', { get: () => DATA.uprfc.produtos.reduce((s, p) => s + p.kgMes, 0), set: () => {}, configurable: true });
 aplicarUPRFC();
-function uprfcEnergiaRot(){ const k = st.operCen.uprfc; return k === 1 ? '🔓 Mercado livre de energia (−35% na conta, cenário C15)' : '🔌 Enel RJ, tarifa A4 Verde (o estudo)'; }
+function uprfcEnergiaRot(){ const k = st.operCen.uprfc; return k === 2 ? '☀️ Placa solar cobrindo o consumo — taxa mínima de ' + R0(ENERGIA_MIN) : k === 1 ? '🔓 Mercado livre de energia (−35% na conta, cenário C15)' : '🔌 Enel RJ, tarifa A4 Verde (o estudo)'; }
 function uprfcEstudo(k){ COM.uprfc.estudo = k; COM.uprfc.taxa = UPRFC_TAXA[k];
   DATA.uprfc.produtos.forEach(p => { st.precos.uprfc[p.id] = UPRFC_PRECO[k][p.id]; }); aplicarUPRFC(); desenharTela(); }
 function uprfcSet(k, v){ COM.uprfc[k] = v; aplicarUPRFC(); desenharTela(); }
@@ -8291,9 +8363,9 @@ function botoesUPRFC(lista, atual, acao){
 function escolhasUPRFC(){
   const un = 'uprfc', U = COM.uprfc, O = U10.oferta, p = U10.prem, M = uprfcMP100();
   let h = '<h3><span class="ic" aria-hidden="true">⚙️</span>Suas escolhas</h3>';
-  h += '<div class="ctl"><div class="rot"><span class="n">1</span>📚 Qual estudo vamos olhar?</div>'
-    + botoesUPRFC([['b', '📗', 'Rev. 10-B (viável para a cooperativa)', 'farinha a R$ 7,61 o kg + taxa de R$ 2.150 por t'], ['base', '📘', 'Estudo (caso-base)', 'farinha a R$ 3,20 o kg, sem taxa: não fecha']], U.estudo, v => 'uprfcEstudo(\'' + v + '\')')
-    + '<p class="dica">As duas planilhas são o mesmo modelo. Só mudam quatro números: o preço da farinha de peixe, o da farinha de camarão, o do óleo e a ' + T('taxaDest', 'taxa de destinação') + '. A aba abre na <b>Rev. 10-B</b>, o desenho em que a conta da cooperativa fecha; o caso-base mostra a mesma fábrica sem a taxa e com a farinha a R$ 3,20 o kg. Trocar o estudo volta esses preços aos do estudo escolhido.</p></div>';
+  h += '<div class="ctl"><div class="rot"><span class="n">1</span>📗 O estudo: Rev. 10-B</div>'   /* Rev. 52: sai o caso-base */
+    + '<p class="leitura-grande" style="margin:4px 0">Viável para a cooperativa, com condições</p>'
+    + '<p class="dica">A ferramenta usa a <b>Rev. 10-B</b> do EVTEAS Rev. 10 (novembro de 2026): a farinha de peixe vendida no teto competitivo (paridade de importação, R$ 7,61 o kg) e a ' + T('taxaDest', 'taxa de destinação') + ' de R$ 2.150 por tonelada de resíduo, paga por contrato de 15 anos. É o desenho em que a conta da cooperativa fecha.</p></div>';
   h += '<div class="ctl"><div class="rot"><span class="n">2</span>♻️ Quanto resíduo a fábrica processa por mês?</div>'
     + '<div class="leitura-grande" id="lerOcup">' + lerUPRFCTxt() + '</div>'
     + '<input type="range" class="trilho" id="rgOcup" min="0" max="100" step="1" value="' + Math.round(st.ocup) + '" oninput="mexerOcup(this.value)" aria-label="Resíduo processado no mês, em porcentagem da oferta firme do estudo">'
@@ -8330,8 +8402,8 @@ function escolhasUPRFC(){
     + '<p class="dica">É o pagamento pelo serviço ambiental de dar destino certo a um resíduo que hoje polui. Com R$ 2.150 por tonelada, são cerca de ' + Mi(U10.oferta.anoProc * 2150) + ' por ano. Quem pagaria: a Petrobras dentro do PEA, os municípios ou os próprios geradores (peixarias e beneficiadoras), por contrato. O pescador continua recebendo pelo resíduo.</p></div>';
   h += controlePerdas(un, 7);
   h += '<div class="ctl"><div class="rot"><span class="n">8</span>⚡ De onde vem a energia da fábrica?</div>'
-    + botoesUPRFC([['enel', '🔌', 'Enel RJ, tarifa A4 Verde', R0(DATA.uprfc.operDRE.energia[0][1]) + ' por mês (estudo)'], ['livre', '🔓', 'Mercado livre de energia', R0(DATA.uprfc.operDRE.energia[1][1]) + ' por mês (cenário C15)']], st.operCen.uprfc === -1 ? null : U.energia, v => 'uprfcSet(\'energia\',\'' + v + '\')')
-    + '<p class="dica">A fábrica gasta cerca de ' + fN(U10.energia.kwh, 0) + ' kWh por mês, com demanda de ' + fN(U10.energia.demanda, 0) + ' kW: os digestores, a moagem, a exaustão do controle de odor, a estação de efluentes, a câmara fria e as linhas de ração e de conchas. A Rev. 10 <b>não tem placa solar</b>. '
+    + botoesUPRFC([['solar', '☀️', 'Placa solar cobrindo o consumo', R0(DATA.uprfc.operDRE.energia[2][1]) + ' por mês (taxa mínima)'], ['enel', '🔌', 'Enel RJ, tarifa A4 Verde', R0(DATA.uprfc.operDRE.energia[0][1]) + ' por mês (estudo)'], ['livre', '🔓', 'Mercado livre de energia', R0(DATA.uprfc.operDRE.energia[1][1]) + ' por mês (cenário C15)']], st.operCen.uprfc === -1 ? null : U.energia, v => 'uprfcSet(\'energia\',\'' + v + '\')')
+    + '<p class="dica">A fábrica gasta cerca de ' + fN(U10.energia.kwh, 0) + ' kWh por mês, com demanda de ' + fN(U10.energia.demanda, 0) + ' kW: os digestores, a moagem, a exaustão do controle de odor, a estação de efluentes, a câmara fria e as linhas de ração e de conchas. A Rev. 10 <b>não tem placa solar</b>; a ferramenta abre com ela, como pediu a comunidade. ' + (U.energia === 'solar' && st.operCen.uprfc !== -1 ? ENERGIA_MIN_TXT : '')
     + (st.operCen.uprfc === -1 ? '<b>Agora está valendo o valor de energia que vocês digitaram.</b>' : 'No mercado livre a conta cai cerca de 35% (cenário C15 do estudo).') + '</p></div>';
   h += '<div class="ctl"><div class="rot"><span class="n">9</span>🧾 De quem a fábrica compra o resíduo?</div><div class="precos">'
     + '<div class="item"><span>🤝 Compras de cooperados</span>' + passo('uprfcCoop', { nome: 'Parte do resíduo comprada de cooperados', get: () => COM.uprfc.coop, set: v => { COM.uprfc.coop = v; }, step: 10, min: 0, max: 100, dec: 0, un: '%' })
@@ -8406,7 +8478,6 @@ function secoesUPRFC(c){
   h += secao('lei-uprfc', '⚖️', 'O que a lei exige', null, leiUPRFC(c));
   h += secao('soc-uprfc', '🌱', 'Os resultados socioambientais', null, socioUPRFC(c));
   h += secao('pen-uprfc', '📌', 'O que falta resolver (pendências do estudo)', null, pendUPRFC(c));
-  h += secao('r9-uprfc', '🔁', 'O que mudou da Rev. 9 para a Rev. 10', null, rev9UPRFC(c));
   h += secao('mel-uprfc', '🛠️', 'O que podemos fazer para melhorar o resultado', 'Como os cooperados poderão atuar para alterar os resultados estimados na DRE, quando forem negativos ou não alcançados?', melhorarHTML(c, alavancasUPRFC(c)));
   h += secao('sa-uprfc', '🤝', SA_TIT, null, sobrasAbaHTML('uprfc', c));   /* Rev. 51 */
   return h; }
@@ -8416,13 +8487,14 @@ const tabU = (cab, linhas, cls) => '<div class="rolagem"><table class="tab' + (c
 const corV = v => '<span class="' + corSaldo(v) + '">' + Mi(v, 1) + '</span>';
 
 /* ---------- 1. o parecer ---------- */
+/* Rev. 52 — só a Rev. 10-B: das tabelas de duas colunas, fica a da Rev. 10-B («igual» vira o valor) */
+const so10B = L => L.map(r => [r[0], r[2] === 'igual' ? r[1] : /^igual \(/.test(r[2]) ? r[1] + ' ' + r[2].slice(6) : r[2]]);
 function parecerUPRFC(c){
   const A = U10.ind.base, B = U10.ind.b, Rl = U10.recalc, sp = Rl['b|sopeixe'], spA = Rl['base|sopeixe'];
   let h = '<p style="margin:0 0 8px">O <b>EVTEAS Rev. 10</b> (Estudo de Viabilidade Técnica, Econômica, Ambiental e Social, novembro de 2026) refez a conta da fábrica do zero: oferta firme de resíduo, rota de processo, balanços de massa e de vapor, obra orçada item a item, controle de odor e estação de efluentes. O parecer:</p>';
   h += nota('bom', '✅', '<b>Viável para a cooperativa, com condições, na Rev. 10-B:</b> farinha vendida no teto competitivo (paridade de importação, R$ 7.614 a tonelada) e a fábrica remunerada pelo serviço ambiental de destinação do resíduo (R$ 2.150 por tonelada), por contrato de 15 anos. '
     + 'Assim, a cooperativa tem VPL de <b>' + Mi(B.vplC) + '</b> e sobra antes da depreciação de ' + Mi(B.ebitda) + ' por ano; o investimento e o fundo de partida são doados pelo PEA. Os três contratos que tornam isso real: destinação por 15 anos com piso de volume e banda de preço (P-21), compra da farinha por proteína perto da paridade (P-17) e oferta firme de pelo menos 140 t por mês (P-03).');
-  h += nota('alerta', '🔴', '<b>Sem a taxa e com a farinha a R$ 3.200 (caso-base), não fecha:</b> como negócio sozinho, neste local e neste tamanho, a fábrica não se paga. O custo de uma planta de 1 tonelada por hora, com controle de odor, estação de efluentes e operador de caldeira em todos os turnos, é cerca de <b>2,5 vezes</b> a receita que o resíduo consegue gerar. E nenhum cenário devolve o investimento ao PEA: o VPL do projeto fica negativo em todos.');
-  h += tabU(['Indicador', 'Caso-base', 'Rev. 10-B'], [
+  h += tabU(['Indicador', 'Rev. 10-B'], so10B([
     ['Resíduo processado', fN(A.mp, 0) + ' t por ano (1 turno)', 'igual'],
     ['Farinha e óleo', fN(A.farinha, 0) + ' t e ' + fN(A.oleo, 1) + ' t por ano', 'igual'],
     ['Investimento', Mi(A.inv), 'igual (doado pelo PEA)'],
@@ -8436,14 +8508,14 @@ function parecerUPRFC(c){
     [T('custoNiv', 'Custo nivelado da farinha'), 'R$ ' + fN(A.custoNiv, 0) + ' a t', 'R$ ' + fN(B.custoNiv, 0) + ' a t'],
     ['Meses com caixa negativo (36 primeiros)', A.mesesNeg + ' de 36', B.mesesNeg + ' de 36'],
     ['Chance de o VPL da cooperativa ficar negativo', '100%', '29%'],
-    ['Postos de trabalho e salário médio', fN(A.postos, 1) + ' · ' + R0(A.salario) + ' (' + fN(A.sm, 2) + ' salários mínimos)', 'igual'] ]);
-  h += '<p class="dica">Fonte: abas Indicadores das duas planilhas e Monte Carlo (10.000 simulações, semente 2026). Valores em reais de novembro de 2026.</p>';
+    ['Postos de trabalho e salário médio', fN(A.postos, 1) + ' · ' + R0(A.salario) + ' (' + fN(A.sm, 2) + ' salários mínimos)', 'igual'] ]));
+  h += '<p class="dica">Fonte: aba Indicadores da planilha da Rev. 10-B e Monte Carlo (10.000 simulações, semente 2026). Valores em reais de novembro de 2026.</p>';
   h += '<h4 style="margin:16px 0 6px;font-size:1.12rem">⚖️ Os três critérios de decisão (para a coordenação validar, P-18)</h4>';
-  h += tabU(['Critério', 'Caso-base', 'Rev. 10-B'], [
+  h += tabU(['Critério', 'Rev. 10-B'], so10B([
     ['VPL ≥ 0', '❌ projeto e cooperativa negativos', '✅ cooperativa · ❌ projeto'],
     ['Chance de VPL negativo de até 30%', '❌ 100%', '✅ 29% (cooperativa)'],
-    ['Caixa da cooperativa positivo no cenário pessimista', '❌', '❌ B1: ' + Mi(U10.cen.B[1][9], 1)] ]);
-  h += nota('atencao', '🦐', '<b>Sem o camarão, a Rev. 10-B não fecha.</b> Recalculando a planilha só com o resíduo de peixe: a sobra antes da depreciação cai para ' + Mi(sp['EBITDA regime']) + ' por ano, o VPL da cooperativa para <b>' + Mi(sp['VPL coop']) + '</b> e o caixa fica negativo nos 36 primeiros meses (aporte de ' + Mi(sp['aporte/fundo']) + '). No caso-base, o VPL da cooperativa vai a ' + Mi(spA['VPL coop']) + '. '
+    ['Caixa da cooperativa positivo no cenário pessimista', '❌', '❌ B1: ' + Mi(U10.cen.B[1][9], 1)] ]));
+  h += nota('atencao', '🦐', '<b>Sem o camarão, a Rev. 10-B não fecha.</b> Recalculando a planilha só com o resíduo de peixe: a sobra antes da depreciação cai para ' + Mi(sp['EBITDA regime']) + ' por ano, o VPL da cooperativa para <b>' + Mi(sp['VPL coop']) + '</b> e o caixa fica negativo nos 36 primeiros meses (aporte de ' + Mi(sp['aporte/fundo']) + '). '
     + 'É por isso que a ferramenta voltou o camarão para a conta: o resíduo de camarão é 1/3 do que a fábrica processa e, na Rev. 10-B, também recebe a taxa de destinação.');
   h += nota('', '📗', '<b>Conferido com as planilhas:</b> com o ' + uprfcEstTxt() + ', 100% da oferta, preços do estudo e sem a OCB e a reserva, esta ferramenta dá ' + R0(uprfcEbitda(uprfcMes('normal'))) + ' no mês comum e ' + R0(uprfcEbitda(uprfcMes('defeso'))) + ' no mês de defeso — o ano (9 + 3) fecha com o EBITDA de ' + R0(uprfcInd().ebitda) + ' da aba Indicadores.');
   h += nota('', '💡', '<b>O que fazer, segundo o estudo:</b> não começar obra antes do Portão 1 e da assinatura de três contratos — destinação por 15 anos a R$ 2.150 por tonelada, com piso de volume e banda de preço (P-21); compra da farinha por teor de proteína perto da paridade (P-17); e oferta firme de pelo menos 140 t por mês, com o investimento e o fundo de partida doados (P-03). Sem quem pague a destinação, estudar um projeto menor: centro de coleta refrigerada e ensilagem ácida, entregando o resíduo a uma graxaria já licenciada.');
@@ -8498,7 +8570,7 @@ function dinheiroUPRFC(c){
 
 function notaUPRFCgastos(c, P, tot){
   const L = c.linhas, lenha = L.reduce((s, l) => s + l.kg * ((l.p.variaveis.find(v => v[2] === 'lenha') || [0, 0])[1]), 0), pes = P.pessoal + c.D.estrutura.modelo[2][2];
-  return nota('bom', '👷', 'O maior gasto da fábrica é a <b>mão de obra</b>: ' + R0(pes) + ' por mês, ' + fN(100 * pes / Math.max(1, tot), 0) + '% de todos os gastos. Sozinha, ela come ' + fN(100 * U10.folha.ano / U10.ind.base.rb, 0) + '% da receita do caso-base. Depois vêm a manutenção, a energia e a lenha (' + R0(lenha) + ' por mês).')
+  return nota('bom', '👷', 'O maior gasto da fábrica é a <b>mão de obra</b>: ' + R0(pes) + ' por mês, ' + fN(100 * pes / Math.max(1, tot), 0) + '% de todos os gastos. Depois vêm a manutenção, a energia e a lenha (' + R0(lenha) + ' por mês).')
     + nota('atencao', '🔁', '<b>A reserva para reposições</b> (' + R0(uprfcReserva()) + ' por mês) guarda o dinheiro para trocar o que se gasta: o meio do biofiltro (anos 4, 8 e 12), o lavador químico (7 e 14), o refratário da caldeira (5 e 10), a revisão geral das máquinas (ano 10), os caminhões (ano 8) e a informática (5 e 10) — ' + R0(3996000) + ' em 15 anos. A depreciação contábil das máquinas doadas (' + R0(uprfcDepMes()) + ' por mês) fica fora desta conta, porque não sai do caixa.')
     + nota('', '🔎', 'Os custos são do estudo, por centro de custo, com os gastos fixos cheios desde o primeiro mês. Toquem em ✏️ Trocar para pôr os valores que vocês conhecerem — por exemplo, uma cotação de lenha ou de vigilância.'); }
 function uprfcGastosVar(c){
@@ -8544,7 +8616,7 @@ function anoUPRFC(c){
   h += nota('lei', '⚖️', 'A farinha de peixe e a de crustáceos estão na posição NCM 2301 e a ração, na 2309. A LC 214/2025 reduz em 60% o IBS e a CBS dos insumos agropecuários e aquícolas do Anexo IX (art. 138), mas só com o <b>registro do produto no MAPA</b>, quando exigido (§ 1º; Decreto 12.031/2024 e IN MAPA 4/2007). '
     + 'O Convênio ICMS 100/97 foi prorrogado pelo Convênio ICMS 79/2025 só até 31/12/2027: o estudo aplica ICMS de 12% de 2028 em diante (o cenário C16 testa a prorrogação). A cooperativa pode optar pelo regime dos arts. 271 e 272 da LC 214/2025 (alíquota zero com os associados), mas 70% do resíduo vem de terceiros. A ferramenta usa a alíquota de 2033 em diante, 8,48%. Confirmem com a contabilidade (P-08 e P-16).');
   h += nota('lei', '🚫', 'O defeso dos camarões no mar do RJ vai de <b>28 de janeiro a 30 de abril</b> (Portaria SAP/MAPA nº 656/2022, art. 2º, que revogou a regra antiga, de março a maio, da IN IBAMA 189/2008). A planilha da Rev. 10 ainda usa março a maio — a própria Rev. 10 deixou isso como pendência P-19. '
-    + 'Recalculando a planilha com fevereiro a abril: no caso-base, os VPLs melhoram R$ 30; na Rev. 10-B, caem <b>R$ 3.410</b> e o fundo de partida sobe de R$ 1.728.790 para <b>R$ 1.758.915</b>. Quem guarda, beneficia ou vende camarão precisa declarar o estoque até o 5º dia útil do defeso (art. 16), e o resíduo de camarão do defeso precisa ter origem comprovada.');
+    + 'Recalculando a planilha com fevereiro a abril, os VPLs da Rev. 10-B caem <b>R$ 3.410</b> e o fundo de partida sobe de R$ 1.728.790 para <b>R$ 1.758.915</b>. Quem guarda, beneficia ou vende camarão precisa declarar o estoque até o 5º dia útil do defeso (art. 16), e o resíduo de camarão do defeso precisa ter origem comprovada.');
   return h; }
 
 /* ---------- 4. os 36 primeiros meses ---------- */
@@ -8586,8 +8658,9 @@ function residuoUPRFC(c){
 function racaoUPRFC(c){
   const C = U10.cen.C, Bc = U10.cen.B;
   let h = '<p style="margin:0 0 8px">Na Rev. 10, as duas linhas complementares <b>estão na conta</b>: a ração para tilápia (1 t por dia, ' + fN(U10.receitas[3][1], 0) + ' t por ano a R$ 2.800) e o pó de concha, que vira corretivo de solo e ingrediente de ração de galinha (1 t de conchas por dia, ' + fN(U10.receitas[4][1], 0) + ' t de pó por ano a R$ 250). Juntas, vendem ' + Mi(U10.receitas[3][3] + U10.receitas[4][3]) + ' por ano.</p>';
-  h += tabU(['Cenário', 'EBITDA por ano', 'VPL do projeto', 'VPL da cooperativa'], [C[0], C[17], C[18], C[19]].map(x => [x[0] + ' — ' + x[1], corV(x[7]), corV(x[8]), corV(x[9])]));
-  h += nota('atencao', '🔎', '<b>Dito com clareza:</b> as duas linhas têm VPL incremental <b>negativo</b>. Tirar a ração melhora o VPL do projeto em ' + Mi(C[18][8] - C[0][8]) + ' e tirar as conchas, em ' + Mi(C[19][8] - C[0][8]) + '. O estudo recomenda mantê-las só por decisão de função ambiental: as conchas evitam descarte irregular. Na Rev. 10-B, sem as duas linhas, o VPL da cooperativa sobe de ' + Mi(Bc[0][9]) + ' para ' + Mi(Bc[11][9]) + ' (B11).');
+  h += tabU(['Cenário', 'EBITDA por ano', 'VPL do projeto', 'VPL da cooperativa'], [Bc[0], Bc[11]].map(x => [x[0] + ' — ' + x[1], corV(x[7]), corV(x[8]), corV(x[9])]));
+  h += nota('atencao', '🔎', '<b>Dito com clareza:</b> as duas linhas têm resultado <b>negativo</b> na conta: na Rev. 10-B, sem elas, o VPL da cooperativa sobe de ' + Mi(Bc[0][9]) + ' para ' + Mi(Bc[11][9]) + ' (B11). '
+    + 'O estudo recomenda mantê-las só por decisão de função ambiental: as conchas evitam descarte irregular.');
   h += nota('', '🐟', 'A ração poderia ir para as criações de tilápia do PEA (aba Criação de tilápia) e o pó de concha vem das conchas da maricultura e do beneficiamento de mariscos (abas UPM e UBM). Os ingredientes da ração custam 70% do preço de venda, pelo estudo.');
   return h; }
 
@@ -8599,7 +8672,7 @@ function postosUPRFC(c){
   h += '<div class="partes">'
     + '<div class="parte"><div class="ic" aria-hidden="true">👷</div><h5>Postos de trabalho</h5><b>' + fN(F.postos, 1) + '</b><span class="det">em 1 turno — a Rev. 9 tinha 23 pessoas em 2 turnos</span></div>'
     + '<div class="parte"><div class="ic" aria-hidden="true">💵</div><h5>Salário médio</h5><b>' + R0(F.medio) + '</b><span class="det">' + fN(F.sm, 2) + ' salários mínimos de R$ 1.621 (Decreto 12.797/2025)</span></div>'
-    + '<div class="parte"><div class="ic" aria-hidden="true">📒</div><h5>Folha do ano</h5><b>' + Mi(F.ano) + '</b><span class="det">' + fN(100 * F.ano / U10.ind.base.rb, 0) + '% da receita do caso-base</span></div></div>';
+    + '<div class="parte"><div class="ic" aria-hidden="true">📒</div><h5>Folha do ano</h5><b>' + Mi(F.ano) + '</b><span class="det">' + fN(100 * F.ano / (U10.ind.b.rb + U10.oferta.anoProc * 2150), 0) + '% da receita da Rev. 10-B (vendas e taxa)</span></div></div>';
   h += nota('atencao', '🤝', '<b>Cooperado ou funcionário?</b> O estudo contrata todos com carteira e deixa a escolha entre CLT e retirada de cooperado como pendência P-07. Pela revisão do próprio estudo, um quadro 30% mais barato (retirada no lugar de CLT) melhora o VPL do projeto em R$ 2,6 milhões, mas não muda o parecer. '
     + 'Na divisão das sobras, gerente, assistente administrativo, responsável técnico, motoristas e ajudantes da coleta não entram como funções de cooperado — continuam no custo da folha (R$ 47.650 por mês).');
   h += nota('lei', '⚖️', 'Operador de caldeira precisa de curso e prontuário pela NR-13; quem mexe com eletricidade, da NR-10; máquinas, da NR-12; espaço confinado (digestores, tanques), da NR-33. O responsável técnico do MAPA assina o registro do estabelecimento e dos produtos.');
@@ -8609,7 +8682,7 @@ function postosUPRFC(c){
 function investUPRFC(c){
   let h = '';
   h += nota('atencao', '🚦', '<b>Dois portões antes de gastar.</b> Portão 1 (semanas 4 a 8): certidão de uso do solo favorável e manifestação sobre a Área de Segurança Aeroportuária do heliporto do Farol de São Tomé. Portão 2 (mês 4): modelagem de odor abaixo de 1,5 ouE/m³ no P98 nas casas e na escola, e o EVTEAS viável. '
-    + '<b>Nenhum desembolso de obra antes do Portão 1.</b> Como este EVTEAS conclui pela inviabilidade do caso-base, o Portão 2 já está reprovado no critério econômico.');
+    + '<b>Nenhum desembolso de obra antes do Portão 1.</b> No critério econômico, o Portão 2 só passa no desenho da Rev. 10-B: a taxa de destinação contratada e a farinha vendida perto da paridade de importação.');
   return h; }
 
 /* ---------- 9. preço × quantidade ---------- */
@@ -8619,18 +8692,13 @@ function sensUPRFC(c){
   let h = '<p style="margin:0 0 8px">Cada casa mostra a <b>sobra de caixa do mês</b> com um preço da farinha de peixe (linhas; a de camarão acompanha pela proteína) e uma quantidade de resíduo (colunas). O resto fica como na tela: estudo, mês, óleo, resíduo, lenha, taxa, perdas e energia.</p>';
   h += tabU(['Farinha de peixe'].concat(OC.map(o => o + '%<br><small>' + fN(uprfcMPmes(o / 100), 0) + ' t</small>')), PR.map((p, i) => ({ c: ['R$ ' + fN(p * 1000, 0) + ' a t' + (p === 3.2 ? ' <small>(estudo)</small>' : p === 7.614 ? ' <small>(paridade)</small>' : '')]
     .concat(OC.map((o, j) => '<span class="' + corSaldo(S[i][j]) + '">' + (Math.abs(p - pAt) < 0.0005 && o === oAt ? '<b>' + R0(S[i][j]) + '</b>' : R0(S[i][j])) + '</span>')), atual: Math.abs(p - pAt) < 0.0005 })));
-  const G = U10.sens;
-  h += '<h4 style="margin:16px 0 6px;font-size:1.12rem">📉 O VPL do projeto pela planilha (R$ milhões, caso-base)</h4>';
-  h += tabU(['Captura \\ preço (R$/t)'].concat(G.precos.map(x => fN(x, 0))), G.grade.map(l => ({ c: [fP(l[0], 0) + ' da oferta de 2018'].concat(l.slice(1).map(v => '<span class="neg">' + fN(v / 1e6, 1) + '</span>')), atual: l[0] === 0.4 })));
-  h += nota('atencao', '📦', 'Nenhuma combinação de preço até R$ 12 mil a tonelada e de volume até 100% da oferta de 2018 leva o VPL do projeto a zero. Acima de 1 turno, entra o 2º turno, que acrescenta mais custo fixo do que margem. Quem compra farinha são as fábricas de ração: o preço pede contrato, volume, proteína medida em cada lote e registro no MAPA.');
+  h += nota('atencao', '📦', 'Quem compra farinha são as fábricas de ração: o preço pede contrato, volume, proteína medida em cada lote e registro no MAPA.');
   return h; }
 
 /* ---------- 10. os cenários ---------- */
 function cenariosUPRFC(c){
   const lin = x => ({ c: ['<b>' + x[0] + '</b> ' + x[1] + ' <small>(' + x[2] + (x[2] > 1 ? ' turnos' : ' turno') + ', ' + fP(x[3], 0) + ' da capacidade)</small>', corV(x[7]), corV(x[8]), corV(x[9]), x[11] + ' de 36'], atual: x[0] === 'C0' || x[0] === 'B0' || x[0] === 'C21' });
   let h = '<p style="margin:0 0 8px">Cada cenário muda uma coisa (ou um conjunto) e refaz a conta inteira na planilha. EBITDA por ano; VPL à TMA de 10,62% ao ano.</p>';
-  h += '<h4 style="margin:12px 0 6px;font-size:1.12rem">📘 Sobre o caso-base (C0 a C22)</h4>' + tabU(['Cenário', 'EBITDA', 'VPL do projeto', 'VPL da cooperativa', 'Meses com caixa negativo'], U10.cen.C.map(lin), 'tab-cen');
-  h += nota('', '🔎', 'Mais volume não ajuda: dois turnos com 80% ou 100% da oferta de 2018 (C3 e C4) pioram o VPL. O único cenário do caso-base com VPL da cooperativa positivo é o C20, que soma tudo de favorável: paridade de importação, 2 turnos, taxa de recebimento, mercado livre de energia, convênio de ICMS e sem as linhas de ração e conchas.');
   h += '<h4 style="margin:12px 0 6px;font-size:1.12rem">📗 Sobre a Rev. 10-B (B0 a B14)</h4>' + tabU(['Cenário', 'EBITDA', 'VPL do projeto', 'VPL da cooperativa', 'Meses com caixa negativo'], U10.cen.B.map(lin), 'tab-cen');
   h += nota('atencao', '⚠️', 'Os riscos que mais pesam na Rev. 10-B: farinha abaixo da paridade (B2, B4 — a R$ 4.500 a tonelada, o VPL da cooperativa vai a ' + Mi(U10.cen.B[4][9]) + '), ocupação menor (B9: ' + Mi(U10.cen.B[9][9]) + ') e taxa 20% menor (B5). O pessimista (B1) continua negativo para a cooperativa: por isso a banda de preço é obrigatória no contrato. '
     + 'Em sentido oposto, dois turnos com 80% da oferta de 2018 (B10) levam o VPL da cooperativa a ' + Mi(U10.cen.B[10][9]) + ' com a mesma taxa — o que abre espaço para baixar a taxa, se o volume se confirmar.');
@@ -8640,9 +8708,8 @@ function cenariosUPRFC(c){
 function riscosUPRFC(c){
   const mc = k => U10.mc[k], lin = (x, p) => [x[0].replace(' (R$)', '').replace(' (R$/ano)', ' por ano'), Mi(x[1], 1), Mi(x[2], 1), Mi(x[4], 1), p ? fP(x[6], 1) : '—'];
   let h = '<p style="margin:0 0 8px">O ' + T('montecarlo', 'Monte Carlo') + ' sorteia 10.000 vezes o preço da farinha (pela série real de 10 anos), o do óleo, a captura de resíduo, a lenha, a energia, os encargos, o preço do resíduo, o investimento e três sustos: caldeira parada 15 dias, embargo por odor e perda de comprador.</p>';
-  h += '<h4 style="margin:12px 0 6px;font-size:1.12rem">📘 Caso-base</h4>' + tabU(['Resultado', 'P10', 'P50', 'P90', 'Chance de ficar negativo'], mc('base').slice(0, 3).map(x => lin(x, true)));
   h += '<h4 style="margin:12px 0 6px;font-size:1.12rem">📗 Rev. 10-B</h4>' + tabU(['Resultado', 'P10', 'P50', 'P90', 'Chance de ficar negativo'], mc('b').slice(0, 3).map(x => lin(x, true)));
-  h += '<p class="dica">P10: em 10% das simulações o resultado fica abaixo deste valor. P50: o do meio. P90: só 10% ficam acima. No caso-base, nenhuma das 10.000 simulações dá VPL positivo.</p>';
+  h += '<p class="dica">P10: em 10% das simulações o resultado fica abaixo deste valor. P50: o do meio. P90: só 10% ficam acima.</p>';
   h += '<h4 style="margin:16px 0 6px;font-size:1.12rem">🧐 As dez premissas mais frágeis, uma de cada vez, no lado bom</h4>';
   h += tabU(['Premissa', 'Muda o VPL', 'VPL do projeto', 'VPL da cooperativa'], U10.frageis.map(x => [x[0], (x[1] >= 0 ? '+' : '−') + ' R$ ' + fN(Math.abs(x[1]), 1) + ' mi', '<span class="neg">' + fN(x[2], 1) + ' mi</span>', '<span class="neg">' + fN(x[3], 1) + ' mi</span>']));
   h += nota('', '🔎', 'Nenhuma premissa sozinha muda o parecer. Mesmo com todas no lado bom ao mesmo tempo, o VPL do projeto fica em −R$ 41,5 mi e o da cooperativa em −R$ 10,6 mi. A única que vira a conta da cooperativa é a remuneração pela destinação: R$ 3.006 por tonelada de resíduo.');
@@ -8660,8 +8727,8 @@ function blindagemUPRFC(c){
 function viavelUPRFC(c){
   const B = U10.ind.b, S = U10.social10b;
   let h = '<p style="margin:0 0 8px">A coordenação pediu um desenho em que a fábrica fosse viável, com preço competitivo e indicadores sociais positivos. A Rev. 10-B responde com o mesmo modelo, mudando só três coisas:</p>';
-  h += tabU(['', 'Caso-base', 'Rev. 10-B'], [['Farinha de peixe / de camarão', 'R$ 3.200 / R$ 2.700 por t', 'R$ 7.614 / R$ 6.164 por t'], ['Óleo', 'R$ 3.500 por t', 'R$ 5.500 por t'], ['Taxa de destinação (bruta / líquida)', 'zero', 'R$ 2.150 / R$ 1.694 por t'],
-    ['Pagamento pela destinação', 'zero', Mi(U10.oferta.anoProc * 2150) + ' por ano'], ['EBITDA em regime', corV(U10.ind.base.ebitda), corV(B.ebitda)], ['VPL da cooperativa', corV(U10.ind.base.vplC), corV(B.vplC)], ['Fundo de partida', 'não se aplica', R0(B.aporte) + ' (lei: R$ 1.758.915)']]);
+  h += tabU(['', 'Rev. 10-B'], so10B([['Farinha de peixe / de camarão', 'R$ 3.200 / R$ 2.700 por t', 'R$ 7.614 / R$ 6.164 por t'], ['Óleo', 'R$ 3.500 por t', 'R$ 5.500 por t'], ['Taxa de destinação (bruta / líquida)', 'zero', 'R$ 2.150 / R$ 1.694 por t'],
+    ['Pagamento pela destinação', 'zero', Mi(U10.oferta.anoProc * 2150) + ' por ano'], ['EBITDA em regime', corV(U10.ind.base.ebitda), corV(B.ebitda)], ['VPL da cooperativa', corV(U10.ind.base.vplC), corV(B.vplC)], ['Fundo de partida', 'não se aplica', R0(B.aporte) + ' (lei: R$ 1.758.915)']]));
   h += nota('', '💲', '<b>Só o preço não resolve.</b> Na paridade de importação, sem a taxa, o VPL da cooperativa ainda fica em −R$ 14,33 mi. Para zerar só com o preço, a farinha teria de valer R$ 14.212 a tonelada, 87% acima da paridade — e a fábrica de ração compraria a importada.');
   h += '<h4 style="margin:12px 0 6px;font-size:1.12rem">💵 A menor taxa que atende a cada critério (R$ por t de resíduo)</h4>';
   h += tabU(['Configuração', 'VPL da coop. = 0', 'Saldo ≥ 0', 'Mínima', 'Estrita', 'Por ano', 'Postos'], U10.taxaMin.map(x => [x[0], fN(x[1], 0), fN(x[2], 0), fN(x[3], 0), fN(x[4], 0), 'R$ ' + fN(x[5], 2) + ' mi', fN(x[6], 1)]));
@@ -8687,7 +8754,7 @@ function socioUPRFC(c){
   const A = U10.ind.base;
   let h = tabU(['Indicador', 'Valor', 'Base'], [['Postos de trabalho diretos', fN(A.postos, 1), '1 turno'], ['Salário médio por posto', R0(A.salario) + ' por mês', fN(A.sm, 2) + ' vezes o salário mínimo de R$ 1.621'], ['Resíduo fora do descarte irregular', fN(A.residuo, 0) + ' t por ano', 'oferta firme processada'],
     ['Metano evitado', fN(A.ch4, 0) + ' t de CO₂e por ano', 'IPCC 2006, descarte em lixão raso'], ['Emissão da coleta', fN(A.co2, 0) + ' t de CO₂ por ano', 'diesel dos caminhões'], ['Lenha de eucalipto plantado', fN(A.lenha, 0) + ' t por ano', 'emissão biogênica, neutra'], ['Meta de reclamações de odor procedentes', 'zero', 'com resposta em até 2 horas']]);
-  h += nota('atencao', '🌱', 'O benefício ambiental existe e é relevante. Mas, no caso-base, ele custa cerca de <b>R$ 2.198 de falta de caixa por tonelada de resíduo</b>, além do investimento. Por isso o estudo conclui: se o objetivo é ambiental, o desenho certo é um <b>serviço de destinação remunerado</b>, e não uma fábrica de farinha que precisa se pagar vendendo farinha.');
+  h += nota('atencao', '🌱', 'O benefício ambiental existe e é relevante. Mas, sem a taxa de destinação, ele custaria cerca de <b>R$ 2.198 de falta de caixa por tonelada de resíduo</b>, além do investimento. Por isso o estudo conclui: se o objetivo é ambiental, o desenho certo é um <b>serviço de destinação remunerado</b>, e não uma fábrica de farinha que precisa se pagar vendendo farinha.');
   return h; }
 
 /* ---------- 16. pendências ---------- */
@@ -8713,7 +8780,7 @@ function alavancasUPRFC(c){
   const un = 'uprfc', U = COM.uprfc, oc = st.ocup, L = [];
   L.push({ ic: '🏷️', t: 'Vender a farinha por teor de proteína, R$ 500 a mais por tonelada', p: 'Contrato com fábrica de ração, lote separado de peixe e de camarão, proteína medida em cada lote e registro no MAPA.', f: () => { st.precos.uprfc.farPeixe += 0.5; st.precos.uprfc.farCamarao += 0.5 * 42.77 / 52.83; } });
   if(oc > 30) L.push({ ic: '♻️', t: 'Se chegar 30% menos resíduo', p: 'Sem cartas de intenção, a oferta firme é uma aposta (P-03). A estrutura continua do mesmo tamanho.', f: () => { st.ocup = oc * 0.7; }, perda: true, perdaTxt: 'Com 30% menos resíduo' });
-  if(U.energia !== 'livre') L.push({ ic: '🔓', t: 'Comprar energia no mercado livre', p: 'Cerca de 35% a menos na conta de luz (cenário C15). Exige contrato com comercializadora.', f: () => { COM.uprfc.energia = 'livre'; aplicarUPRFC(); } });
+  if(U.energia === 'enel') L.push({ ic: '🔓', t: 'Comprar energia no mercado livre', p: 'Cerca de 35% a menos na conta de luz (cenário C15). Exige contrato com comercializadora.', f: () => { COM.uprfc.energia = 'livre'; aplicarUPRFC(); } });
   if(U.res > 0) L.push({ ic: '🤝', t: 'Receber o resíduo sem pagar por ele', p: 'Se os geradores entregarem o resíduo de graça, em troca do destino certo (cenário C14).', f: () => { COM.uprfc.res = 0; aplicarUPRFC(); } });
   L.push({ ic: '💵', t: (U.taxa > 0 ? 'Mais R$ 500' : 'Uma taxa de R$ 500') + ' por tonelada pela destinação', p: 'Remuneração pelo serviço ambiental, por contrato (P-21).', f: () => { COM.uprfc.taxa += 500; aplicarUPRFC(); } });
   L.push({ ic: '🪵', t: 'Comprar a lenha 20% mais barata', p: 'Contrato anual com fornecedor de eucalipto plantado, com frete combinado.', f: () => { COM.uprfc.lenha *= 0.8; aplicarUPRFC(); } });
@@ -8725,23 +8792,23 @@ function alavancasUPRFC(c){
 /* ---------- glossário, tutorial e cartilha ---------- */
 GLOSS.residuo = { ic: '♻️', p: 'Resíduo', t: 'É o que sobra quando o peixe e o camarão são limpos: carcaça, cabeça, casca, espinha, pele e vísceras. Na fábrica, vira farinha e óleo. Hoje, muito dele vai para o lixo ou para o mar.', ex: 'De 100 kg de resíduo de peixe saem 28,1 kg de farinha e 1,9 kg de óleo; de 100 kg de cabeça e casca de camarão, 25,4 kg de farinha.' };
 GLOSS.evteas = { ic: '📘', p: 'EVTEAS', t: 'Estudo de Viabilidade Técnica, Econômica, Ambiental e Social: o estudo que diz se um empreendimento funciona, se se paga, que impacto tem e que benefício traz, antes de construir.', ex: 'A fábrica de farinha tem o EVTEAS Rev. 10, de novembro de 2026, que substituiu a Rev. 9.' };
-GLOSS.ebitda = { ic: '💧', p: 'EBITDA (sobra antes da depreciação)', t: 'É o que sobra da venda depois de pagar os impostos e todos os gastos de operar, antes de contar a depreciação das máquinas e os juros. Mostra se a operação se paga no dia a dia.', ex: 'No caso-base da fábrica, o EBITDA é de −R$ 3,58 milhões por ano: a operação não se paga.' };
+GLOSS.ebitda = { ic: '💧', p: 'EBITDA (sobra antes da depreciação)', t: 'É o que sobra da venda depois de pagar os impostos e todos os gastos de operar, antes de contar a depreciação das máquinas e os juros. Mostra se a operação se paga no dia a dia.', ex: 'Na Rev. 10-B da fábrica de farinha, o EBITDA em regime é de cerca de R$ 887 mil por ano.' };
 GLOSS.vpl = { ic: '📉', p: 'VPL (valor presente líquido)', t: 'Soma tudo o que entra e sai nos 15 anos, trazendo cada valor para o dinheiro de hoje (dinheiro de amanhã vale menos). VPL positivo: o projeto paga o investimento e ainda rende a taxa mínima. Negativo: não paga.', ex: 'VPL do projeto conta o investimento; VPL da cooperativa considera o investimento doado pelo PEA.' };
 GLOSS.tma = { ic: '📐', p: 'TMA (taxa mínima de atratividade)', t: 'O rendimento mínimo que o dinheiro investido precisa dar para valer a pena. A Rev. 10 usa 10,62% ao ano acima da inflação: o título do Tesouro (NTN-B, 7,62%) mais 3% de risco.', ex: 'O VPL é calculado com essa taxa.' };
-GLOSS.tir = { ic: '📈', p: 'TIR (taxa interna de retorno)', t: 'A taxa de rendimento do próprio projeto. Só existe quando, em algum momento, o que entra passa do que saiu. Precisa dizer se é ao mês ou ao ano.', ex: 'No caso-base da fábrica não há TIR: o caixa é negativo em todos os anos.' };
-GLOSS.custoNiv = { ic: '🏷️', p: 'Custo nivelado', t: 'O preço que a farinha teria de ter para pagar tudo em 15 anos — operação, impostos, investimento e reposições —, trazido para o dinheiro de hoje.', ex: 'No caso-base, R$ 30.516 por tonelada de farinha, contra uma venda de R$ 3.200.' };
+GLOSS.tir = { ic: '📈', p: 'TIR (taxa interna de retorno)', t: 'A taxa de rendimento do próprio projeto. Só existe quando, em algum momento, o que entra passa do que saiu. Precisa dizer se é ao mês ou ao ano.', ex: 'Sem nenhum ano de caixa positivo, não existe TIR: é por isso que um estudo pode dizer «não há TIR».' };
+GLOSS.custoNiv = { ic: '🏷️', p: 'Custo nivelado', t: 'O preço que a farinha teria de ter para pagar tudo em 15 anos — operação, impostos, investimento e reposições —, trazido para o dinheiro de hoje.', ex: 'Se o custo nivelado passa do preço de venda, cada tonelada vendida perde dinheiro, mesmo com a fábrica cheia.' };
 GLOSS.sobraCaixa = { ic: '💰', p: 'Sobra de caixa', t: 'O que fica no caixa da cooperativa no mês: a venda menos os impostos, todos os gastos e a reserva para trocar o que se gasta. Não conta a depreciação das máquinas doadas, que não sai do caixa.', ex: 'Sobra de caixa não é a sobra que a assembleia divide: essa depende do resultado contábil.' };
 GLOSS.reposicao = { ic: '🔁', p: 'Reserva para reposições', t: 'Dinheiro guardado todo mês para trocar as peças e os equipamentos que se gastam, nos anos certos: o meio do biofiltro, o lavador, o refratário da caldeira, os caminhões, a informática.', ex: 'R$ 3.996.000 em 15 anos: R$ 22.200 por mês.' };
 GLOSS.taxaDest = { ic: '💵', p: 'Taxa de destinação', t: 'Pagamento pelo serviço ambiental de receber o resíduo e dar a ele um destino certo, em vez de ir para o lixo ou para o mar. É paga por tonelada recebida, por quem gera ou por quem financia o serviço, por contrato.', ex: 'A Rev. 10-B usa R$ 2.150 por tonelada de resíduo: cerca de R$ 3,5 milhões por ano.' };
 GLOSS.paridade = { ic: '🚢', p: 'Paridade de importação', t: 'Quanto custaria para a fábrica de ração trazer a farinha de fora, ajustado pela proteína. É o teto do preço: acima dele, ela compra a importada.', ex: 'Média de 10 anos de US$ 1.734,7 a tonelada × R$ 5,40 × 52,8/65 de proteína = R$ 7.614 a tonelada.' };
-GLOSS.montecarlo = { ic: '🎲', p: 'Monte Carlo', t: 'Refazer a conta milhares de vezes, sorteando os números incertos (preço, quantidade, custo) dentro do que é possível, para ver a chance de dar certo ou errado.', ex: 'A Rev. 10 fez 10.000 sorteios: no caso-base, o VPL ficou negativo em todos.' };
+GLOSS.montecarlo = { ic: '🎲', p: 'Monte Carlo', t: 'Refazer a conta milhares de vezes, sorteando os números incertos (preço, quantidade, custo) dentro do que é possível, para ver a chance de dar certo ou errado.', ex: 'A Rev. 10 fez 10.000 sorteios: na Rev. 10-B, o VPL da cooperativa ficou negativo em 29% deles.' };
 GLOSS.nbvt = { ic: '🧪', p: 'N-BVT', t: 'Medida do nitrogênio das bases voláteis: diz quanto o pescado já estragou (o cheiro de amônia). Quanto mais alto, pior a farinha e o odor.', ex: 'Acima de 120 mg por 100 g, a carga de resíduo é recusada.' };
 GLOSS.bombona = { ic: '🛢️', p: 'Bombona', t: 'Tambor de plástico com tampa, de 200 litros, para guardar e transportar o resíduo fechado, com gelo ou ácido, sem cheiro e sem atrair bicho.', ex: 'A coleta da fábrica usa 400 bombonas.' };
 ABAS_GUIA.uprfc = ['♻️', 'Fábrica de farinha', 'UPRFC'];
 TUT.uprfc = [
   { alvo: '.cab', t: 'Para que serve esta aba', x: 'Aqui vocês descobrem quanto custa transformar o resíduo do peixe e do camarão em farinha, óleo, ração e pó de concha, na fábrica de Campos dos Goytacazes, e se a venda paga esse custo.' },
-  { alvo: '.nota.bom, .nota.alerta', t: 'O que o estudo concluiu', x: 'A aba abre na Rev. 10-B, e o selo verde diz por quê: com a farinha no preço de importação e a taxa de destinação paga por contrato, a conta da cooperativa fecha. No caso-base, o selo fica vermelho: a fábrica não se paga.' },
-  { alvo: ctlN(1), t: 'Passo 1: qual estudo', x: 'A Rev. 10-B vende a farinha no preço de importação e recebe 2.150 reais por tonelada de resíduo. O caso-base é a mesma fábrica sem a taxa e com a farinha a 3 reais e 20 o quilo. Tocar num botão volta os preços aos daquele estudo.' },
+  { alvo: '.nota.bom, .nota.alerta', t: 'O que o estudo concluiu', x: 'A aba usa a Rev. 10-B, e o selo verde diz por quê: com a farinha no preço de importação e a taxa de destinação paga por contrato, a conta da cooperativa fecha.' },
+  { alvo: ctlN(1), t: 'Passo 1: o estudo', x: 'A ferramenta usa a Rev. 10-B: a fábrica vende a farinha no preço de importação e recebe 2.150 reais por tonelada de resíduo, por contrato de 15 anos.' },
   { alvo: ctlN(2), t: 'Passo 2: quanto resíduo', x: 'Arrastem a barra ou toquem num botão. 100% é a oferta firme do estudo: cerca de 140 toneladas por mês. Embaixo dá para digitar as toneladas.' },
   { alvo: ctlN(3), t: 'Passo 3: que resíduo e que mês', x: 'Peixe e camarão, como o estudo, ou só peixe, para comparar. No mês de defeso do camarão chega só o peixe. O defeso, pela lei, vai de 28 de janeiro a 30 de abril.' },
   { alvo: ctlN(4), t: 'Passo 4: os preços', x: 'Farinha de peixe, farinha de camarão, óleo, ração e pó de concha. O preço da farinha de peixe é o que mais pesa.' },
@@ -8764,14 +8831,13 @@ TUT.uprfc = [
   { sec: 'pos-uprfc', t: 'Os postos de trabalho', x: 'Os 18 postos e meio, o salário de cada um e a pergunta: cooperado ou funcionário?' },
   { sec: 'inv-uprfc', t: 'Os portões de decisão', x: 'Os dois portões antes de gastar: o uso do solo e o odor.' },
   { sec: 'sen-uprfc', t: 'Preço da farinha e quantidade', x: 'Uma tabela com a sobra de caixa para sete preços e três quantidades, e o VPL pela planilha.' },
-  { sec: 'cen-uprfc', t: 'Os cenários', x: 'Vinte e três cenários do caso-base e quinze da Rev. 10-B.' },
+  { sec: 'cen-uprfc', t: 'Os cenários', x: 'Os quinze cenários da Rev. 10-B.' },
   { sec: 'ris-uprfc', t: 'Os riscos', x: 'O Monte Carlo e as dez premissas mais frágeis.' },
   { sec: 'bli-uprfc', t: 'A blindagem', x: 'Odor, efluente, caldeira, incêndio, alagamento: o que o projeto exige para cada risco.' },
   { sec: 'viv-uprfc', t: 'A Rev. 10-B', x: 'O que torna a fábrica viável, o que o contrato precisa ter e quanto custa o ganho social.' },
   { sec: 'lei-uprfc', t: 'O que a lei exige', x: 'Licenças, certidões e prazos, com a base legal.' },
   { sec: 'soc-uprfc', t: 'Os resultados socioambientais', x: 'Postos, salário, resíduo com destino certo e metano evitado.' },
   { sec: 'pen-uprfc', t: 'As pendências', x: 'O que o estudo ainda precisa resolver, quem e quando.' },
-  { sec: 'r9-uprfc', t: 'Rev. 9 e Rev. 10', x: 'O que mudou do estudo antigo para o novo, e por quê.' },
   { sec: 'mel-uprfc', t: 'O que fazer para melhorar', x: 'Cada cartão mostra quanto a sobra de caixa do mês mudaria com uma ação.' },
   { sec: 'sa-uprfc', t: 'As sobras do ano: três formas de dividir', x: 'Igual, pelas horas ou pelas horas e pontos, lado a lado: toquem na forma. Quem decide é a assembleia.' },
   { alvo: '.guia', t: 'Para levar para a comunidade', x: 'O botão Cartilha desta aba abre o material para imprimir, com os números da tela, exercícios e as respostas.' } ];
@@ -8783,10 +8849,10 @@ function cartUPRFC(){
     '<b>' + uprfcEstTxt() + '</b>, ' + fN(uprfcMPmes(st.ocup / 100), 1) + ' t de resíduo no mês (' + pOc(st.ocup) + ' da oferta firme), ' + (!U.cam ? 'só peixe' : U.mes === 'defeso' ? 'mês de defeso do camarão' : 'mês comum') + ': farinha de peixe a R$ ' + fN(1000 * st.precos.uprfc.farPeixe, 0) + ' a tonelada, resíduo a R$ ' + fN(U.res, 0) + ' a tonelada, taxa de destinação de R$ ' + fN(U.taxa, 0) + ' por tonelada. '
     + 'Base: EVTEAS Rev. 10 da Fábrica de Farinha, Ração e Tratamento de Conchas (novembro de 2026) e as planilhas da Rev. 10 e da Rev. 10-B.'));
   pg.push(cCab(1, '📘', 'O que o estudo concluiu', 'Lição 1')
-    + cIdeia('Na <b>Rev. 10-B</b>, a fábrica é <b>viável para a cooperativa</b>: vende a farinha no preço de importação e recebe uma <b>taxa de destinação</b> por contrato de 15 anos. Sem a taxa (caso-base), a fábrica não se paga.')
-    + cCaixa('👀 As duas contas', cTab(['', 'Caso-base', 'Rev. 10-B'], [['Sobra antes da depreciação, por ano', Mi(Ib.ebitda), Mi(Bb.ebitda)], ['VPL da cooperativa', Mi(Ib.vplC), Mi(Bb.vplC)], ['VPL do projeto', Mi(Ib.vpl), Mi(Bb.vpl)], ['Meses com caixa negativo (36 primeiros)', Ib.mesesNeg, Bb.mesesNeg], ['Fundo de partida', '—', R0(Bb.aporte)]]))
+    + cIdeia('Na <b>Rev. 10-B</b>, a fábrica é <b>viável para a cooperativa</b>: vende a farinha no preço de importação e recebe uma <b>taxa de destinação</b> por contrato de 15 anos. Sem a taxa de destinação, a fábrica não se paga.')
+    + cCaixa('👀 A conta da Rev. 10-B', cTab(['', 'Rev. 10-B'], [['Sobra antes da depreciação, por ano', Mi(Bb.ebitda)], ['VPL da cooperativa', Mi(Bb.vplC)], ['VPL do projeto', Mi(Bb.vpl)], ['Meses com caixa negativo (36 primeiros)', Bb.mesesNeg], ['Fundo de partida', R0(Bb.aporte)]]))
     + cCaixa('🦐 E o camarão?', '<p>Sem o resíduo de camarão, a Rev. 10-B deixa de fechar: o VPL da cooperativa cai para ' + Mi(U10.recalc['b|sopeixe']['VPL coop']) + '.</p>', 'cinza')
-    + cVez(['A fábrica perde R$ 3,58 milhões por ano. Quanto é isso por mês? R$ ' + cBr, 'Na Rev. 10-B, a taxa é de R$ 2.150 por tonelada, para 1.627 toneladas por ano. Quanto se paga por ano? R$ ' + cBr])
+    + cVez(['Na Rev. 10-B, a sobra antes da depreciação é de ' + Mi(Bb.ebitda) + ' por ano. Quanto é isso por mês? R$ ' + cBr, 'Na Rev. 10-B, a taxa é de R$ 2.150 por tonelada, para 1.627 toneladas por ano. Quanto se paga por ano? R$ ' + cBr])
     + cFer('abram «O que o estudo concluiu».'));
   const comp = fechar([P.v0 / Math.max(c.kgTot, 1e-9), (P.varTot - P.v0) / Math.max(c.kgTot, 1e-9), (P.pessoal + c.D.estrutura.modelo[2][2]) / Math.max(c.kgTot, 1e-9), 0], 2, M.cu);
   comp[3] = M.cu - comp[0] - comp[1] - comp[2];
@@ -8835,7 +8901,7 @@ function cartUPRFC(){
       + cIdeia('Abra a ferramenta em <b>nossopeixe.github.io</b>, toque na aba <b>' + G[0] + ' ' + G[1] + '</b> e siga os passos. Na tela, o botão «🎓 Tutorial desta aba» mostra cada passo no lugar certo e lê em voz alta.')
       + '<ol class="c-passos">' + L.slice(0, -1).map(x => '<li><b>' + x.t.replace(/^Passo \d+: /, '').replace(/^./, y => y.toUpperCase()) + '.</b> ' + x.x + '</li>').join('')
       + '<li><b>As seções, de cima para baixo.</b> ' + Sx.map(x => x.t).join(' · ') + '.</li></ol>'); }
-  pg.push(cResp(['Lição 1: cerca de R$ 298 mil por mês (R$ 298.076) · R$ 3.498.050 por ano (cerca de R$ 3,5 milhões)', 'Lição 2: 280 kg · falta R$ 1,80', 'Lição 3: R$ 118.025 · cerca de 64%', 'Lição 4: 32,4 t por semana · R$ 21.000', 'Lição 5: R$ 9.600 · R$ 16.800', 'Lição 6: R$ 189.082 · fica negativo (−R$ 1,4 milhão, cenário B5)', 'Lição 7: certidão de uso do solo e manifestação sobre a área do heliporto · casas e escola perto, na mesma avenida']));
+  pg.push(cResp(['Lição 1: ' + R0(Bb.ebitda / 12) + ' por mês · R$ 3.498.050 por ano (cerca de R$ 3,5 milhões)', 'Lição 2: 280 kg · falta R$ 1,80', 'Lição 3: R$ 118.025 · cerca de 64%', 'Lição 4: 32,4 t por semana · R$ 21.000', 'Lição 5: R$ 9.600 · R$ 16.800', 'Lição 6: R$ 189.082 · fica negativo (−R$ 1,4 milhão, cenário B5)', 'Lição 7: certidão de uso do solo e manifestação sobre a área do heliporto · casas e escola perto, na mesma avenida']));
   return pg; }
 CART_FN.uprfc = cartUPRFC;
 
@@ -8950,9 +9016,9 @@ function divisaoHTML(c){
       + [[0, 'Sem caixa'], [10, '10% das sobras']].concat(p12 > 0 && Math.abs(p12 - 10) > 0.05 ? [[p12, fN(p12, 1) + '% — junta o capital de giro em 12 meses']] : []).map(([v, t]) =>
         '<button type="button" class="op" aria-pressed="' + (Math.abs(cx - v) < 0.05) + '" onclick="ubpCaixa(' + v + ')">' + t + '</button>').join('')
       + passo('div-caixa', { nome:'Porcentagem das sobras para o caixa da cooperativa', get:() => +divGarante().caixa || 0, set:v => { divGarante().caixa = v; }, step:1, min:0, max:50, dec:1, un:'%', curto:true }) + '</div>'; }
-  /* Rev. 30 — as porcentagens: só no modo «em cima do que cada um entregou», e só ao tocar */
+  /* Rev. 52 — as porcentagens: só no modo «Sobre o total das sobras», e só ao tocar */
   const pcts = S.grupos.map(g => fN(g.pct, Math.abs(g.pct - Math.round(g.pct)) < 0.05 ? 0 : 1)).join(' · ');
-  if(modo === 'entregue'){
+  if(modo === 'total'){
     h += '<div class="botoes" style="margin:0 0 10px"><button type="button" class="op" aria-expanded="' + !!COM.divAberto + '" onclick="COM.divAberto=!COM.divAberto;desenharTela()"><span class="e" aria-hidden="true">✏️</span>'
       + (COM.divAberto ? 'Fechar as porcentagens' : 'Mudar as porcentagens <small style="font-weight:400">· agora ' + pcts + '</small>') + '</button>'
       + (COM.divAberto && !ubpRegraAtual(S, 'proposta') ? '<button type="button" class="op" onclick="ubpRegra(\'proposta\')"><span class="e" aria-hidden="true">↺</span>Voltar a 40 · 40 · 10 · 10</button>' : '') + '</div>';
@@ -8960,7 +9026,7 @@ function divisaoHTML(c){
       + passo('div-' + g.id, { nome:'Porcentagem das sobras — ' + DIV_UBP[g.id][1], get:() => (divGarante().grupos.find(x => x.id === g.id) || {}).pct || 0,
           set:v => { const x = divGarante().grupos.find(y => y.id === g.id); if(x) x.pct = v; }, step:5, min:0, max:100, dec:1, un:'%', curto:true }) + '</div>').join('') + '</div>';
   }
-  if(S.normaliza || COM.divAberto) h += soma100(S.soma, { de: 'das sobras',
+  if(S.normaliza || (modo === 'total' && COM.divAberto)) h += soma100(S.soma, { de: 'das sobras', extra: modo === 'total' ? '' : 'As porcentagens se mudam em «Sobre o total das sobras».',
       ajuste: 'Diminuam alguma porcentagem para fechar 100%. ' + (modo === 'total' ? 'Enquanto isso, a ferramenta reparte na proporção dos números digitados.' : 'Enquanto isso, a ferramenta reduz todas na mesma proporção, para nenhum lote passar de 100%.'),
       falta: (modo === 'total' ? 'Enquanto não fecha, a ferramenta reparte na proporção dos números digitados.' : 'O que falta para 100% fica na cooperativa.') + ' Para dividir tudo, aumentem alguma porcentagem.' });
   if(!S.haSobras) return h + nota('alerta', '🔴', 'Neste cenário não há sobras para dividir no mês.');
@@ -9989,6 +10055,12 @@ function sbPlanilha(){
    ================================================================ */
 const SA_ABAS = ['upa', 'upale', 'ups', 'upp', 'upm', 'ubm', 'uprfc', 'barco'];
 const SA_DIAS = 264, SA_HORAS = 8, SA_TIT = 'As sobras do ano: três formas de dividir';
+/* Rev. 52 — fábrica de farinha: os 62 cooperados do primeiro estudo (EVTEAS da Fábrica de Ração, Farinha e Tratamento de Conchas, 2025, seção 4.3,
+   Tabela 29 — 37 no 1º turno e 25 no 2º), somados os dois turnos de cada função. Os pontos são de partida, como nas outras tipologias. */
+const UPRFC62 = [['Planta (farinha)', 4, 10], ['Caldeira (farinha)', 2, 12], ['Ensaque (farinha)', 2, 8], ['Movimentação de cargas (farinha)', 2, 8], ['Laboratório (todas as linhas)', 2, 10],
+  ['Recepção e armazenamento das matérias-primas (ração)', 4, 8], ['Preparação das matérias-primas (ração)', 4, 8], ['Mistura e produção da ração', 4, 10], ['Embalagem e armazenamento final (ração)', 4, 8],
+  ['Recepção e armazenamento das conchas', 4, 8], ['Lavagem e limpeza das conchas', 4, 8], ['Esterilização (conchas)', 4, 10], ['Moagem (conchas)', 4, 10], ['Secagem (conchas)', 4, 10],
+  ['Classificação e armazenamento final (conchas)', 4, 8], ['Motoristas', 4, 8], ['Conselho administrativo', 6, 6]];
 COM.sobAba = {};
 function saModos(){ return SB_MODELOS.filter(m => m[0] !== 'entregue'); }
 /* quantas pessoas a aba tem e como começam repartidas pelas atividades da tipologia */
@@ -9997,7 +10069,8 @@ function saBase(un){
   if(un === 'barco'){ const T = (st.partilha.barco && st.partilha.barco.tripulacao) || [], q = re => T.filter(t => re.test(t.nome)).reduce((s, t) => s + Math.max(0, Math.round(t.qtd)), 0);
     const mestre = q(/^mestre/i), mot = q(/^motorista/i); N = T.reduce((s, t) => s + Math.max(0, Math.round(t.qtd)), 0);
     ns = A.map(a => /^Mestre/.test(a[0]) ? mestre : /^Motorista/.test(a[0]) ? mot : /^Saída de pesca/.test(a[0]) ? Math.max(0, N - mestre - mot) : 0); }
-  else { N = un === 'uprfc' ? Math.round(DATA.uprfc.estudo.postos) : Math.max(0, Math.round(st.folha[un].nCoop));
+  else if(un === 'uprfc') return { N: UPRFC62.reduce((a, x) => a + x[1], 0), L: UPRFC62.map(([nome, n, p]) => ({ nome, n, d: SA_DIAS, h: SA_HORAS, p })) };   /* Rev. 52 */
+  else { N = Math.max(0, Math.round(st.folha[un].nCoop));
     const k = A.length, b = k ? Math.floor(N / k) : 0, r = k ? N - b * k : 0; ns = A.map((a, i) => b + (i < r ? 1 : 0)); }
   return { N, L: A.map((a, i) => ({ nome: a[0], n: ns[i], d: SA_DIAS, h: SA_HORAS, p: a[1] })) }; }
 /* enquanto ninguém mexe, a lista segue a aba (nº de cooperados, modelo da UPA, tripulação do barco) */
@@ -10039,10 +10112,17 @@ function saLei(un){
   return nota('lei', '⚖️', 'As ' + T('sobras', 'sobras') + ' voltam para cada cooperado na proporção das operações que ele fez com a cooperativa'
     + (un === 'uprfc' ? '' : ' — aqui, o trabalho —') + ', <b>salvo decisão diferente da Assembleia Geral</b> (Lei 5.764/71, art. 4º, VII). Por isso, dividir igual para todos precisa de decisão da assembleia. '
     + 'Antes, a lei manda separar 10% para o Fundo de Reserva e 5% para o FATES (art. 28) — o valor acima já está sem eles. Quem decide o destino das sobras do ano é a Assembleia Geral Ordinária (art. 44, II), e a forma escolhida vai para o estatuto ou o regimento interno.'
-    + (un === 'uprfc' ? ' <b>Na fábrica:</b> no estudo, os ' + fN(DATA.uprfc.estudo.postos, 1) + ' postos de trabalho são de empregados, e empregado recebe salário, não sobras. A conta acima mostra a divisão se esses postos forem de cooperados. '
+    + (un === 'uprfc' ? ' <b>Na fábrica:</b> a divisão acima parte dos <b>62 cooperados do primeiro estudo</b> (EVTEAS de 2025, Tabela 29: 37 no 1º turno e 25 no 2º, nas linhas de farinha, ração e conchas). '
+      + 'A conta do mês continua a da Rev. 10-B, que contrata ' + fN(DATA.uprfc.estudo.postos, 1) + ' postos com carteira: quem for empregado recebe salário, não sobras. '
+      + 'Os 62 do primeiro estudo incluem 4 motoristas e 6 do conselho administrativo; pela regra da aba «Divisão das sobras», motorista e diretor não são funções de cooperado — se for o caso, zerem essas duas linhas. '
       + 'Pela lei, a forma natural aqui é pelo resíduo que cada cooperado entrega (art. 4º, VII); o resultado do resíduo de quem não é cooperado vai para o FATES (art. 87). '
       + 'Na contabilidade, a depreciação das máquinas doadas deixa o resultado do ano negativo: só há sobras para dividir se o contador registrar a doação de um jeito que compense a depreciação (pendências P-08 e P-21 do estudo).' : '')
     + (un === 'barco' ? ' <b>No barco:</b> só recebe quem é cooperado. Se o barco não for de cooperado, a sobra fica com o dono, como mostra o resultado lá em cima. O que cada pessoa ganha maré a maré é a partilha; aqui é só a sobra do ano.' : '')); }
+/* Rev. 52 — na fábrica, a quarta forma: pelo resíduo que cada cooperado entrega (a operação dele com a cooperativa, art. 4º, VII) */
+function saResiduoT(){ return U10.oferta.anoProc * Math.max(0, COM.ocup.uprfc == null ? 100 : COM.ocup.uprfc) / 100 * Math.max(0, COM.uprfc.coop) / 100; }
+function saResiduoHTML(V){ const t = saResiduoT(); if(!(t > 0) || !(V > 0)) return '';
+  return nota('', '♻️', '<b>Quarta forma, a natural para a fábrica: pelo resíduo entregue.</b> Os cooperados entregam cerca de ' + fN(t, 0) + ' t de resíduo por ano (' + fN(COM.uprfc.coop, 0) + '% do que a fábrica processa). '
+    + 'Dividindo as sobras por isso, cada tonelada entregue vale <b>' + R2(V / t) + '</b>: quem entregou 10 t no ano recebe ' + R2(10 * V / t) + '. Nenhuma das quatro formas muda a viabilidade: elas só mudam quem recebe quanto.'); }
 function sobrasAbaHTML(un, c){
   const G = saEstado(un), V = saValor(un), M = saModos(), fab = un === 'uprfc', barco = un === 'barco';
   const nT = G.L.reduce((a, r) => a + Math.max(0, Math.round(r.n)), 0);
@@ -10065,6 +10145,7 @@ function sobrasAbaHTML(un, c){
     + '</div></div>';
   const ver = saVeredito(un, G, V, Cm);
   h += '<div class="veredito sa-ver"><span class="sinal" aria-hidden="true">🤝</span><div><p class="frase" style="margin:0">' + ver + '</p></div></div>';
+  if(fab) h += saResiduoHTML(V);   /* Rev. 52 */
   h += '<div class="rolagem"><table class="tab sob-tab sa-tab"><thead><tr><th>Atividade</th><th class="v">Pessoas</th><th class="v">Horas no ano, cada</th><th class="v">Pontos</th>'
     + M.map(([k, ic, t]) => '<th class="v' + cl(k) + '">' + ic + ' ' + SA_CURTO[k] + '<br><small>cada pessoa, no ano</small></th>').join('') + '</tr></thead><tbody>'
     + G.L.map((r, i) => '<tr><td class="larga" data-r="Atividade"><b>' + esc(r.nome) + '</b></td><td class="v num" data-r="Pessoas">' + fN(Math.max(0, Math.round(r.n))) + '</td>'
@@ -10075,7 +10156,7 @@ function sobrasAbaHTML(un, c){
     + (saCentavo(C3) ? '<p class="dica" style="margin-top:4px">Os centavos que sobram da divisão vão para os primeiros da lista, para a soma fechar: por isso, numa mesma atividade, alguns recebem 1 centavo a menos que o valor da tabela.</p>' : '');
   if(G.mexeu && G.N > 0 && nT !== G.N)
     h += '<p class="soma100 ' + (nT > G.N ? 'passou' : 'falta') + '" role="status">' + (nT > G.N ? '🔴' : '🟡') + ' A soma das pessoas (' + fN(nT) + ') não bate com '
-      + (barco ? 'a tripulação da partilha' : fab ? 'os postos do estudo' : 'os cooperados da aba') + ' (' + fN(G.N) + '). Confiram em «Mudar pessoas, horas e pontos de cada atividade».</p>';
+      + (barco ? 'a tripulação da partilha' : fab ? 'os 62 cooperados do primeiro estudo' : 'os cooperados da aba') + ' (' + fN(G.N) + '). Confiram em «Mudar pessoas, horas e pontos de cada atividade».</p>';
   const ativos = G.L.filter(r => r.n > 0), mesmas = ativos.length > 1 && ativos.every(r => Math.abs(r.d * r.h - ativos[0].d * ativos[0].h) < 1e-9);
   if(mesmas) h += '<p class="dica">Com todos trabalhando as mesmas horas, <b>«pelas horas» dá o mesmo que «igual para todos»</b>. Mudem as horas de uma atividade em «Mudar pessoas, horas e pontos de cada atividade» para ver a diferença.</p>';
   const it = (rot, html) => '<div class="item"><span>' + rot + '</span>' + html + '</div>';
@@ -10086,7 +10167,7 @@ function sobrasAbaHTML(un, c){
       + it('Horas por dia', passo('sa-' + un + '-h' + i, { nome: 'Horas por dia — ' + r.nome, get: () => saEstado(un).L[i].h, set: v => saMuda(un, i, 'h', v), step: 1, min: 0, max: 24, dec: 1, un: 'h', curto: true }))
       + it('Pontos', passo('sa-' + un + '-p' + i, { nome: 'Pontos — ' + r.nome, get: () => saEstado(un).L[i].p, set: v => saMuda(un, i, 'p', v), step: 1, min: 0, max: 1000, dec: 0, curto: true }))
       + '</div>').join('')
-    + '<p class="dica"><b>Ponto de partida para a conversa:</b> ' + (barco ? 'a tripulação da partilha' : fab ? 'os postos do estudo' : 'os cooperados da aba') + ' repartidos pelas atividades, ' + fN(SA_DIAS) + ' dias no ano (22 por mês) e ' + SA_HORAS + ' horas por dia para todos, '
+    + '<p class="dica"><b>Ponto de partida para a conversa:</b> ' + (barco ? 'a tripulação da partilha' : fab ? 'os 62 cooperados do primeiro estudo' : 'os cooperados da aba') + ' repartidos pelas atividades, ' + fN(SA_DIAS) + ' dias no ano (22 por mês) e ' + SA_HORAS + ' horas por dia para todos, '
       + 'e os pontos de partida da aba «Divisão das sobras» (o trabalho mais pesado ou de mais responsabilidade vale mais por hora). Quem decide quantas pessoas, quantas horas e quantos pontos é a assembleia.</p>'
     + (G.mexeu ? '<div class="botoes"><button type="button" class="lapis" onclick="saVolta(\'' + un + '\')">↺ Voltar à partida</button></div>' : '')
     + '</div></details>';
@@ -10102,14 +10183,15 @@ function cSobrasAba(un){
   const lin = G.L.map((r, i) => [esc(r.nome), fN(Math.max(0, Math.round(r.n))), sbH(r.p)].concat(M.map(([k]) => r.n > 0 ? saVal(C3[k].R[i]) : '—')));
   lin.push(['<b>Total</b>', '<b>' + fN(G.L.reduce((a, r) => a + Math.max(0, Math.round(r.n)), 0)) + '</b>', ''].concat(M.map(([k]) => '<b>' + (C3[k].ok ? R2(C3[k].total) : '—') + '</b>')));
   const hs = [...new Set(G.L.filter(r => r.n > 0).map(r => r.d * r.h))];
+  const longa = G.L.length > 12;   /* a fábrica tem 17 funções: sem a ideia e a lei, a página cabe */
   return cCab('', '🤝', SA_TIT, 'Quem decide é a assembleia')
-    + cIdeia('As <b>sobras</b> do ano são o que fica depois de pagar tudo, já sem os 10% do Fundo de Reserva e os 5% do FATES. A assembleia decide como dividir: <b>igual para todos</b>, <b>pelas horas</b> ou <b>pelas horas e pelos pontos</b> de cada atividade.')
+    + (longa ? '' : cIdeia('As <b>sobras</b> do ano são o que fica depois de pagar tudo, já sem os 10% do Fundo de Reserva e os 5% do FATES. A assembleia decide como dividir: <b>igual para todos</b>, <b>pelas horas</b> ou <b>pelas horas e pelos pontos</b> de cada atividade.'))
     + (V > 0 ? cCaixa('👀 ' + (un === 'uprfc' ? 'Sobras do ano para os cooperados' : un === 'barco' ? 'Sobras do ano do barco' : 'Sobras do ano') + ': ' + R2(V) + ' — o que cada pessoa recebe no ano',
         cTab(['Atividade', 'Pessoas', 'Pontos', '🟰 Igual', '⏱️ Horas', '⭐ Horas × pontos'], lin, -1, 'c-tab-mini')
         + '<p>' + (hs.length === 1 ? 'Todos com ' + sbH(hs[0]) + ' horas no ano (ponto de partida): por isso «pelas horas» dá o mesmo que «igual». ' : 'Cada atividade com as suas horas no ano. ')
-        + (un === 'uprfc' ? 'No estudo, os postos da fábrica são de empregados, e empregado não entra nas sobras.' : '') + '</p>')
+        + (un === 'uprfc' ? 'São os 62 cooperados do primeiro estudo (2025, Tabela 29), nos dois turnos.' : '') + '</p>')
       : cCaixa('🔴 Sem sobras no ano', '<p>Com os números de agora, a unidade fecha o ano no vermelho: não há sobras para dividir. A perda é coberta pelo Fundo de Reserva e, se ele não bastar, rateada entre os cooperados (Lei 5.764/71, art. 89).</p>'))
-    + cCaixa('⚖️ A lei', '<p>As sobras voltam na proporção do que cada um fez com a cooperativa, salvo decisão diferente da Assembleia Geral (Lei 5.764/71, art. 4º, VII); antes, 10% para a Reserva e 5% para o FATES (art. 28). A Assembleia Geral Ordinária decide o destino das sobras (art. 44, II).</p>', 'cinza')
+    + (longa ? '' : cCaixa('⚖️ A lei', '<p>As sobras voltam na proporção do que cada um fez com a cooperativa, salvo decisão diferente da Assembleia Geral (Lei 5.764/71, art. 4º, VII); antes, 10% para a Reserva e 5% para o FATES (art. 28). A Assembleia Geral Ordinária decide o destino das sobras (art. 44, II).</p>', 'cinza'))
     + (G.L.length > 10 ? '' : cVez(['Sobras de R$ 120.000 no ano para 10 pessoas, igual para todos: R$ ' + cBr + ' cada.',
         '4 pessoas com 2.000 horas e 6 com 1.000 horas no ano. Quanto vale a hora? R$ ' + cBr + ' Cada uma das 4 recebe R$ ' + cBr + ' e cada uma das 6, R$ ' + cBr]))   /* a fábrica tem 13 atividades: a página não tem lugar para o «Sua vez» */
     + cFer('abram «' + SA_TIT + '», no fim da aba.'); }
@@ -10456,6 +10538,8 @@ function errataHTML(){ const E = ERRATA, g = fechar([E.cu, E.imp], 2), sp = fech
     + '<li><b>Página 8 (lição 6)</b> — os ' + fP(E.aliq, 2) + ' de impostos valem para a venda do peixe (' + R0(E.vendas) + '). O frete (' + R0(E.acess) + ') paga só ' + fP(E.aliqA, 2) + '. Por isso o total é ' + R0(E.ded) + ', e não ' + fP(E.aliq, 2) + ' de tudo.</li></ul>'
     + '<p class="dica">A cartilha geral é da Rev. 14 e ainda não fala da criação de mariscos nem das devolutivas de novembro. As <b>cartilhas de cada aba</b>, logo abaixo, são geradas pela própria ferramenta: usam os números da tela, com as somas fechadas. Se a apostila impressa na oficina era outra, mandem as páginas para conferência.</p></div></details>'; }
 
+/* Rev. 52 — a energia de cada unidade já abre com a placa escolhida (cobrindo o consumo: taxa mínima) */
+['upa', 'ubp', 'upp', 'ubm', 'upale', 'ups'].forEach(u => { if(COM.energia[u]) aplicarEnergia(u); });
 /* ---------------- início ---------------- */
 if(HAS_DOM && document.getElementById('tela')){
   aplicarLetra(); irPara('upa');
