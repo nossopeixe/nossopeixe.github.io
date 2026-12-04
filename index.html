@@ -3,10 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Quanto custa o nosso peixe? — Rev. 62 Comunidade</title>
+<title>Quanto custa o nosso peixe? — Rev. 63 Comunidade</title>
 <style>
 /* ================================================================
-   REV. 62 COMUNIDADE — versão para pescadores e aquicultores
+   REV. 63 COMUNIDADE — versão para pescadores e aquicultores
    Mesmo motor de cálculo da Rev. 14 técnica. Muda a apresentação:
    letras grandes, ícones, frases simples, botão de ouvir.
    ================================================================ */
@@ -891,14 +891,14 @@ details.sob-hist{margin-top:8px}
       <span class="logo" aria-hidden="true">🐟</span>
       <div>
         <h1>Quanto custa o nosso peixe?</h1>
-        <p>Custo de 1 kg, preço de venda e sobras — ferramenta da comunidade · PEA Pescarte · Rev. 62</p>
+        <p>Custo de 1 kg, preço de venda e sobras — ferramenta da comunidade · PEA Pescarte · Rev. 63</p>
       </div>
     </div>
     <div class="util">
       <button type="button" onclick="mudarLetra(-1)" aria-label="Diminuir as letras">A−</button>
       <button type="button" onclick="mudarLetra(1)" aria-label="Aumentar as letras">A+</button>
       <button type="button" onclick="imprimir()">🖨️ Imprimir</button>
-      <a id="bt-baixar-tudo" href="index.html" download="Quanto_custa_o_nosso_peixe_Rev62_completo.html" hidden title="Baixar a ferramenta completa num arquivo só, para usar sem internet">⬇️ Baixar tudo (HTML)</a>
+      <a id="bt-baixar-tudo" href="index.html" download="Quanto_custa_o_nosso_peixe_Rev63_completo.html" hidden title="Baixar a ferramenta completa num arquivo só, para usar sem internet">⬇️ Baixar tudo (HTML)</a>
     </div>
   </div>
   <nav class="abas" role="tablist" aria-label="Telas da ferramenta">
@@ -914,7 +914,7 @@ details.sob-hist{margin-top:8px}
     <button type="button" role="tab" id="aba-cadastro" onclick="irPara('cadastro')"><span class="ic" aria-hidden="true">🪪</span><b><span class="longo">Cadastro de cooperados</span><span class="curto">Cadastro</span></b><small>por tipologia</small></button>
     <button type="button" role="tab" id="aba-sobras" onclick="irPara('sobras')"><span class="ic" aria-hidden="true">🤝</span><b><span class="longo">Divisão das sobras</span><span class="curto">Sobras</span></b><small>entre quem trabalha</small></button>
     <button type="button" role="tab" id="aba-aprender" onclick="irPara('aprender')"><span class="ic" aria-hidden="true">📚</span><b><span class="longo">Aprender</span><span class="curto">Aprender</span></b><small>palavras e atividades</small></button>
-    <button type="button" role="tab" id="aba-uprfc" onclick="irPara('uprfc')"><span class="ic" aria-hidden="true">♻️</span><b><span class="longo">Fábrica de farinha</span><span class="curto">Farinha</span></b><small>UPRFC</small></button>
+    <button type="button" role="tab" id="aba-uprfc" onclick="irPara('uprfc')"><span class="ic" aria-hidden="true">♻️</span><b><span class="longo">Fábrica de farinha (parcial)</span><span class="curto">Farinha (parcial)</span></b><small>UPRFC</small></button>
   </nav>
 </header>
 
@@ -948,6 +948,7 @@ details.sob-hist{margin-top:8px}
       <li>UPM Arraial do Cabo (Rev. 16): Projeção Econômica UPM Rev. 18 (Anexos 1, 3, 4, 6 e 7) e EVTEAS UPM Rev. 2 (dez/2024). Mês-tipo = 1/12 do ano cheio de colheita (meses 7 a 18 da DRE): com a OCB fora, 12 meses-tipo reproduzem a coluna «acumulado últimos 12 meses» (sobras de R$ 2.869.963,34) com diferença menor que R$ 1 no ano. Vieira e ostra por dúzia, mexilhão por kg.</li>
       <li>UPM — escolhas da ferramenta: embalagem (R$ 67.070,40 no ano) repartida na proporção das vendas; estrutura (pessoal, combustível, manutenção, depreciação, OCB) rateada pelas longlines de cada marisco (36 · 20 · 16), não por unidade vendida; combustível, manutenção, EPI, refeições e laboratório como gastos fixos (o manejo é diário com qualquer colheita); sementes, embalagem, mexilhoneiras, limpeza e energia como gastos que crescem com a colheita. PIS de 1% sobre a folha total e encargo de 9% só sobre a cooperada, como no Anexo 4. ICMS de 20% na vieira e na ostra e de 7% no mexilhão, mais 0,65% de PIS. OCB com cooperativista e taxa de manutenção, sobre o investimento fixo (R$ 6.553.799,53). Fundos separados sobre o resultado do ano (a planilha separa mês a mês).</li>
       <li>UPM — «Quando entra o dinheiro?»: as quantidades do ano repartidas mês a mês no ritmo da DRE (vieira em 5 meses, ostra em 6, mexilhão em todos, com meses de meia colheita; sementes compradas no 7º mês da lista). A soma dos 12 meses é igual a 12 meses-tipo.</li>
+      <li>Rev. 63 — <b>a Fábrica de farinha marcada como parcial</b> (pedido do Rafael). O nome da aba passa a ser «Fábrica de farinha (parcial)» na barra de abas, no cabeçalho, no guia das abas, nas cartilhas e na lista das sobras, e a aba abre com uma nota: a base técnica é o EVTEAS Rev. 10, mas a ração com a farinha da fábrica, o preço justo, a meta dos cooperados e as quatro alavancas ainda não têm estudo completo; ficam de fora o investimento na linha de ração maior, o registro da ração no MAPA e os preços de mercado ainda sem fonte. Nenhum número mudou.</li>
       <li>Rev. 62 — <b>a fábrica de farinha com R$ 1.500 por mês para cada cooperado e a ração no preço justo</b> (pedido do Rafael, com o prompt mestre da Rev. 62; caminho escolhido: «Taxa + 8% de farinha»). A ração passa a abrir no <b>preço justo</b>: o menor que deixa, em média, R$ 1.500 por mês para cada um dos 62 cooperados, já sem o Fundo de Reserva e o FATES, sem passar do que as criações de tilápia pagam (R$ 3,30) e sem ficar abaixo do que paga tudo. Quatro alavancas, trocáveis: todo o resíduo comprado de cooperados (o estudo conta 30%), a taxa de destinação de R$ 2.150 por tonelada (a proposta do estudo, por contrato), 8% de farinha na ração (329 t por mês, 94% do que as 6 criações do PEA compram) e o óleo de peixe a R$ 6,71 o kg (valor de exportação do Brasil, jan/2025). Resultado: ração a <b>R$ 3,20 o kg</b> (R$ 0,10 abaixo do que as criações pagam), sobra de caixa de R$ 112.849 no mês e <b>R$ 1.547 por mês para cada cooperado</b>. Nova seção «A meta: R$ 1.500 por mês para cada cooperado», com o efeito de cada alavanca; cartões do preço justo e de quanto fica para cada cooperado. A aba da Fábrica de farinha vai para o fim da barra de abas.</li>
       <li>Rev. 61 — <b>o link da Aquaculture Brasil vai para as formas de dividir as sobras</b> (pedido do Rafael). Sai do alto das abas (embaixo dos botões do tutorial e da cartilha, no Aprender e no Cadastro) e entra logo abaixo dos botões «Como dividir?»: na seção «As sobras do ano: as formas de dividir» de cada tipologia e na aba «Divisão das sobras». Na Fábrica de farinha, a seção das etapas passa a «Como se faz a farinha, a ração e o tratamento de conchas», e a quarta etapa, a «Tratamento de conchas». Nenhum número mudou.</li>
       <li>Rev. 60 — <b>«Como se faz…» na mesma posição em todas as tipologias</b> (pedido do Rafael). Em toda aba, a primeira seção é «Para onde vai o dinheiro…» e a segunda, «Como se faz…». Mudou a ordem só em duas abas: nas Sementes de moluscos, as etapas passam para antes de «As três sementes e quem compra»; na Fábrica de farinha, «A fábrica: só peixe, e a farinha vira ração» passa para depois das etapas. O tutorial segue a nova ordem. Nenhum número mudou.</li>
@@ -5146,7 +5147,7 @@ function whatsComunidade(){
     + '\nQuilos vendáveis: ' + pescKgApp(R.vendavel) + '\nPreço mínimo: ' + fB2(R.minimo) + '/kg' + '\nPreço sugerido: ' + fB2(R.sugerido) + '/kg'
     + (R.benefKg > 0 ? '\n\n*Se for beneficiado* (+' + fB2(R.benefKg) + '/kg de mão de obra, energia, água, ingredientes, higienização e embalagem)'
         + '\nPreço mínimo integrado: ' + fB2(R.minimoInt) + '/kg' + '\nPreço sugerido integrado: ' + fB2(R.sugeridoInt) + '/kg' : '')
-    + '\n\nCalculado com as contas do app Preço Justo — Pescador (Pescarte).' + '\nConferido na ferramenta da comunidade — Rev. 62.';
+    + '\n\nCalculado com as contas do app Preço Justo — Pescador (Pescarte).' + '\nConferido na ferramenta da comunidade — Rev. 63.';
   COM.msgPesc = ''; window.open('https://wa.me/?text=' + encodeURIComponent(msg), '_blank', 'noopener'); }
 
 function resultadoPescador(){
@@ -6068,7 +6069,7 @@ if(HAS_DOM) document.addEventListener('keydown', e => { if(!COM.tut) return; if(
    a tela nunca mostram valores diferentes.
    ================================================================ */
 COM.cart = null;
-const CART_REV = 'Rev. 62';
+const CART_REV = 'Rev. 63';
 /* PDFs prontos, com os valores do estudo, publicados na pasta cartilhas/ do site (só aparecem quando a ferramenta é aberta pela internet) */
 const CART_ARQ = { upa: 'Cartilha_aba_Criacao_de_tilapia', ubp: 'Cartilha_aba_Beneficiamento', upm: 'Cartilha_aba_Criacao_de_mariscos', pescador: 'Cartilha_aba_Minha_pescaria', barco: 'Cartilha_aba_Barco_de_pesca' }, CART_PDF_DATA = '11/11/2026';
 const cartNoSite = () => HAS_DOM && /^https?:$/.test(location.protocol);
@@ -8496,8 +8497,12 @@ function seloUPRFC(){ const R = uprfcRacao(), v = st.precos.uprfc.racao, upa = u
     + (J.fecha ? '' : '<b>Com as escolhas de agora, a meta só fecharia com a ração a ' + (isFinite(J.meta) ? R2(J.meta) : 'mais de ' + R2(upa)) + ', acima do que as criações pagam.</b> Vejam «A meta: R$ 1.500 por mês para cada cooperado».')); }
 function telaUPRFC(){
   uprfcPrecoAuto();
-  let h = cabecalho('♻️', 'Fábrica de farinha e ração — UPRFC', 'Quanto custa transformar o resíduo do peixe — carcaça, cabeça, espinha, pele e vísceras — em farinha, e a farinha em ração para tilápia, na fábrica de Campos dos Goytacazes; e por quanto a ração precisa ser vendida para pagar tudo.'
+  let h = cabecalho('♻️', 'Fábrica de farinha e ração (parcial) — UPRFC', 'Quanto custa transformar o resíduo do peixe — carcaça, cabeça, espinha, pele e vísceras — em farinha, e a farinha em ração para tilápia, na fábrica de Campos dos Goytacazes; e por quanto a ração precisa ser vendida para pagar tudo.'
     + munisHTML('uprfc', 'O resíduo vem dos sete municípios do PEA Pescarte, por coleta diária em caminhão isotérmico.'), 'cab-uprfc');
+  /* Rev. 63 — estudo parcial */
+  h += nota('atencao', '📌', '<b>Por que «parcial»?</b> Esta aba junta a base técnica do EVTEAS Rev. 10 (oferta de resíduo, processo, balanços, odor, efluentes, postos e gastos) com escolhas da ferramenta que ainda não têm estudo completo: '
+    + 'a ração feita com a farinha da fábrica, o preço justo, a meta de ' + R0(UPRFC_META) + ' por cooperado e as quatro alavancas. Ficam de fora o investimento na linha de ração maior, o registro da ração no MAPA e os preços de mercado ainda sem fonte (ração, farelo de soja e pó de concha). '
+    + 'Usem os números como ordem de grandeza para a conversa, não como projeção fechada.');
   h += seloUPRFC();
   h += passos(['Escolham quanto resíduo a fábrica processa e quanto de farinha vai na ração.', 'Confiram o preço da ração, o resíduo, a lenha, a taxa de destinação e a energia.', 'Olhem a balança e os cartões: sobra ou falta dinheiro no mês? E abram «A meta: R$ 1.500 por mês para cada cooperado».']);
   h += guiaAba('uprfc');
@@ -8900,7 +8905,7 @@ GLOSS.paridade = { ic: '🚢', p: 'Paridade de importação', t: 'Quanto custari
 GLOSS.montecarlo = { ic: '🎲', p: 'Monte Carlo', t: 'Refazer a conta milhares de vezes, sorteando os números incertos (preço, quantidade, custo) dentro do que é possível, para ver a chance de dar certo ou errado.', ex: 'Com 10.000 sorteios, dá para dizer em quantos o resultado fica negativo.' };
 GLOSS.nbvt = { ic: '🧪', p: 'N-BVT', t: 'Medida do nitrogênio das bases voláteis: diz quanto o pescado já estragou (o cheiro de amônia). Quanto mais alto, pior a farinha e o odor.', ex: 'Acima de 120 mg por 100 g, a carga de resíduo é recusada.' };
 GLOSS.bombona = { ic: '🛢️', p: 'Bombona', t: 'Tambor de plástico com tampa, de 200 litros, para guardar e transportar o resíduo fechado, com gelo ou ácido, sem cheiro e sem atrair bicho.', ex: 'A coleta da fábrica usa 400 bombonas.' };
-ABAS_GUIA.uprfc = ['♻️', 'Fábrica de farinha e ração', 'UPRFC'];
+ABAS_GUIA.uprfc = ['♻️', 'Fábrica de farinha e ração (parcial)', 'UPRFC'];   /* Rev. 63 */
 TUT.uprfc = [
   { alvo: '.cab', t: 'Para que serve esta aba', x: 'Aqui vocês descobrem quanto custa transformar o resíduo do peixe em farinha, e a farinha em ração para tilápia, na fábrica de Campos dos Goytacazes, e por quanto a ração precisa ser vendida para pagar tudo.' },
   { alvo: '.nota.bom, .nota.atencao', t: 'A fábrica em uma frase', x: 'Só peixe, e a farinha vira ração. A nota mostra o preço justo da ração, quanto fica para cada cooperado e o que as criações de tilápia pagam.' },
@@ -9621,7 +9626,7 @@ const CC_TIPOS = [
   ['upa38', '🐟', 'UPA', 'Criação de tilápia (38 postos)'],
   ['upale', '🐠', 'UPALE', 'Produção de alevinos'],
   ['ubp', '🏭', 'UBP-M', 'Beneficiamento'],
-  ['uprfc', '♻️', 'UPRFC', 'Fábrica de farinha'],
+  ['uprfc', '♻️', 'UPRFC', 'Fábrica de farinha (parcial)'],
   ['upp', '🍤', 'UPP', 'Produtos prontos'],
   ['upm', '🐚', 'UPM', 'Criação de mariscos'],
   ['ups', '🐚', 'UPS', 'Sementes de moluscos'],
