@@ -3147,12 +3147,14 @@ function notaVoz(v){ const n = (v.name || '') + ' ' + (v.voiceURI || ''); let p;
   if(/pt[-_]BR/i.test(v.lang)) p = 100; else if(/^pt/i.test(v.lang)) p = 40; else return -1;
   if(/natural|neural|online|premium|enhanced|aprimorad|siri/i.test(n)) p += 50;
   if(/google/i.test(n)) p += 30;
-  if(/francisca|thalita|antonio|luciana|felipe|fernanda|vit[oó]ria|camila|let[ií]cia|donato|brenda|elza|giovanna|humberto|j[uú]lio|leila|manuela|nicolau|val[eé]ria|yara/i.test(n)) p += 15;
+  /* Rev. 53 — a voz feminina primeiro: mais humana e com mais fluidez (pedido da comunidade). A do Google em português do Brasil é feminina. */
+  if(/francisca|thalita|luciana|fernanda|vit[oó]ria|camila|let[ií]cia|brenda|elza|giovanna|leila|manuela|val[eé]ria|yara|raquel|luiza|joana|google/i.test(n)) p += 40;
+  else if(/antonio|ant[oô]nio|felipe|donato|humberto|j[uú]lio|nicolau|daniel|f[aá]bio|ricardo|duarte|cristiano/i.test(n)) p -= 40;
   if(/espeak|compact|\bmaria\b|\bdaniel\b|heloisa/i.test(n)) p -= 25;
   return p; }
 function escolherVoz(){ if(!VOZ.ok) return; let L = []; try{ L = speechSynthesis.getVoices() || []; }catch(e){}
-  /* Rev. 53 — voz que falhou não volta; depois de uma falha, a voz do próprio aparelho (não a da internet) passa na frente */
-  const vs = L.filter(v => !VOZ.ruins.has(v.voiceURI || v.name)).map(v => { const n = notaVoz(v); return [n < 0 ? -1 : n + (VOZ.ruins.size && v.localService ? 80 : 0), v]; })
+  /* Rev. 53 — a voz que deu erro nesta fala fica de fora; a próxima é a melhor que sobra (a feminina primeiro) */
+  const vs = L.filter(v => !VOZ.ruins.has(v.voiceURI || v.name)).map(v => [notaVoz(v), v])
     .filter(x => x[0] >= 0).sort((a, b) => b[0] - a[0]);
   VOZ.voz = vs.length ? vs[0][1] : null; }
 /* o texto como se fala: sem emoji, com R$, toneladas, quilos e siglas por extenso, e pausas no lugar dos parênteses */
@@ -3182,8 +3184,8 @@ function paraFala(t){ const mi = (n, neg) => (neg ? 'menos ' : '') + n + (/^1(,0
     .replace(/\bEBITDA\b/g, 'ebítida').replace(/\bPEA\b/g, 'pê é a').replace(/CO₂/g, 'gás carbônico')
     .replace(/\s*\(([^()]*)\)/g, ', $1,').replace(/«|»|"/g, '').replace(/\s+,/g, ',').replace(/,\s*(,\s*)+/g, ', ').replace(/,\s*([.!?:;])/g, '$1').replace(/\s{2,}/g, ' ').trim(); }
 /* frase por frase: pausas naturais, e o Chrome não corta a fala longa no meio (sem lookbehind: funciona em iPhone antigo).
-   Rev. 53 — pedaços de até 180 letras (cerca de 11 segundos): a voz do Google no Chrome parava sozinha perto dos 15 segundos */
-function frasesFala(t){ const out = []; let cur = '', MX = 180;
+   Rev. 53 — pedaços de até 220 letras, como antes: menos pausas, mais fluidez */
+function frasesFala(t){ const out = []; let cur = '', MX = 220;
   const junta = p => { p = p.trim(); if(!p) return; if(cur && (cur + ' ' + p).length > MX){ out.push(cur); cur = p; } else cur = cur ? cur + ' ' + p : p; };
   paraFala(t).replace(/([.!?…;:])\s+/g, '$1\u0001').split('\u0001').forEach(f => {
     if(f.length > MX) f.replace(/,\s+/g, ',\u0001').split('\u0001').forEach(g => { if(g.length > MX) g.split(/\s+/).forEach(junta); else junta(g); }); else junta(f); });
@@ -3193,8 +3195,8 @@ else if(typeof document !== 'undefined') document.documentElement.classList.add(
 /* Rev. 53 — o 🔊 Ouvir que às vezes não falava. Causas conhecidas, cada uma com o seu remédio:
    (1) no Chrome, falar logo depois de cancelar às vezes não sai nada: quando havia fala, espera 150 ms;
    (2) a fala fica «pausada» depois de trocar de aba ou o celular dormir: resume() antes de falar;
-   (3) as vozes da internet (Google, «Natural» do Edge) falham quando a rede oscila: se der erro, ou se em 4 s a
-       fala não começar, troca para a próxima voz — de preferência a do aparelho — e continua da frase em que parou;
+   (3) as vozes da internet (Google, «Natural» do Edge) podem dar erro quando a rede oscila: só no erro, troca para a
+       próxima voz (a feminina primeiro) e continua da frase em que parou; a cada fala nova, a melhor voz volta;
    (4) o Chrome perde as falas que ninguém guarda: ficam em VOZ.fila até acabar;
    (5) uma fala antiga não volta depois de cancelada: cada fala tem um número (VOZ.id).
    Sem fala na fila, fala na hora — no iPhone a primeira fala precisa sair no próprio toque. */
@@ -3202,6 +3204,7 @@ const falando = () => VOZ.ok && (VOZ.esperando || speechSynthesis.speaking || sp
 function calar(){ VOZ.id++; VOZ.esperando = false; VOZ.fila = []; if(VOZ.ok) try{ speechSynthesis.cancel(); }catch(e){} }
 function falar(txt){ if(!VOZ.ok || !txt) return;
   const fr = frasesFala(txt); if(!fr.length) return;
+  if(VOZ.ruins.size){ VOZ.ruins.clear(); escolherVoz(); }   /* a cada fala nova, a melhor voz volta */
   const id = ++VOZ.id, ocupado = speechSynthesis.speaking || speechSynthesis.pending || VOZ.esperando;
   VOZ.fila = []; if(ocupado){ try{ speechSynthesis.cancel(); }catch(e){} }
   const vai = () => { if(id !== VOZ.id) return; VOZ.esperando = false; try{ speechSynthesis.resume(); }catch(e){} falaFila(id, fr, 0, 0); };
@@ -3214,8 +3217,7 @@ function falaFila(id, fr, i0, tent){
     u.onstart = () => { comecou = true; };
     u.onerror = e => { const er = e && e.error; if(id !== VOZ.id || er === 'interrupted' || er === 'canceled') return; falhaVoz(id, fr, i0 + k, tent, v); };
     return u; });
-  VOZ.fila.forEach(u => { try{ speechSynthesis.speak(u); }catch(e){} });
-  if(v && v.localService === false) setTimeout(() => { if(id === VOZ.id && !comecou && !VOZ.esperando) falhaVoz(id, fr, i0, tent, v); }, 4000); }
+  VOZ.fila.forEach(u => { try{ speechSynthesis.speak(u); }catch(e){} }); }
 function falhaVoz(id, fr, i, tent, v){ if(id !== VOZ.id || tent >= 2) return;
   if(v) VOZ.ruins.add(v.voiceURI || v.name); escolherVoz(); if(VOZ.voz === v) VOZ.voz = null;
   const nid = ++VOZ.id; VOZ.esperando = true; VOZ.fila = []; try{ speechSynthesis.cancel(); }catch(e){}
